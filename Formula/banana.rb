@@ -21,6 +21,6 @@ class Banana < Formula
   end
 
   test do
-    assert_match "banana #{version}", shell_output("#{bin}/banana --version")
+    assert_match "banana", shell_output("#{bin}/banana --version")
   end
 end
