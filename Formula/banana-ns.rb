@@ -3,6 +3,18 @@ class BananaNs < Formula
   homepage "https://github.com/feicong/banana"
   version "0.1.0"
 
+  on_macos do
+    on_arm do
+      url "https://github.com/feicong/banana/releases/download/v#{version}/banana-darwin-arm64-ns"
+      sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+    end
+
+    on_intel do
+      url "https://github.com/feicong/banana/releases/download/v#{version}/banana-darwin-amd64-ns"
+      sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+    end
+  end
+
   on_linux do
     on_arm do
       url "https://github.com/feicong/banana/releases/download/v#{version}/banana-linux-arm64-ns"
@@ -16,8 +28,9 @@ class BananaNs < Formula
   end
 
   def install
-    binary = Hardware::CPU.arm? ? "banana-linux-arm64-ns" : "banana-linux-amd64-ns"
-    bin.install binary => "banana-ns"
+    os = OS.mac? ? "darwin" : "linux"
+    arch = Hardware::CPU.arm? ? "arm64" : "amd64"
+    bin.install "banana-#{os}-#{arch}-ns" => "banana-ns"
   end
 
   test do

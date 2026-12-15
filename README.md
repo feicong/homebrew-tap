@@ -1,6 +1,6 @@
 # feicong/homebrew-tap
 
-Homebrew Tap for [`banana`](https://github.com/feicong/banana) — a pure-Go, zero-CGO cross-platform desktop AI token quota monitor for Claude, Gemini / Antigravity, OpenAI Codex, and xAI Grok.
+Homebrew & [ZeroBrew (`zb`)](https://github.com/lucasgelfond/zerobrew) Tap for [`banana`](https://github.com/feicong/banana) — a pure-Go, zero-CGO cross-platform desktop AI token quota monitor for Claude, Gemini / Antigravity, OpenAI Codex, and xAI Grok.
 
 Available in two equal-parity UI backends:
 - **`banana`** *(default)*: MyGo native GPU backend (`mygo/ui`)
@@ -10,19 +10,13 @@ Available in two equal-parity UI backends:
 
 ## Install (English)
 
-### Tap this repository
+### Homebrew — macOS `.app` Bundle (Cask)
 
 ```bash
-brew tap feicong/tap
-```
-
-### macOS (Cask — installs `banana.app` or `banana-ns.app`)
-
-```bash
-# Default (MyGo GPU backend)
+# Default (MyGo GPU backend -> banana.app)
 brew install --cask feicong/tap/banana
 
-# Optional NSGo native-view backend
+# Optional NSGo native-view backend (-> banana-ns.app)
 brew install --cask feicong/tap/banana-ns
 ```
 
@@ -31,19 +25,23 @@ brew install --cask feicong/tap/banana-ns
 > xattr -dr com.apple.quarantine /Applications/banana.app
 > ```
 
-### Linux (Formula — installs standalone `banana` or `banana-ns` binary)
+### Homebrew & ZeroBrew (`zb`) — macOS & Linux Single-File Binary (Formula)
+
+Both `Formula/banana.rb` and `Formula/banana-ns.rb` provide full `on_macos` + `on_linux` (`arm64` / `amd64`) stanzas using standard Ruby Formula DSL, so both **Homebrew** and **ZeroBrew (`zb`)** install cleanly:
 
 ```bash
-# Default (MyGo GPU backend)
+# With Homebrew (macOS or Linux)
 brew install feicong/tap/banana
-
-# Optional NSGo native-view backend
 brew install feicong/tap/banana-ns
+
+# With ZeroBrew (macOS or Linux, /opt/zerobrew)
+zb install feicong/tap/banana
+zb install feicong/tap/banana-ns
 ```
 
 ### Private repository note
 
-While `feicong/homebrew-tap` or `feicong/banana` is private, configure GitHub authentication before running `brew`:
+While `feicong/homebrew-tap` or `feicong/banana` is private, configure GitHub authentication before running `brew` / `zb`:
 
 ```bash
 export HOMEBREW_GITHUB_API_TOKEN="<your-github-token>"
@@ -54,19 +52,13 @@ brew tap feicong/tap https://github.com/feicong/homebrew-tap.git
 
 ## 安装说明（简体中文）
 
-### 添加 Tap 仓库
+### Homebrew — macOS 原生 `.app` 应用包（Cask）
 
 ```bash
-brew tap feicong/tap
-```
-
-### macOS（通过 Cask 安装原生 `banana.app` 或 `banana-ns.app`）
-
-```bash
-# 默认版（MyGo 原生 GPU 渲染后端）
+# 默认版（MyGo 原生 GPU 渲染后端 -> banana.app）
 brew install --cask feicong/tap/banana
 
-# 可选 NSGo 原生视图后端
+# 可选 NSGo 原生视图后端（-> banana-ns.app）
 brew install --cask feicong/tap/banana-ns
 ```
 
@@ -75,16 +67,20 @@ brew install --cask feicong/tap/banana-ns
 > xattr -dr com.apple.quarantine /Applications/banana.app
 > ```
 
-### Linux（通过 Formula 安装独立单文件 `banana` 或 `banana-ns`）
+### Homebrew 与 ZeroBrew（`zb`）— macOS / Linux 单文件二进制（Formula）
+
+`Formula/banana.rb` 与 `Formula/banana-ns.rb` 同时包含标准 `on_macos` 与 `on_linux`（`arm64`/`amd64`）定义，原生兼容 **Homebrew** 与 **ZeroBrew（`zb`）**：
 
 ```bash
-# 默认版（MyGo 原生 GPU 渲染后端）
+# 使用 Homebrew（macOS 或 Linux）
 brew install feicong/tap/banana
-
-# 可选 NSGo 原生视图后端
 brew install feicong/tap/banana-ns
+
+# 使用 ZeroBrew（macOS 或 Linux，/opt/zerobrew）
+zb install feicong/tap/banana
+zb install feicong/tap/banana-ns
 ```
 
 ### 私有仓库鉴权说明
 
-若 `feicong/homebrew-tap` 或 `feicong/banana` 处于私有状态，请先配置 `HOMEBREW_GITHUB_API_TOKEN` 或 git SSH/HTTPS 凭证后再执行 `brew`。
+若 `feicong/homebrew-tap` 或 `feicong/banana` 处于私有状态，请先配置 `HOMEBREW_GITHUB_API_TOKEN` 或 git SSH/HTTPS 凭证后再执行 `brew` / `zb`。
