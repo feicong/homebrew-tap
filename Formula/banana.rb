@@ -1,3 +1,5 @@
+require_relative "../lib/github_private_release_download_strategy"
+
 class Banana < Formula
   desc "Cross-platform desktop AI token quota monitor for Claude, Gemini, OpenAI, and Grok"
   homepage "https://github.com/feicong/banana"
@@ -5,25 +7,29 @@ class Banana < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/feicong/banana/releases/download/v#{version}/banana-darwin-arm64"
-      sha256 "8f26392ba4ab0d8f8cf5e65bf48a235e4fa2d853c62e38903ce83cfd89fcd279"
+      url "https://github.com/feicong/banana/releases/download/v#{version}/banana-darwin-arm64",
+          using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "f05884fc933f5ced883a3ca5510d6d1b207a9df07fd9bc4ec5997218f4397b3c"
     end
 
     on_intel do
-      url "https://github.com/feicong/banana/releases/download/v#{version}/banana-darwin-amd64"
-      sha256 "31710c02813c3741a19b2ae40f18b9c2d2ebd512f3e0e7e082e8c15e3ffa4679"
+      url "https://github.com/feicong/banana/releases/download/v#{version}/banana-darwin-amd64",
+          using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "e07d66adb3e5e6bc690f19423a948b69e355f94c1db91ea84567c11071322761"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/feicong/banana/releases/download/v#{version}/banana-linux-arm64"
-      sha256 "110b6498332703892793cdad7c5ba33c9fa01143fbf982b7affec6acf9422774"
+      url "https://github.com/feicong/banana/releases/download/v#{version}/banana-linux-arm64",
+          using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "cf166ce0a46d498f8886926f0344bd4837f8d4883d6b2f26264d2ee71a1cd083"
     end
 
     on_intel do
-      url "https://github.com/feicong/banana/releases/download/v#{version}/banana-linux-amd64"
-      sha256 "36a4cbe039c5e9422de86f90f1153b97aa9bc00aae407f9d879b6881015f420a"
+      url "https://github.com/feicong/banana/releases/download/v#{version}/banana-linux-amd64",
+          using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "8109af2164416a86723448a5b9ae03924ad239b55393e263df20e4c75b037ac4"
     end
   end
 
@@ -34,6 +40,6 @@ class Banana < Formula
   end
 
   test do
-    assert_match "banana", shell_output("#{bin}/banana --version")
+    assert_match "banana #{version}", shell_output("#{bin}/banana --version")
   end
 end

@@ -1,23 +1,30 @@
+require_relative "../lib/github_private_release_download_strategy"
+
 cask "banana" do
   version "0.1.0"
 
   on_arm do
-    sha256 "168204c01968dec7fa52eb8e452a4b18d0333f492d7851e2c3f2bd02366641dd"
-    url "https://github.com/feicong/banana/releases/download/v#{version}/banana-darwin-arm64.app.zip"
+    sha256 "590efd42c7f78077ff6b3bccadf23507ef014c8eec66a61fd1308d99a7ee5600"
+    url "https://github.com/feicong/banana/releases/download/v#{version}/banana-darwin-arm64.app.zip",
+        using: GitHubPrivateRepositoryReleaseDownloadStrategy
   end
 
   on_intel do
-    sha256 "0234b366783d586c7da0203bb15c4f7c7cdf7b39f5ef6fdda229182c2c0d9817"
-    url "https://github.com/feicong/banana/releases/download/v#{version}/banana-darwin-amd64.app.zip"
+    sha256 "ceb0330148ce5cae024122a08effd10d40f4737f4623b0777c0d07c39a57287d"
+    url "https://github.com/feicong/banana/releases/download/v#{version}/banana-darwin-amd64.app.zip",
+        using: GitHubPrivateRepositoryReleaseDownloadStrategy
   end
 
   name "banana"
   desc "Cross-platform desktop AI token quota monitor for Claude, Gemini, OpenAI, and Grok"
   homepage "https://github.com/feicong/banana"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "banana.app"
+
+  uninstall launchctl: "com.feicong.banana",
+            quit:      "com.feicong.banana"
 
   zap trash: [
     "~/Library/Application Support/banana",

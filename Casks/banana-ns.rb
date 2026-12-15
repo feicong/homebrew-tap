@@ -1,26 +1,32 @@
+require_relative "../lib/github_private_release_download_strategy"
+
 cask "banana-ns" do
   version "0.1.0"
 
   on_arm do
-    sha256 "7179931c59d8f57cb5b89c8b7c0573267ea0c969978e9b475852af08652e5d3e"
-    url "https://github.com/feicong/banana/releases/download/v#{version}/banana-darwin-arm64-ns.app.zip"
+    sha256 "7ffb4cbcc78697868b28ae4b401db942223f5982a7281c125ba33831bd797cb5"
+    url "https://github.com/feicong/banana/releases/download/v#{version}/banana-darwin-arm64-ns.app.zip",
+        using: GitHubPrivateRepositoryReleaseDownloadStrategy
   end
 
   on_intel do
-    sha256 "6743429ece36c8b331bf9b681a269ca5abd20926528fa82afb3af2ac3897b461"
-    url "https://github.com/feicong/banana/releases/download/v#{version}/banana-darwin-amd64-ns.app.zip"
+    sha256 "9fa8ff430e8fc626af93d220914521c22b9e6fc2f5d3b9702c497d9cf45cf01f"
+    url "https://github.com/feicong/banana/releases/download/v#{version}/banana-darwin-amd64-ns.app.zip",
+        using: GitHubPrivateRepositoryReleaseDownloadStrategy
   end
 
   name "banana-ns"
   desc "Cross-platform desktop AI token quota monitor (NSGo native-view backend)"
   homepage "https://github.com/feicong/banana"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "banana-ns.app"
 
+  uninstall launchctl: "com.feicong.banana.ns",
+            quit:      "com.feicong.banana.ns"
+
   zap trash: [
-    "~/Library/Application Support/banana",
     "~/Library/Caches/com.feicong.banana.ns",
     "~/Library/LaunchAgents/com.feicong.banana.ns.plist",
     "~/Library/Preferences/com.feicong.banana.ns.plist",
