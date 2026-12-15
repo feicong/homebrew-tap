@@ -2,12 +2,12 @@ cask "banana-ns" do
   version "0.1.0"
 
   on_arm do
-    sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+    sha256 "7179931c59d8f57cb5b89c8b7c0573267ea0c969978e9b475852af08652e5d3e"
     url "https://github.com/feicong/banana/releases/download/v#{version}/banana-darwin-arm64-ns.app.zip"
   end
 
   on_intel do
-    sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+    sha256 "6743429ece36c8b331bf9b681a269ca5abd20926528fa82afb3af2ac3897b461"
     url "https://github.com/feicong/banana/releases/download/v#{version}/banana-darwin-amd64-ns.app.zip"
   end
 

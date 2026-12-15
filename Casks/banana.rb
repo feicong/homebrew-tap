@@ -2,12 +2,12 @@ cask "banana" do
   version "0.1.0"
 
   on_arm do
-    sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+    sha256 "168204c01968dec7fa52eb8e452a4b18d0333f492d7851e2c3f2bd02366641dd"
     url "https://github.com/feicong/banana/releases/download/v#{version}/banana-darwin-arm64.app.zip"
   end
 
   on_intel do
-    sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+    sha256 "0234b366783d586c7da0203bb15c4f7c7cdf7b39f5ef6fdda229182c2c0d9817"
     url "https://github.com/feicong/banana/releases/download/v#{version}/banana-darwin-amd64.app.zip"
   end
 
