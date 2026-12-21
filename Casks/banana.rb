@@ -1,18 +1,19 @@
 cask "banana" do
-  version "0.1.1"
+  version "0.1.2"
 
   on_arm do
-    sha256 "4bb412626b8916a11acbc3f1f9dce9692284bbae2be0725b94a71f8bde9b26ea"
+    sha256 "eb5ea821befcceffb6034af8086a28cb7fab1e0c7ea69b5b88b0ffd250089c83"
     url "https://github.com/feicong/homebrew-tap/releases/download/banana-v#{version}/banana-darwin-arm64.app.zip"
   end
 
   on_intel do
-    sha256 "0773df68deefaece4a4af2609d29c6b97aeab91a42640c27b49e369780f68381"
+    sha256 "4bf1b6c06c3f1692197a21460ff0e71931082d66d0230407d2f3a5e7ead49b70"
     url "https://github.com/feicong/homebrew-tap/releases/download/banana-v#{version}/banana-darwin-amd64.app.zip"
   end
 
   name "banana"
-  desc "Cross-platform desktop AI token quota monitor for Claude, Gemini, OpenAI, and Grok"
+  name "词元通"
+  desc "Cross-platform desktop AI token quota monitor for Claude, Gemini, OpenAI, and Grok (词元通)"
   homepage "https://github.com/feicong/homebrew-tap"
 
   depends_on macos: :ventura

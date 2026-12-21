@@ -1,18 +1,19 @@
 cask "banana-ns" do
-  version "0.1.1"
+  version "0.1.2"
 
   on_arm do
-    sha256 "cc88d2cb5438a0a4e0722cc6db398f9dc7b98a252dc40c3bef6ab2ea4e17ef1a"
+    sha256 "e1ad9cb902ab54ab792156e7c7ca00906b19f9b884bde987b6d1f9a8ebb10d8c"
     url "https://github.com/feicong/homebrew-tap/releases/download/banana-v#{version}/banana-darwin-arm64-ns.app.zip"
   end
 
   on_intel do
-    sha256 "7ae49bc6d8aeb4da1e153bfae6d35072cf9574aa78ec87ed42ea915586ae7b72"
+    sha256 "2742bc31bd508f4297ed439a4cae6d21215ac70c7360e0a942c3bf06ca7670b5"
     url "https://github.com/feicong/homebrew-tap/releases/download/banana-v#{version}/banana-darwin-amd64-ns.app.zip"
   end
 
   name "banana-ns"
-  desc "Cross-platform desktop AI token quota monitor (NSGo native-view backend)"
+  name "词元通"
+  desc "Cross-platform desktop AI token quota monitor (词元通, NSGo native-view backend)"
   homepage "https://github.com/feicong/homebrew-tap"
 
   depends_on macos: :ventura

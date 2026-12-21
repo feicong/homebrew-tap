@@ -1,19 +1,19 @@
 cask "apple" do
-  version "0.1.1"
+  version "0.2.0"
 
   on_arm do
-    sha256 "07f36abaafccb800edff6c738643d26265f742588c51603fedf6ba36417c2204"
+    sha256 "aab379186942ad20d2405547c2546a4f93b756f0e98190417ab032a3c1003bc1"
     url "https://github.com/feicong/homebrew-tap/releases/download/apple-v#{version}/apple-darwin-arm64.app.zip"
   end
 
   on_intel do
-    sha256 "c6032b21ecef4646c171b9afbecf22f97aeca647e1a60e43d01bfdd515ad20aa"
+    sha256 "c0d8337d94a121f5194c8f6fd0c456ed6971b3498d653bbdda6e32c3709f84d0"
     url "https://github.com/feicong/homebrew-tap/releases/download/apple-v#{version}/apple-darwin-amd64.app.zip"
   end
 
   name "Apple"
   name "红果通"
-  desc "Pure-Go cross-platform native GPU short-drama player (红果通)"
+  desc "Pure-Go cross-platform native GPU short-drama & manga player (红果通)"
   homepage "https://github.com/feicong/homebrew-tap"
 
   depends_on macos: :ventura
