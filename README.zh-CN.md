@@ -1,7 +1,7 @@
 <h1 align="center">feicong/homebrew-tap</h1>
 
 <p align="center">
-  Feicong 旗下纯 Go、零 CGO 原生跨平台桌面应用统一 <strong>Homebrew</strong> 与 <strong>ZeroBrew (<code>zb</code>)</strong> Tap 分发目录。<br>
+  Feicong 旗下纯 Go 原生跨平台桌面应用统一 <strong>Homebrew</strong> 与 <strong>ZeroBrew (<code>zb</code>)</strong> Tap 分发目录。<br>
   零 WebView · 独立单文件原生渲染 · 公开直链免鉴权安装。
 </p>
 
@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/macOS-arm64%20%7C%20amd64-111827?style=flat-square&logo=apple&logoColor=white" alt="macOS">
   <img src="https://img.shields.io/badge/Windows-amd64%20%7C%20arm64-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows">
   <img src="https://img.shields.io/badge/Linux-amd64%20%7C%20arm64-E95420?style=flat-square&logo=linux&logoColor=white" alt="Linux">
-  <img src="https://img.shields.io/badge/CGO-0%20%7C%20%E7%BA%AF%20Go%20%E5%8D%95%E6%96%87%E4%BB%B6-F59F00?style=flat-square&logo=go&logoColor=white" alt="零 CGO 纯 Go">
+  <img src="https://img.shields.io/badge/Pure%20Go-%E5%8D%95%E6%96%87%E4%BB%B6%E4%BA%8C%E8%BF%9B%E5%88%B6-F59F00?style=flat-square&logo=go&logoColor=white" alt="纯 Go 单文件">
 </p>
 
 ## 应用总览
@@ -23,8 +23,8 @@
 
 | 应用 | 一句话简介 | 最新标签 | 快捷安装 | 详情 |
 | :---: | :--- | :---: | :--- | :---: |
-| <img src="docs/images/apple-icon.png" alt="apple 红果通图标" width="40"><br>**`apple`**<br>*（红果通）* | 纯 Go 零 CGO + MyGo 原生 GPU 跨平台短剧播放器，硬件加速播放 + 纯 Go CENC 解密代理、1:1 剧场与全桌面悬浮小窗 PiP | [`apple-v0.1.1`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.1.1) | `brew install --cask feicong/tap/apple`<br>`brew install feicong/tap/apple`<br>`zb install feicong/tap/apple` | [直达 ↓](#app-apple) |
-| <img src="docs/images/app-icon.png" alt="banana 图标" width="40"><br>**`banana`**<br>与 **`banana-ns`** | 纯 Go 零 CGO 跨平台桌面端 AI Token 配额实时监控工具，支持 Claude、Gemini / Antigravity、OpenAI Codex 与 xAI Grok（MyGo GPU / NSGo 双后端） | [`banana-v0.1.1`](https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.1) | `brew install --cask feicong/tap/banana`<br>`brew install --cask feicong/tap/banana-ns`<br>`zb install feicong/tap/banana` | [直达 ↓](#app-banana) |
+| <img src="docs/images/apple-icon.png" alt="apple 红果通图标" width="40"><br>**`apple`**<br>*（红果通）* | 纯 Go + MyGo 原生 GPU 跨平台短剧播放器，硬件加速播放 + 纯 Go CENC 解密代理、1:1 剧场与全桌面悬浮小窗 PiP | [`apple-v0.1.1`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.1.1) | `brew install --cask feicong/tap/apple`<br>`brew install feicong/tap/apple`<br>`zb install feicong/tap/apple` | [直达 ↓](#app-apple) |
+| <img src="docs/images/app-icon.png" alt="banana 图标" width="40"><br>**`banana`**<br>与 **`banana-ns`** | 纯 Go 跨平台桌面端 AI Token 配额实时监控工具，支持 Claude、Gemini / Antigravity、OpenAI Codex 与 xAI Grok（MyGo GPU / NSGo 双后端） | [`banana-v0.1.1`](https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.1) | `brew install --cask feicong/tap/banana`<br>`brew install --cask feicong/tap/banana-ns`<br>`zb install feicong/tap/banana` | [直达 ↓](#app-banana) |
 
 ### 快速接入 Tap
 
@@ -56,13 +56,13 @@ brew tap feicong/tap
 <h2 align="center">apple（红果通）</h2>
 
 <p align="center">
-  纯 Go、零 CGO + MyGo 原生 GPU 渲染跨平台短剧播放器。<br>
+  纯 Go + MyGo 原生 GPU 渲染跨平台短剧播放器。<br>
   当前版本：<a href="https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.1.1"><strong><code>apple-v0.1.1</code></strong></a>
 </p>
 
 ### 核心特性
 
-- **纯 Go 零 CGO 原生 GPU 架构：** 基于 MyGo 原生 GPU 渲染，零 WebView、独立单文件，跨 macOS、Windows 与 Linux 一致流畅运行。
+- **纯 Go 原生 GPU 架构：** 基于 MyGo 原生 GPU 渲染，零 WebView、独立单文件，跨 macOS、Windows 与 Linux 一致流畅运行。
 - **硬件加速播放与纯 Go CENC 解密代理：** 原生硬件视频解码搭配内置纯 Go CENC 解密代理，无需安装任何外部播放器或运行库。
 - **全维度内容发现：** 内置 **4 大频道**、**4 大热榜**与 **26 个动态题材标签**；支持**行内即时搜索与自动补全**，鼠标悬停剧集卡片即可显现 **`播放` / `Play`** 浮层一键直播。
 - **1:1 沉浸剧场与全桌面悬浮小窗（PiP）：** 1:1 剧场模式提供**自动隐藏 HUD 控条**，并支持切换至**全桌面自由拖拽悬浮画中画（PiP）小窗**——**双击小窗**即可瞬时回到剧场播放视图。
@@ -124,7 +124,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 <h2 align="center">banana 与 banana-ns</h2>
 
 <p align="center">
-  100% 纯 Go、零 CGO 跨平台桌面端 AI Token 配额实时监控工具，支持 <strong>Claude</strong>、<strong>Gemini / Antigravity</strong>、<strong>OpenAI Codex</strong> 与 <strong>xAI Grok</strong>。<br>
+  100% 纯 Go 跨平台桌面端 AI Token 配额实时监控工具，支持 <strong>Claude</strong>、<strong>Gemini / Antigravity</strong>、<strong>OpenAI Codex</strong> 与 <strong>xAI Grok</strong>。<br>
   当前版本：<a href="https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.1"><strong><code>banana-v0.1.1</code></strong></a>
 </p>
 
@@ -189,12 +189,12 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 
 ### 双后端对比（`banana` vs `banana-ns`）
 
-`banana` 同步提供两套功能完全对等的纯 Go、零 CGO 桌面渲染后端，100% 共享核心逻辑、AI 服务适配器、系统桥接、主题色板、图标资产与中英双语词典：
+`banana` 同步提供两套功能完全对等的纯 Go 桌面渲染后端，100% 共享核心逻辑、AI 服务适配器、系统桥接、主题色板、图标资产与中英双语词典：
 
 | | `banana` *（默认）* | `banana-ns` |
 | :--- | :--- | :--- |
 | **UI 渲染后端** | **MyGo**（`egoist/mygo`）— 原生 GPU 渲染与系统毛玻璃材质 | **NSGo**（`nsgo-dev/nsgo`）— 纯 Go 原生系统视图后端 |
-| **CGO / WebView** | 零 CGO、零 WebView、独立单文件 | 零 CGO、零 WebView、独立单文件 |
+| **运行时 / WebView** | 纯 Go、零 WebView、独立单文件 | 纯 Go、零 WebView、独立单文件 |
 | **功能对等性** | 完整覆盖：菜单栏/托盘、弹窗、毛玻璃悬浮条、6 套主题、调色盘、配置向导、自更新 | 完全对等：菜单栏/托盘、弹窗、毛玻璃悬浮条、6 套主题、调色盘、配置向导、自更新 |
 | **Homebrew Cask** | [`Casks/banana.rb`](Casks/banana.rb) → `/Applications/banana.app` | [`Casks/banana-ns.rb`](Casks/banana-ns.rb) → `/Applications/banana-ns.app` |
 | **Homebrew / ZeroBrew Formula** | [`Formula/banana.rb`](Formula/banana.rb) → `banana` | [`Formula/banana-ns.rb`](Formula/banana-ns.rb) → `banana-ns` |
@@ -274,4 +274,4 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 - 感谢 [`gilador/gas`](https://github.com/gilador/gas) 带来的原始 AI Token 配额监控设计灵感、交互打磨与安全架构范式。
 - 感谢 [`egoist/mygo`](https://github.com/egoist/mygo) 提供的默认纯 Go 原生 GPU 界面、托盘、弹窗与系统毛玻璃渲染后端。
 - 感谢 [`nsgo-dev/nsgo`](https://github.com/nsgo-dev/nsgo) 提供的对等纯 Go 原生视图（`-ns`）渲染后端。
-- 感谢 [`ebitengine/purego`](https://github.com/ebitengine/purego) 提供的零 CGO 跨平台原生系统桥接能力。
+- 感谢 [`ebitengine/purego`](https://github.com/ebitengine/purego) 提供的纯 Go 跨平台原生系统桥接能力。

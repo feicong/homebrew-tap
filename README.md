@@ -1,7 +1,7 @@
 <h1 align="center">feicong/homebrew-tap</h1>
 
 <p align="center">
-  Official public <strong>Homebrew</strong> &amp; <strong>ZeroBrew (<code>zb</code>)</strong> Tap and direct release catalog for Feicong's pure-Go, zero-CGO native desktop apps.<br>
+  Official public <strong>Homebrew</strong> &amp; <strong>ZeroBrew (<code>zb</code>)</strong> Tap and direct release catalog for Feicong's pure-Go native desktop apps.<br>
   Zero WebView · Single Native Binary · No GitHub Token Required.
 </p>
 
@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/macOS-arm64%20%7C%20amd64-111827?style=flat-square&logo=apple&logoColor=white" alt="macOS">
   <img src="https://img.shields.io/badge/Windows-amd64%20%7C%20arm64-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows">
   <img src="https://img.shields.io/badge/Linux-amd64%20%7C%20arm64-E95420?style=flat-square&logo=linux&logoColor=white" alt="Linux">
-  <img src="https://img.shields.io/badge/CGO-0%20%7C%20Pure%20Go-F59F00?style=flat-square&logo=go&logoColor=white" alt="Zero CGO Pure Go">
+  <img src="https://img.shields.io/badge/Pure%20Go-Single%20Binary-F59F00?style=flat-square&logo=go&logoColor=white" alt="Pure Go Single Binary">
 </p>
 
 ## Apps Directory
@@ -23,8 +23,8 @@ All binaries, macOS `.app.zip` bundles, macOS `.pkg` installers, and per-app `SH
 
 | App | Overview | Latest Tag | Quick Install | Details |
 | :---: | :--- | :---: | :--- | :---: |
-| <img src="docs/images/apple-icon.png" alt="apple icon" width="40"><br>**`apple`**<br>*(红果通)* | Pure-Go, zero-CGO native GPU cross-platform short-drama player with hardware playback, CENC decryption proxy, 1:1 Theater & floating PiP | [`apple-v0.1.1`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.1.1) | `brew install --cask feicong/tap/apple`<br>`brew install feicong/tap/apple`<br>`zb install feicong/tap/apple` | [Jump ↓](#app-apple) |
-| <img src="docs/images/app-icon.png" alt="banana icon" width="40"><br>**`banana`**<br>&amp; **`banana-ns`** | Pure-Go, zero-CGO desktop AI token quota monitor for Claude, Gemini / Antigravity, OpenAI Codex, and xAI Grok (MyGo GPU &amp; NSGo backends) | [`banana-v0.1.1`](https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.1) | `brew install --cask feicong/tap/banana`<br>`brew install --cask feicong/tap/banana-ns`<br>`zb install feicong/tap/banana` | [Jump ↓](#app-banana) |
+| <img src="docs/images/apple-icon.png" alt="apple icon" width="40"><br>**`apple`**<br>*(红果通)* | Pure-Go native GPU cross-platform short-drama player with hardware playback, CENC decryption proxy, 1:1 Theater & floating PiP | [`apple-v0.1.1`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.1.1) | `brew install --cask feicong/tap/apple`<br>`brew install feicong/tap/apple`<br>`zb install feicong/tap/apple` | [Jump ↓](#app-apple) |
+| <img src="docs/images/app-icon.png" alt="banana icon" width="40"><br>**`banana`**<br>&amp; **`banana-ns`** | Pure-Go desktop AI token quota monitor for Claude, Gemini / Antigravity, OpenAI Codex, and xAI Grok (MyGo GPU &amp; NSGo backends) | [`banana-v0.1.1`](https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.1) | `brew install --cask feicong/tap/banana`<br>`brew install --cask feicong/tap/banana-ns`<br>`zb install feicong/tap/banana` | [Jump ↓](#app-banana) |
 
 ### Quick Tap Setup
 
@@ -56,13 +56,13 @@ Each Cask and Formula pins to its app's own `<app>-v#{version}` tag and checksum
 <h2 align="center">apple (红果通)</h2>
 
 <p align="center">
-  A pure-Go, zero-CGO cross-platform native GPU short-drama player built with MyGo.<br>
+  A pure-Go cross-platform native GPU short-drama player built with MyGo.<br>
   Release: <a href="https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.1.1"><strong><code>apple-v0.1.1</code></strong></a>
 </p>
 
 ### Highlights
 
-- **Pure-Go, Zero-CGO Native GPU Architecture:** Single standalone binary with zero WebView overhead, rendered natively on the GPU via MyGo across macOS, Windows, and Linux.
+- **Pure-Go Native GPU Architecture:** Single standalone binary with zero WebView overhead, rendered natively on the GPU via MyGo across macOS, Windows, and Linux.
 - **Hardware-Accelerated Playback & Pure-Go CENC Decryption Proxy:** Smooth hardware-decoded video playback backed by an integrated pure-Go CENC decryption proxy — zero external player runtime dependencies.
 - **Rich Discovery & Browsing:** Explore **4 channels**, **4 hot rankings**, and **26 dynamic genre tags**, paired with responsive **inline search & autocomplete** and instant **hover `Play` / `播放` overlays** on drama cards.
 - **1:1 Theater & Floating PiP Mini-Player:** Distraction-free 1:1 Theater playback with an **auto-hide HUD**, plus a **draggable full-desktop floating Picture-in-Picture (PiP) mini-player** — **double-click** anywhere on the floating mini-player to return seamlessly to Theater view.
@@ -124,7 +124,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 <h2 align="center">banana &amp; banana-ns</h2>
 
 <p align="center">
-  A pure-Go, zero-CGO cross-platform desktop AI token quota monitor for <strong>Claude</strong>, <strong>Gemini / Antigravity</strong>, <strong>OpenAI Codex</strong>, and <strong>xAI Grok</strong>.<br>
+  A pure-Go cross-platform desktop AI token quota monitor for <strong>Claude</strong>, <strong>Gemini / Antigravity</strong>, <strong>OpenAI Codex</strong>, and <strong>xAI Grok</strong>.<br>
   Release: <a href="https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.1"><strong><code>banana-v0.1.1</code></strong></a>
 </p>
 
@@ -189,12 +189,12 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 
 ### Dual-Backend Comparison (`banana` vs `banana-ns`)
 
-`banana` is published in two equal-parity, pure-Go, zero-CGO desktop builds that share 100% of the core engine, provider adapters, platform bridges, themes, assets, and English/Chinese localization:
+`banana` is published in two equal-parity, pure-Go desktop builds that share 100% of the core engine, provider adapters, platform bridges, themes, assets, and English/Chinese localization:
 
 | | `banana` *(Default)* | `banana-ns` |
 | :--- | :--- | :--- |
 | **UI Backend** | **MyGo** (`egoist/mygo`) — native GPU-accelerated renderer with OS vibrancy | **NSGo** (`nsgo-dev/nsgo`) — pure-Go native OS view backend |
-| **CGO / WebView** | Zero CGO, Zero WebView, single native binary | Zero CGO, Zero WebView, single native binary |
+| **Runtime / WebView** | Pure Go, Zero WebView, single native binary | Pure Go, Zero WebView, single native binary |
 | **Feature Parity** | Full: menu bar/tray, popover, floating glass panel, 6 themes, color picker, setup wizard, auto-update | Equal parity: menu bar/tray, popover, floating glass panel, 6 themes, color picker, setup wizard, auto-update |
 | **Homebrew Cask** | [`Casks/banana.rb`](Casks/banana.rb) → `/Applications/banana.app` | [`Casks/banana-ns.rb`](Casks/banana-ns.rb) → `/Applications/banana-ns.app` |
 | **Homebrew / ZeroBrew Formula** | [`Formula/banana.rb`](Formula/banana.rb) → `banana` | [`Formula/banana-ns.rb`](Formula/banana-ns.rb) → `banana-ns` |
@@ -274,4 +274,4 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 - Inspired by [`gilador/gas`](https://github.com/gilador/gas) for the original AI quota monitoring UX, visual craft, and security architecture.
 - Built with [`egoist/mygo`](https://github.com/egoist/mygo) for the default pure-Go native GPU UI, tray, flyout, and OS vibrancy backend.
 - Built with [`nsgo-dev/nsgo`](https://github.com/nsgo-dev/nsgo) for the equal-parity pure-Go native-view (`-ns`) UI backend.
-- Powered by [`ebitengine/purego`](https://github.com/ebitengine/purego) for zero-CGO native OS integration.
+- Powered by [`ebitengine/purego`](https://github.com/ebitengine/purego) for pure-Go native OS integration.
