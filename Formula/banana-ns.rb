@@ -1,35 +1,29 @@
-require_relative "../lib/github_private_release_download_strategy"
-
 class BananaNs < Formula
   desc "Cross-platform desktop AI token quota monitor (NSGo native-view backend)"
-  homepage "https://github.com/feicong/banana"
+  homepage "https://github.com/feicong/homebrew-tap"
   version "0.1.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/feicong/banana/releases/download/v#{version}/banana-darwin-arm64-ns",
-          using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "dc7b97b86571c52a09a2a85ff50cf24b13aaeb44c9b7d62a0af38b9ffa2c02f6"
+      url "https://github.com/feicong/homebrew-tap/releases/download/v#{version}/banana-darwin-arm64-ns"
+      sha256 "a3ca24d24ff90419e5df5a0eb0b907480c1b4893ca45d4231a72d74fc8a51f9d"
     end
 
     on_intel do
-      url "https://github.com/feicong/banana/releases/download/v#{version}/banana-darwin-amd64-ns",
-          using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "fca5197878645726125e1a08e2dbb4c4e3ca6a44f73ff778615ade893d38bdb8"
+      url "https://github.com/feicong/homebrew-tap/releases/download/v#{version}/banana-darwin-amd64-ns"
+      sha256 "433b247fc27258fab6ca21a72de2682f2d95d71e98411ab4b5b3f068c9ef8931"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/feicong/banana/releases/download/v#{version}/banana-linux-arm64-ns",
-          using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "57906843f7b4948f98978f5cc34125a0aea8b8a696e16cca03b850d1b213b19d"
+      url "https://github.com/feicong/homebrew-tap/releases/download/v#{version}/banana-linux-arm64-ns"
+      sha256 "e1772aa11d75d4771dc7c760df2c87ea7289ac64745ee536fbfc875f9f3cc77c"
     end
 
     on_intel do
-      url "https://github.com/feicong/banana/releases/download/v#{version}/banana-linux-amd64-ns",
-          using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "a14ffc768cbd77f63d458b24b3aa550dea519afdce1c4e163824b8f7ee49f473"
+      url "https://github.com/feicong/homebrew-tap/releases/download/v#{version}/banana-linux-amd64-ns"
+      sha256 "84e5b0342cd28f21d01a41ed82413d66afb37275a7be1786bcf1ef3b0c693d9f"
     end
   end
 
