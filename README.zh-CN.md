@@ -34,53 +34,59 @@
 ### Homebrew — macOS 原生 `.app` 应用包（Cask）
 
 ```bash
-# 默认版 — MyGo 原生 GPU 渲染后端（安装至 /Applications/banana.app）
+# 默认版 — banana MyGo 原生 GPU 渲染后端（安装至 /Applications/banana.app）
 brew install --cask feicong/tap/banana
 
-# 可选版 — NSGo 原生视图后端（安装至 /Applications/banana-ns.app）
+# 可选版 — banana-ns NSGo 原生视图后端（安装至 /Applications/banana-ns.app）
 brew install --cask feicong/tap/banana-ns
+
+# Apple（红果通）— 纯 Go 原生 GPU 跨平台短剧播放器（安装至 /Applications/Apple.app）
+brew install --cask feicong/tap/apple
 ```
 
-> 应用采用 ad-hoc 签名，macOS 首次启动如遇 Gatekeeper 提示，请前往 **系统设置 → 隐私与安全性 → 仍要打开**，或执行：
+> 应用均采用 ad-hoc 签名，macOS 首次启动如遇 Gatekeeper 提示，请前往 **系统设置 → 隐私与安全性 → 仍要打开**，或执行：
 > ```bash
 > xattr -dr com.apple.quarantine /Applications/banana.app
-> # 若安装的是 banana-ns：
+> # 若安装的是 banana-ns 或 Apple（红果通）：
 > xattr -dr com.apple.quarantine /Applications/banana-ns.app
+> xattr -dr com.apple.quarantine /Applications/Apple.app
 > ```
 
 ### Homebrew 与 [ZeroBrew（`zb`）](https://github.com/lucasgelfond/zerobrew) — macOS / Linux 单文件二进制（Formula）
 
-[`Formula/banana.rb`](Formula/banana.rb) 与 [`Formula/banana-ns.rb`](Formula/banana-ns.rb) 同时包含标准 `on_macos` 与 `on_linux`（`arm64` / `amd64`）定义，原生兼容 **Homebrew** 与 **ZeroBrew（`zb`）**，免鉴权开箱即用：
+[`Formula/banana.rb`](Formula/banana.rb)、[`Formula/banana-ns.rb`](Formula/banana-ns.rb) 与 [`Formula/apple.rb`](Formula/apple.rb) 同时包含标准 `on_macos` 与 `on_linux`（`arm64` / `amd64`）定义，原生兼容 **Homebrew** 与 **ZeroBrew（`zb`）**，免鉴权开箱即用：
 
 ```bash
 # 使用 Homebrew（macOS 或 Linux）
 brew install feicong/tap/banana
 brew install feicong/tap/banana-ns
+brew install feicong/tap/apple
 
 # 使用 ZeroBrew（macOS 或 Linux，/opt/zerobrew）
 zb install feicong/tap/banana
 zb install feicong/tap/banana-ns
+zb install feicong/tap/apple
 ```
 
 > 首次配置向导同时自动探测 Homebrew 与 ZeroBrew（`/opt/zerobrew/prefix/bin`、`$ZEROBREW_PREFIX/bin`、`~/.zerobrew/bin`）安装的 AI CLI。
 
 ### 全平台直接下载矩阵（Latest Release）
 
-全部 21 个公开构建产物均托管在 [GitHub Releases](https://github.com/feicong/homebrew-tap/releases/latest)，点击即可直链下载：
+全部 31 个公开构建产物（涵盖 `banana`、`banana-ns`、`apple` / 红果通与统一 `SHA256SUMS.txt`）均托管在 [GitHub Releases](https://github.com/feicong/homebrew-tap/releases/latest)，点击即可直链下载：
 
-| 平台与架构 | 产物格式 | `banana`（MyGo GPU，默认） | `banana-ns`（NSGo 原生视图） |
-| :--- | :--- | :--- | :--- |
-| **macOS Apple Silicon (`arm64`)** | 一键 `.pkg` 安装包 | [banana-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-darwin-arm64.pkg) | [banana-ns-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-ns-darwin-arm64.pkg) |
-| **macOS Intel (`amd64`)** | 一键 `.pkg` 安装包 | [banana-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-darwin-amd64.pkg) | [banana-ns-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-ns-darwin-amd64.pkg) |
-| **macOS Apple Silicon (`arm64`)** | 便携 `.app.zip` 应用包 | [banana-darwin-arm64.app.zip](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-darwin-arm64.app.zip) | [banana-darwin-arm64-ns.app.zip](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-darwin-arm64-ns.app.zip) |
-| **macOS Intel (`amd64`)** | 便携 `.app.zip` 应用包 | [banana-darwin-amd64.app.zip](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-darwin-amd64.app.zip) | [banana-darwin-amd64-ns.app.zip](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-darwin-amd64-ns.app.zip) |
-| **macOS Apple Silicon (`arm64`)** | 单文件二进制 | [banana-darwin-arm64](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-darwin-arm64) | [banana-darwin-arm64-ns](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-darwin-arm64-ns) |
-| **macOS Intel (`amd64`)** | 单文件二进制 | [banana-darwin-amd64](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-darwin-amd64) | [banana-darwin-amd64-ns](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-darwin-amd64-ns) |
-| **Windows x64 (`amd64`)** | 单文件 GUI `.exe` | [banana-windows-amd64.exe](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-windows-amd64.exe) | [banana-windows-amd64-ns.exe](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-windows-amd64-ns.exe) |
-| **Windows ARM64 (`arm64`)** | 单文件 GUI `.exe` | [banana-windows-arm64.exe](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-windows-arm64.exe) | [banana-windows-arm64-ns.exe](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-windows-arm64-ns.exe) |
-| **Linux x64 (`amd64`)** | 单文件二进制 | [banana-linux-amd64](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-linux-amd64) | [banana-linux-amd64-ns](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-linux-amd64-ns) |
-| **Linux ARM64 (`arm64`)** | 单文件二进制 | [banana-linux-arm64](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-linux-arm64) | [banana-linux-arm64-ns](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-linux-arm64-ns) |
-| **校验和清单** | SHA-256 校验文件 | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/latest/download/SHA256SUMS.txt) | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/latest/download/SHA256SUMS.txt) |
+| 平台与架构 | 产物格式 | `banana`（MyGo GPU） | `banana-ns`（NSGo 原生视图） | `apple` / 红果通（MyGo GPU） |
+| :--- | :--- | :--- | :--- | :--- |
+| **macOS Apple Silicon (`arm64`)** | 一键 `.pkg` 安装包 | [banana-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-darwin-arm64.pkg) | [banana-ns-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-ns-darwin-arm64.pkg) | [apple-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/latest/download/apple-darwin-arm64.pkg) |
+| **macOS Intel (`amd64`)** | 一键 `.pkg` 安装包 | [banana-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-darwin-amd64.pkg) | [banana-ns-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-ns-darwin-amd64.pkg) | [apple-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/latest/download/apple-darwin-amd64.pkg) |
+| **macOS Apple Silicon (`arm64`)** | 便携 `.app.zip` 应用包 | [banana-darwin-arm64.app.zip](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-darwin-arm64.app.zip) | [banana-darwin-arm64-ns.app.zip](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-darwin-arm64-ns.app.zip) | [apple-darwin-arm64.app.zip](https://github.com/feicong/homebrew-tap/releases/latest/download/apple-darwin-arm64.app.zip) |
+| **macOS Intel (`amd64`)** | 便携 `.app.zip` 应用包 | [banana-darwin-amd64.app.zip](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-darwin-amd64.app.zip) | [banana-darwin-amd64-ns.app.zip](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-darwin-amd64-ns.app.zip) | [apple-darwin-amd64.app.zip](https://github.com/feicong/homebrew-tap/releases/latest/download/apple-darwin-amd64.app.zip) |
+| **macOS Apple Silicon (`arm64`)** | 单文件二进制 | [banana-darwin-arm64](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-darwin-arm64) | [banana-darwin-arm64-ns](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-darwin-arm64-ns) | [apple-darwin-arm64](https://github.com/feicong/homebrew-tap/releases/latest/download/apple-darwin-arm64) |
+| **macOS Intel (`amd64`)** | 单文件二进制 | [banana-darwin-amd64](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-darwin-amd64) | [banana-darwin-amd64-ns](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-darwin-amd64-ns) | [apple-darwin-amd64](https://github.com/feicong/homebrew-tap/releases/latest/download/apple-darwin-amd64) |
+| **Windows x64 (`amd64`)** | 单文件 GUI `.exe` | [banana-windows-amd64.exe](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-windows-amd64.exe) | [banana-windows-amd64-ns.exe](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-windows-amd64-ns.exe) | [apple-windows-amd64.exe](https://github.com/feicong/homebrew-tap/releases/latest/download/apple-windows-amd64.exe) |
+| **Windows ARM64 (`arm64`)** | 单文件 GUI `.exe` | [banana-windows-arm64.exe](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-windows-arm64.exe) | [banana-windows-arm64-ns.exe](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-windows-arm64-ns.exe) | [apple-windows-arm64.exe](https://github.com/feicong/homebrew-tap/releases/latest/download/apple-windows-arm64.exe) |
+| **Linux x64 (`amd64`)** | 单文件二进制 | [banana-linux-amd64](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-linux-amd64) | [banana-linux-amd64-ns](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-linux-amd64-ns) | [apple-linux-amd64](https://github.com/feicong/homebrew-tap/releases/latest/download/apple-linux-amd64) |
+| **Linux ARM64 (`arm64`)** | 单文件二进制 | [banana-linux-arm64](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-linux-arm64) | [banana-linux-arm64-ns](https://github.com/feicong/homebrew-tap/releases/latest/download/banana-linux-arm64-ns) | [apple-linux-arm64](https://github.com/feicong/homebrew-tap/releases/latest/download/apple-linux-arm64) |
+| **校验和清单** | SHA-256 校验文件 | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/latest/download/SHA256SUMS.txt) | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/latest/download/SHA256SUMS.txt) | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/latest/download/SHA256SUMS.txt) |
 
 ```bash
 # 下载校验和清单并校验文件完整性
