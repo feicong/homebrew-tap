@@ -1,17 +1,17 @@
 class Kiwi < Formula
   desc "Open current Finder folder or files in your favorite Terminal or Editor (访达通)"
   homepage "https://github.com/feicong/homebrew-tap"
-  version "0.2.7"
+  version "0.2.8"
 
   on_macos do
     on_arm do
       url "https://github.com/feicong/homebrew-tap/releases/download/kiwi-v#{version}/kiwi-darwin-arm64"
-      sha256 "ceefb243ab080e38a9a16392ccbd31af8e04090840982b583329d63ca9c02c43"
+      sha256 "eb4f475dddea39a2bf5792eeb4846fbadea080fe389a5d4bcd5eea9419f5dec6"
     end
 
     on_intel do
       url "https://github.com/feicong/homebrew-tap/releases/download/kiwi-v#{version}/kiwi-darwin-amd64"
-      sha256 "9e1a145498c255200800b34dfc9c92b449eac9bc4779f09d01dc0888ef2a3b29"
+      sha256 "818c1ce60bb72d4299e77b99bc1bf5757ce8d983bbf4763c99f4d12b97030ed6"
     end
   end
 
