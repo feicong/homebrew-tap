@@ -26,14 +26,14 @@ brew tap feicong/tap
 
 - **Homebrew Cask（macOS `.app` 应用包）：** 自动将原生 `.app` 安装至 `/Applications/`。
 - **Homebrew 与 [ZeroBrew（`zb`）](https://github.com/lucasgelfond/zerobrew) Formula：** 安装独立单文件二进制。
-- **按应用独立发布规范（`<app>-v<a.b.c>`）：** 每个应用均使用独立版本化 GitHub Release 标签（`apple-v0.2.1`、`banana-v0.1.3`、`kiwi-v0.2.4`、`blueberry-v0.1.5`）与专属 `SHA256SUMS.txt` 校验清单，托管于公开 [GitHub Releases](https://github.com/feicong/homebrew-tap/releases)——**无需任何 GitHub Token 即可下载安装**。
+- **按应用独立发布规范（`<app>-v<a.b.c>`）：** 每个应用均使用独立版本化 GitHub Release 标签（`apple-v0.3.0`、`banana-v0.1.3`、`kiwi-v0.2.4`、`blueberry-v0.1.5`）与专属 `SHA256SUMS.txt` 校验清单，托管于公开 [GitHub Releases](https://github.com/feicong/homebrew-tap/releases)——**无需任何 GitHub Token 即可下载安装**。
 - **macOS Gatekeeper 说明：** 应用采用 ad-hoc 签名，首次启动如遇系统提示，请前往 **系统设置 → 隐私与安全性 → 仍要打开**，或执行 `xattr -dr com.apple.quarantine /Applications/<App>.app`。
 
 ## 应用总览
 
 | 应用 | 一句话简介 | 最新标签 | 支持平台 | 快捷安装 |
 | :---: | :--- | :---: | :--- | :--- |
-| <img src="docs/images/apple-icon.png" alt="apple 红果通图标" width="40"><br>**`apple`**<br>*（红果通）* | 跨平台短剧与漫画播放器，支持多源聚合、沉浸式剧场、悬浮小窗 PiP、局域网 DLNA 投屏、Android 自适应横屏旋转与竖屏漫画阅读器 | [`apple-v0.2.1`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.2.1) | macOS · Windows · Linux · Android 手机/电视 | `brew install --cask feicong/tap/apple`<br>`brew install feicong/tap/apple`<br>`zb install feicong/tap/apple` |
+| <img src="docs/images/apple-icon.png" alt="apple 红果通图标" width="40"><br>**`apple`**<br>*（红果通）* | 跨平台短剧与漫画播放器，支持多源聚合、无黑边 3 模式全屏、1:1 跟手分屏抽屉切集、防误触锁屏刷剧、长按倍速、左右拖进度、悬浮小窗 PiP、DLNA 投屏与竖屏漫画阅读器 | [`apple-v0.3.0`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.3.0) | macOS · Windows · Linux · Android 手机/电视 | `brew install --cask feicong/tap/apple`<br>`brew install feicong/tap/apple`<br>`zb install feicong/tap/apple` |
 | <img src="docs/images/app-icon.png" alt="banana 图标" width="40"><br>**`banana`** 与 **`banana-ns`**<br>*（词元通）* | 跨平台桌面端 AI Token 配额与用量实时监控工具，支持 Claude、Gemini / Antigravity、OpenAI Codex 与 xAI Grok，提供菜单栏实时占比、悬浮条与配额告警 | [`banana-v0.1.3`](https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.3) | macOS · Windows · Linux | `brew install --cask feicong/tap/banana`<br>`brew install --cask feicong/tap/banana-ns`<br>`zb install feicong/tap/banana` |
 | <img src="docs/images/kiwi-icon.png" alt="kiwi 访达通图标" width="40"><br>**`kiwi`**<br>*（访达通）* | 极速 macOS 访达直达终端与编辑器启动器，内置全彩绿色奇异果访达顶部一级右键菜单、原生工具栏按钮与 3 步交互引导动画，支持 10 款终端与 18 款编辑器/IDE | [`kiwi-v0.2.4`](https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.4) | macOS（Apple Silicon &amp; Intel） | `brew install --cask feicong/tap/kiwi`<br>`brew install feicong/tap/kiwi`<br>`zb install feicong/tap/kiwi` |
 | <img src="docs/images/blueberry-icon.png" alt="blueberry 视窗通图标" width="40"><br>**`blueberry`**<br>*（视窗通）* | 跨平台丝滑全屏缩放与色彩滤镜套件，原生支持苹果同款三指双击放大，覆盖 Windows、Android 与 Linux（实验性） | [`blueberry-v0.1.5`](https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.5) | Windows · Android · Linux（实验性） | Windows / Android 直链下载<br>`brew install feicong/tap/blueberry` *（Linux）* |
@@ -45,7 +45,7 @@ brew tap feicong/tap
 点击下方任意应用标题即可展开查看高清界面预览、完整核心特性、安装方式与全平台直链下载表（默认折叠收起）。
 
 <details>
-<summary><strong>apple（红果通）</strong> — 跨平台短剧与漫画播放器 · <code>apple-v0.2.1</code> · macOS / Windows / Linux / Android 手机与电视</summary>
+<summary><strong>apple（红果通）</strong> — 跨平台短剧与漫画播放器 · <code>apple-v0.3.0</code> · macOS / Windows / Linux / Android 手机与电视</summary>
 
 <br>
 
@@ -57,7 +57,7 @@ brew tap feicong/tap
 
 <p align="center">
   覆盖 macOS、Windows、Linux 与 Android 手机/平板/电视的跨平台短剧与竖屏漫画播放器。<br>
-  当前版本：<a href="https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.2.1"><strong><code>apple-v0.2.1</code></strong></a>
+  当前版本：<a href="https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.3.0"><strong><code>apple-v0.3.0</code></strong></a>
 </p>
 
 <p align="center">
@@ -69,9 +69,9 @@ brew tap feicong/tap
 - **默认「全部」多源聚合：** 并发聚合**红果短剧**、**番茄短剧**、**河马短剧**与自定义 **AppleCMS V10（苹果CMS）**片源，自动去重并展示卡片左上角来源徽章；涵盖**真人剧 / 漫剧 / AI剧 / 漫画** 4 大频道、热门榜单与 26 个动态题材标签。
 - **15 类「漫画」、「只看全本免费」与竖屏漫画阅读器：** 内置丝滑竖屏条漫阅读器，支持 15 个漫画分类、「只看全本免费」筛选、章节抽屉、键盘翻页与**剧库**收藏。
 - **内存 + 磁盘二级 SWR 预缓存与 0ms 搜索补全：** 后台静默刷新多频道片单并本地索引 Top-300 热门标题，实现 **0ms** 行内搜索自动补全、可删除搜索历史，以及粘贴分享链接或 19 位剧集 ID 直达播放。
-- **1:1 硬件剧场、60fps 上下滑动切集与悬浮小窗 PiP：** 硬件加速解码播放，支持 **60fps 丝滑上下滑/滚轮切集**、自动隐藏 HUD、长按 `→` `2x`/`3x` 倍速以及**全桌面置顶悬浮画中画（PiP）小窗**。
-- **局域网 DLNA 投屏与关闭确认：** 自动发现局域网智能电视与 DLNA 设备（`SSDP` / `AVTransport`），本地解密中继并支持播放中实时切换清晰度；内置**关闭确认**弹窗防止误关打断追剧。
-- **Android 自适应屏幕、一键横屏旋转与丝滑交互动效：** 单一 `arm64-v8a` 安装包（`apple-android-arm64-0.2.1.apk`）自动精准适配手机竖屏、手机横屏（单行紧凑顶栏、可滚动侧边导航栏、挖孔/刘海安全区避让与 2–5 列自适应网格）、折叠屏、平板与大屏 **Android TV**（`≥900dp × ≥500dp` + 遥控器方向键焦点记忆）；剧场与漫画阅读器内置一键**横竖屏旋转**与沉浸式自动隐藏系统栏，设置支持持久化屏幕方向，全界面配备 60–120fps 丝滑动效与触觉反馈。
+- **1:1 分屏抽屉切集、全手势剧场与防误触锁屏刷剧：** 硬件加速剧场支持 **3 模式无黑边全屏缩放**（默认等比铺满 / 拉伸铺满 / 原始比例）、**1:1 跟手上下分屏抽屉切集**（滑动一半同时呈现本集与下一集/上一集画面，松手丝滑回弹或切换）、**长按画面 `2.0x`/`3.0x` 倍速播放**（松手即恢复）、**左右滑动平滑拖进度**、**单指/双指双击切换全屏**、可选**左右边缘滑动调亮度/音量**（设置默认关闭，关闭时画面任意区域上下滑直接切集）、**右侧锁头防误触刷剧模式**（锁定全屏自动连播至全剧完结并带 Toast 提示）以及**悬浮画中画（PiP）小窗**。
+- **局域网 DLNA 投屏、关闭确认与新版本更新日志：** 自动发现局域网智能电视与 DLNA 设备（`SSDP` / `AVTransport`），本地中继并支持播放中实时切换清晰度；内置**关闭确认**弹窗防止误关打断追剧，升级自动同步配置版本并在新版本首次打开弹出中英文**更新日志**。
+- **Android 全屏自适应与固定正式签名：** 单一 `arm64-v8a` 安装包（`apple-android-arm64-0.3.0.apk`）采用固定正式签名支持原地覆盖升级，自动适配手机竖屏、手机横屏（单行紧凑顶栏、可滚动侧边导航栏、挖孔/刘海安全区避让与 2–5 列自适应网格）、折叠屏、平板与大屏 **Android TV**（`≥900dp × ≥500dp` + 遥控器方向键焦点记忆），支持真全屏无白边黑边、一键横竖屏旋转与 60–120fps 丝滑动效。
 
 <p align="center">
   <img src="docs/images/apple-theater-and-manga.png" alt="apple 剧场硬件播放、悬浮小窗、DLNA 投屏与竖屏漫画阅读器预览" width="820">
@@ -94,32 +94,32 @@ brew install feicong/tap/apple
 zb install feicong/tap/apple
 ```
 
-> **Android 手机 / 平板 / 电视：** 直接下载 [`apple-android-arm64-0.2.1.apk`](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/apple-android-arm64-0.2.1.apk) 安装。
+> **Android 手机 / 平板 / 电视：** 直接下载 [`apple-android-arm64-0.3.0.apk`](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.3.0/apple-android-arm64-0.3.0.apk) 安装。
 >
 > **macOS Gatekeeper 说明：** 首次启动如遇提示，请前往 **系统设置 → 隐私与安全性 → 仍要打开**，或执行 `xattr -dr com.apple.quarantine /Applications/Apple.app`。
 
-#### 全平台直接下载（`apple-v0.2.1`）
+#### 全平台直接下载（`apple-v0.3.0`）
 
-全部 11 个平台产物（10 个桌面端 + Android APK）与独立 `SHA256SUMS.txt` 托管于 [`apple-v0.2.1`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.2.1)：
+全部 11 个平台产物（10 个桌面端 + Android APK）与独立 `SHA256SUMS.txt` 托管于 [`apple-v0.3.0`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.3.0)：
 
-| 平台与架构 | 产物格式 | 直链下载（`apple-v0.2.1`） |
+| 平台与架构 | 产物格式 | 直链下载（`apple-v0.3.0`） |
 | :--- | :--- | :--- |
-| **macOS Apple Silicon (`arm64`)** | 一键 `.pkg` 安装包 | [apple-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/apple-darwin-arm64.pkg) |
-| **macOS Intel (`amd64`)** | 一键 `.pkg` 安装包 | [apple-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/apple-darwin-amd64.pkg) |
-| **macOS Apple Silicon (`arm64`)** | 便携 `.app.zip` 应用包 | [apple-darwin-arm64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/apple-darwin-arm64.app.zip) |
-| **macOS Intel (`amd64`)** | 便携 `.app.zip` 应用包 | [apple-darwin-amd64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/apple-darwin-amd64.app.zip) |
-| **macOS Apple Silicon (`arm64`)** | 单文件二进制 | [apple-darwin-arm64](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/apple-darwin-arm64) |
-| **macOS Intel (`amd64`)** | 单文件二进制 | [apple-darwin-amd64](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/apple-darwin-amd64) |
-| **Windows x64 (`amd64`)** | 单文件 GUI `.exe` | [apple-windows-amd64.exe](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/apple-windows-amd64.exe) |
-| **Windows ARM64 (`arm64`)** | 单文件 GUI `.exe` | [apple-windows-arm64.exe](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/apple-windows-arm64.exe) |
-| **Linux x64 (`amd64`)** | 单文件二进制 | [apple-linux-amd64](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/apple-linux-amd64) |
-| **Linux ARM64 (`arm64`)** | 单文件二进制 | [apple-linux-arm64](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/apple-linux-arm64) |
-| **Android 手机 / 平板 / 电视 (`arm64-v8a`)** | 统一 `.apk` 安装包 | [apple-android-arm64-0.2.1.apk](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/apple-android-arm64-0.2.1.apk) |
-| **校验和清单** | SHA-256 校验文件 | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/SHA256SUMS.txt) |
+| **macOS Apple Silicon (`arm64`)** | 一键 `.pkg` 安装包 | [apple-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.3.0/apple-darwin-arm64.pkg) |
+| **macOS Intel (`amd64`)** | 一键 `.pkg` 安装包 | [apple-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.3.0/apple-darwin-amd64.pkg) |
+| **macOS Apple Silicon (`arm64`)** | 便携 `.app.zip` 应用包 | [apple-darwin-arm64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.3.0/apple-darwin-arm64.app.zip) |
+| **macOS Intel (`amd64`)** | 便携 `.app.zip` 应用包 | [apple-darwin-amd64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.3.0/apple-darwin-amd64.app.zip) |
+| **macOS Apple Silicon (`arm64`)** | 单文件二进制 | [apple-darwin-arm64](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.3.0/apple-darwin-arm64) |
+| **macOS Intel (`amd64`)** | 单文件二进制 | [apple-darwin-amd64](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.3.0/apple-darwin-amd64) |
+| **Windows x64 (`amd64`)** | 单文件 GUI `.exe` | [apple-windows-amd64.exe](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.3.0/apple-windows-amd64.exe) |
+| **Windows ARM64 (`arm64`)** | 单文件 GUI `.exe` | [apple-windows-arm64.exe](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.3.0/apple-windows-arm64.exe) |
+| **Linux x64 (`amd64`)** | 单文件二进制 | [apple-linux-amd64](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.3.0/apple-linux-amd64) |
+| **Linux ARM64 (`arm64`)** | 单文件二进制 | [apple-linux-arm64](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.3.0/apple-linux-arm64) |
+| **Android 手机 / 平板 / 电视 (`arm64-v8a`)** | 统一 `.apk` 安装包 | [apple-android-arm64-0.3.0.apk](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.3.0/apple-android-arm64-0.3.0.apk) |
+| **校验和清单** | SHA-256 校验文件 | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.3.0/SHA256SUMS.txt) |
 
 ```bash
-# 下载 apple-v0.2.1 校验和清单并校验文件完整性
-curl -fsSLO https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/SHA256SUMS.txt
+# 下载 apple-v0.3.0 校验和清单并校验文件完整性
+curl -fsSLO https://github.com/feicong/homebrew-tap/releases/download/apple-v0.3.0/SHA256SUMS.txt
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 ```
 

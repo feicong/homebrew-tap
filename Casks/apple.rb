@@ -1,13 +1,13 @@
 cask "apple" do
-  version "0.2.1"
+  version "0.3.0"
 
   on_arm do
-    sha256 "f9c4860c053a32f2726eefb11c43eff537ae8dafa69d089e4372769b5daca399"
+    sha256 "55ccffc67f2c73c3174d0cadaad29bb477908f66f4d1d45e69f46e8a136b5062"
     url "https://github.com/feicong/homebrew-tap/releases/download/apple-v#{version}/apple-darwin-arm64.app.zip"
   end
 
   on_intel do
-    sha256 "0d67a383c25f5769246da3955d2e6b18d48fb2476d8984e7ab2dee55864c1988"
+    sha256 "cf0d22da5995accaeda8ebb57f1021d2b4c3db1b1803ef1086033bc48af9b4ce"
     url "https://github.com/feicong/homebrew-tap/releases/download/apple-v#{version}/apple-darwin-amd64.app.zip"
   end
 
