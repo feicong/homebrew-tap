@@ -27,14 +27,14 @@ brew tap feicong/tap
 
 - **Homebrew Cask (macOS `.app`):** Installs native `.app` bundles into `/Applications/`.
 - **Homebrew & [ZeroBrew (`zb`)](https://github.com/lucasgelfond/zerobrew) Formula:** Installs standalone single-file binaries.
-- **Per-App Release Convention (`<app>-v<a.b.c>`):** Every app publishes on its own versioned GitHub Release tag (`apple-v0.2.0`, `banana-v0.1.2`, `kiwi-v0.1.0`, `blueberry-v0.1.0`) with dedicated `SHA256SUMS.txt` manifests hosted publicly on [`feicong/homebrew-tap` Releases](https://github.com/feicong/homebrew-tap/releases) — **no authentication required**.
+- **Per-App Release Convention (`<app>-v<a.b.c>`):** Every app publishes on its own versioned GitHub Release tag (`apple-v0.2.1`, `banana-v0.1.2`, `kiwi-v0.1.0`, `blueberry-v0.1.0`) with dedicated `SHA256SUMS.txt` manifests hosted publicly on [`feicong/homebrew-tap` Releases](https://github.com/feicong/homebrew-tap/releases) — **no authentication required**.
 - **Gatekeeper Note (macOS):** Apps are ad-hoc signed. If macOS Gatekeeper prompts on first launch, open **System Settings → Privacy & Security → Open Anyway**, or run `xattr -dr com.apple.quarantine /Applications/<App>.app`.
 
 ## Apps Directory
 
 | App | Overview | Latest Tag | Platforms | Quick Install |
 | :---: | :--- | :---: | :--- | :--- |
-| <img src="docs/images/apple-icon.png" alt="apple icon" width="40"><br>**`apple`**<br>*(红果通)* | Pure-Go native GPU short-drama &amp; manga player with multi-source aggregation, 1:1 Theater, Floating PiP, LAN DLNA Cast &amp; Vertical Manga Reader | [`apple-v0.2.0`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.2.0) | macOS · Windows · Linux · Android Phone &amp; TV | `brew install --cask feicong/tap/apple`<br>`brew install feicong/tap/apple`<br>`zb install feicong/tap/apple` |
+| <img src="docs/images/apple-icon.png" alt="apple icon" width="40"><br>**`apple`**<br>*(红果通)* | Pure-Go native GPU short-drama &amp; manga player with multi-source aggregation, 1:1 Theater, Floating PiP, LAN DLNA Cast, Adaptive Android Landscape Rotation &amp; Vertical Manga Reader | [`apple-v0.2.1`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.2.1) | macOS · Windows · Linux · Android Phone &amp; TV | `brew install --cask feicong/tap/apple`<br>`brew install feicong/tap/apple`<br>`zb install feicong/tap/apple` |
 | <img src="docs/images/app-icon.png" alt="banana icon" width="40"><br>**`banana`** &amp; **`banana-ns`**<br>*(词元通)* | Pure-Go desktop AI token quota monitor for Claude, Gemini / Antigravity, OpenAI Codex, and xAI Grok (MyGo GPU &amp; NSGo backends) | [`banana-v0.1.2`](https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.2) | macOS · Windows · Linux | `brew install --cask feicong/tap/banana`<br>`brew install --cask feicong/tap/banana-ns`<br>`zb install feicong/tap/banana` |
 | <img src="docs/images/kiwi-icon.png" alt="kiwi icon" width="40"><br>**`kiwi`**<br>*(访达通)* | Instant macOS Finder-to-Terminal &amp; Editor launcher supporting 10 terminals, 18 editors/IDEs, custom `.app`, global shortcuts &amp; Quick Actions | [`kiwi-v0.1.0`](https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.1.0) | macOS (Apple Silicon &amp; Intel) | `brew install --cask feicong/tap/kiwi`<br>`brew install feicong/tap/kiwi`<br>`zb install feicong/tap/kiwi` |
 | <img src="docs/images/blueberry-icon.png" alt="blueberry icon" width="40"><br>**`blueberry`**<br>*(视界通)* | Smooth fullscreen screen magnification &amp; color-filter suite with Apple-style Three-Finger Double-Tap Zoom across Windows, Linux &amp; Android | [`blueberry-v0.1.0`](https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.0) | Windows · Linux · macOS · Android | `brew install feicong/tap/blueberry`<br>`zb install feicong/tap/blueberry` |
@@ -46,7 +46,7 @@ brew tap feicong/tap
 Click any app below to expand full screenshots, feature highlights, installation commands, and direct release download links.
 
 <details>
-<summary><strong>apple (红果通)</strong> — Pure-Go Native GPU Short-Drama &amp; Manga Player · <code>apple-v0.2.0</code> · macOS / Windows / Linux / Android Phone &amp; TV</summary>
+<summary><strong>apple (红果通)</strong> — Pure-Go Native GPU Short-Drama &amp; Manga Player · <code>apple-v0.2.1</code> · macOS / Windows / Linux / Android Phone &amp; TV</summary>
 
 <br>
 
@@ -58,7 +58,7 @@ Click any app below to expand full screenshots, feature highlights, installation
 
 <p align="center">
   A pure-Go cross-platform native GPU short-drama &amp; manga client built with MyGo.<br>
-  Release: <a href="https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.2.0"><strong><code>apple-v0.2.0</code></strong></a>
+  Release: <a href="https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.2.1"><strong><code>apple-v0.2.1</code></strong></a>
 </p>
 
 <p align="center">
@@ -72,7 +72,7 @@ Click any app below to expand full screenshots, feature highlights, installation
 - **Two-Tier RAM + Disk SWR Pre-Cache & 0ms Autocomplete:** Background stale-while-revalidate caching warms multi-channel feeds locally and indexes the **Top-300** titles for instant **0ms** inline search autocomplete (`↑`/`↓`/`Enter`/`Esc`/click), search history, and direct share-link / 19-digit Drama-ID opening.
 - **1:1 Hardware Theater, 60fps Vertical Swipe & Floating PiP:** Hardware-accelerated playback (macOS VideoToolbox + Metal, Windows DXVA + D3D11, Linux VA-API + OpenGL) with **60fps vertical swipe episode switching**, auto-hide HUD, `2x`/`3x` hold-to-boost, and a **Full-Desktop Floating PiP Mini-Player** (double-click to return to Theater).
 - **Pure-Go LAN DLNA Casting & Close Confirmation:** Auto-discovers LAN smart TVs (`SSDP` / `AVTransport`), relays decrypted streams with live resolution switching, and protects active playback with a clean **Close Confirmation** dialog.
-- **Unified Android Phone, Tablet & 10-Foot TV APK:** Single `arm64-v8a` APK (`apple-android-arm64.apk`) adapting automatically between Phone, Tablet, and 10-Foot dark cinema **Android TV** with D-Pad focus memory.
+- **Unified Android Adaptive Screen, Landscape Rotation & Fluid GPU Animations:** Single `arm64-v8a` APK (`apple-android-arm64-0.2.1.apk`) adapting across Phone portrait, Phone landscape (single-row compact header, scrollable side rail, cutout-safe insets, adaptive 2–5 col grids), Foldables, Tablets, and 10-Foot dark cinema **Android TV** (`≥900dp × ≥500dp` with D-Pad focus memory), complete with one-tap **Landscape / Portrait** rotation in Theater & Manga Reader, immersive auto-hiding system bars, Screen Orientation settings, and smooth 60–120fps spring/Oklab GPU transitions with haptics.
 
 <p align="center">
   <img src="docs/images/apple-theater-and-manga.png" alt="apple Theater hardware playback, Floating PiP, DLNA Cast, and Native Vertical Manga Reader" width="820">
@@ -95,32 +95,32 @@ brew install feicong/tap/apple
 zb install feicong/tap/apple
 ```
 
-> **Android Phone / Tablet / TV:** Download [`apple-android-arm64.apk`](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.0/apple-android-arm64.apk) directly from `apple-v0.2.0`.
+> **Android Phone / Tablet / TV:** Download [`apple-android-arm64-0.2.1.apk`](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/apple-android-arm64-0.2.1.apk) directly from `apple-v0.2.1`.
 >
 > **macOS Gatekeeper:** If prompted on first launch, open **System Settings → Privacy & Security → Open Anyway**, or run `xattr -dr com.apple.quarantine /Applications/Apple.app`.
 
-#### Direct Downloads (`apple-v0.2.0`)
+#### Direct Downloads (`apple-v0.2.1`)
 
-All 11 platform artifacts (10 desktop + Android APK) and `SHA256SUMS.txt` are hosted in [`apple-v0.2.0`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.2.0):
+All 11 platform artifacts (10 desktop + Android APK) and `SHA256SUMS.txt` are hosted in [`apple-v0.2.1`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.2.1):
 
-| Platform | Package Type | Download (`apple-v0.2.0`) |
+| Platform | Package Type | Download (`apple-v0.2.1`) |
 | :--- | :--- | :--- |
-| **macOS Apple Silicon (`arm64`)** | One-click `.pkg` installer | [apple-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.0/apple-darwin-arm64.pkg) |
-| **macOS Intel (`amd64`)** | One-click `.pkg` installer | [apple-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.0/apple-darwin-amd64.pkg) |
-| **macOS Apple Silicon (`arm64`)** | Portable `.app.zip` bundle | [apple-darwin-arm64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.0/apple-darwin-arm64.app.zip) |
-| **macOS Intel (`amd64`)** | Portable `.app.zip` bundle | [apple-darwin-amd64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.0/apple-darwin-amd64.app.zip) |
-| **macOS Apple Silicon (`arm64`)** | Single-file binary | [apple-darwin-arm64](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.0/apple-darwin-arm64) |
-| **macOS Intel (`amd64`)** | Single-file binary | [apple-darwin-amd64](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.0/apple-darwin-amd64) |
-| **Windows x64 (`amd64`)** | Single GUI `.exe` | [apple-windows-amd64.exe](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.0/apple-windows-amd64.exe) |
-| **Windows ARM64 (`arm64`)** | Single GUI `.exe` | [apple-windows-arm64.exe](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.0/apple-windows-arm64.exe) |
-| **Linux x64 (`amd64`)** | Single-file binary | [apple-linux-amd64](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.0/apple-linux-amd64) |
-| **Linux ARM64 (`arm64`)** | Single-file binary | [apple-linux-arm64](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.0/apple-linux-arm64) |
-| **Android Phone / Tablet / TV (`arm64-v8a`)** | Unified `.apk` installer | [apple-android-arm64.apk](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.0/apple-android-arm64.apk) |
-| **Checksums** | SHA-256 manifest | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.0/SHA256SUMS.txt) |
+| **macOS Apple Silicon (`arm64`)** | One-click `.pkg` installer | [apple-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/apple-darwin-arm64.pkg) |
+| **macOS Intel (`amd64`)** | One-click `.pkg` installer | [apple-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/apple-darwin-amd64.pkg) |
+| **macOS Apple Silicon (`arm64`)** | Portable `.app.zip` bundle | [apple-darwin-arm64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/apple-darwin-arm64.app.zip) |
+| **macOS Intel (`amd64`)** | Portable `.app.zip` bundle | [apple-darwin-amd64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/apple-darwin-amd64.app.zip) |
+| **macOS Apple Silicon (`arm64`)** | Single-file binary | [apple-darwin-arm64](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/apple-darwin-arm64) |
+| **macOS Intel (`amd64`)** | Single-file binary | [apple-darwin-amd64](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/apple-darwin-amd64) |
+| **Windows x64 (`amd64`)** | Single GUI `.exe` | [apple-windows-amd64.exe](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/apple-windows-amd64.exe) |
+| **Windows ARM64 (`arm64`)** | Single GUI `.exe` | [apple-windows-arm64.exe](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/apple-windows-arm64.exe) |
+| **Linux x64 (`amd64`)** | Single-file binary | [apple-linux-amd64](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/apple-linux-amd64) |
+| **Linux ARM64 (`arm64`)** | Single-file binary | [apple-linux-arm64](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/apple-linux-arm64) |
+| **Android Phone / Tablet / TV (`arm64-v8a`)** | Unified `.apk` installer | [apple-android-arm64-0.2.1.apk](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/apple-android-arm64-0.2.1.apk) |
+| **Checksums** | SHA-256 manifest | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/SHA256SUMS.txt) |
 
 ```bash
 # Verify downloaded apple artifacts against SHA256SUMS.txt
-curl -fsSLO https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.0/SHA256SUMS.txt
+curl -fsSLO https://github.com/feicong/homebrew-tap/releases/download/apple-v0.2.1/SHA256SUMS.txt
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 ```
 
