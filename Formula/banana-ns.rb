@@ -1,29 +1,29 @@
 class BananaNs < Formula
   desc "Cross-platform desktop AI token quota monitor (词元通, NSGo native-view backend)"
   homepage "https://github.com/feicong/homebrew-tap"
-  version "0.1.2"
+  version "0.1.3"
 
   on_macos do
     on_arm do
       url "https://github.com/feicong/homebrew-tap/releases/download/banana-v#{version}/banana-darwin-arm64-ns"
-      sha256 "d35d3209bca852715d21588c5a72ea99463bbf011df9003ba4316cf2565abdc2"
+      sha256 "62668f2d120579caf9287e5e445ebf5a4c3aa10bb8f620879f92ebe93178a3c0"
     end
 
     on_intel do
       url "https://github.com/feicong/homebrew-tap/releases/download/banana-v#{version}/banana-darwin-amd64-ns"
-      sha256 "0483793708b201fd96569ac9281521701239a335e4bfa9d9b40518b0b676de37"
+      sha256 "4b0e4223b03eb021e4ac2c30fbc33213eb2dbfdc83f79d1472f26f9ebde0bb54"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/feicong/homebrew-tap/releases/download/banana-v#{version}/banana-linux-arm64-ns"
-      sha256 "5d0bcdd90e0663afc481116423d493c99a3562c10c73ba0d77c89c6459b76778"
+      sha256 "f4928b487011510a6867b918e5e51c9ab151d62150effb9a8062284dd5d1aead"
     end
 
     on_intel do
       url "https://github.com/feicong/homebrew-tap/releases/download/banana-v#{version}/banana-linux-amd64-ns"
-      sha256 "b64d89805afb371feccfdec5851530e548fedd7a73bbcb72a9132061378a6d46"
+      sha256 "2323c73c989cbb342f6dfad120458b2afd6d60457587a45fbc36d62623391e83"
     end
   end
 
