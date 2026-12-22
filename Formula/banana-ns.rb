@@ -1,5 +1,5 @@
 class BananaNs < Formula
-  desc "Cross-platform desktop AI token quota monitor (词元通, NSGo native-view backend)"
+  desc "Cross-platform desktop AI token quota monitor (词元通, native OS UI edition)"
   homepage "https://github.com/feicong/homebrew-tap"
   version "0.1.3"
 

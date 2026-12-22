@@ -13,7 +13,7 @@ cask "banana-ns" do
 
   name "banana-ns"
   name "词元通"
-  desc "Cross-platform desktop AI token quota monitor (词元通, NSGo native-view backend)"
+  desc "Cross-platform desktop AI token quota monitor (词元通, native OS UI edition)"
   homepage "https://github.com/feicong/homebrew-tap"
 
   depends_on macos: :ventura

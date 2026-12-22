@@ -1,8 +1,8 @@
 <h1 align="center">feicong/homebrew-tap</h1>
 
 <p align="center">
-  Feicong 旗下纯 Go 原生跨平台桌面与移动应用统一 <strong>Homebrew</strong> 与 <strong>ZeroBrew (<code>zb</code>)</strong> Tap 分发目录。<br>
-  零 WebView · 独立单文件原生渲染 · 公开直链免鉴权安装。
+  Feicong 旗下跨平台桌面与移动效率应用统一 <strong>Homebrew</strong> 与 <strong>ZeroBrew (<code>zb</code>)</strong> Tap 分发目录。<br>
+  轻量原生桌面与移动应用 · 全平台直链下载 · 无需 GitHub Token。
 </p>
 
 <p align="center">
@@ -15,7 +15,6 @@
   <img src="https://img.shields.io/badge/Windows-amd64%20%7C%20arm64-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows">
   <img src="https://img.shields.io/badge/Linux-amd64%20%7C%20arm64-E95420?style=flat-square&logo=linux&logoColor=white" alt="Linux">
   <img src="https://img.shields.io/badge/Android-%E6%89%8B%E6%9C%BA%20%26%20TV-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 手机与电视">
-  <img src="https://img.shields.io/badge/Pure%20Go-%E5%8D%95%E6%96%87%E4%BB%B6%E4%BA%8C%E8%BF%9B%E5%88%B6-F59F00?style=flat-square&logo=go&logoColor=white" alt="纯 Go 单文件">
 </p>
 
 ## 快速接入 Tap
@@ -34,9 +33,9 @@ brew tap feicong/tap
 
 | 应用 | 一句话简介 | 最新标签 | 支持平台 | 快捷安装 |
 | :---: | :--- | :---: | :--- | :--- |
-| <img src="docs/images/apple-icon.png" alt="apple 红果通图标" width="40"><br>**`apple`**<br>*（红果通）* | 纯 Go 原生 GPU 跨平台短剧与漫画客户端，支持多源聚合、1:1 剧场、悬浮小窗 PiP、局域网 DLNA 投屏、Android 自适应横屏旋转与竖屏漫画阅读器 | [`apple-v0.2.1`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.2.1) | macOS · Windows · Linux · Android 手机/电视 | `brew install --cask feicong/tap/apple`<br>`brew install feicong/tap/apple`<br>`zb install feicong/tap/apple` |
-| <img src="docs/images/app-icon.png" alt="banana 图标" width="40"><br>**`banana`** 与 **`banana-ns`**<br>*（词元通）* | 纯 Go 跨平台桌面端 AI Token 配额实时监控工具，支持 Claude、Gemini / Antigravity、OpenAI Codex 与 xAI Grok（MyGo GPU / NSGo 双后端） | [`banana-v0.1.3`](https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.3) | macOS · Windows · Linux | `brew install --cask feicong/tap/banana`<br>`brew install --cask feicong/tap/banana-ns`<br>`zb install feicong/tap/banana` |
-| <img src="docs/images/kiwi-icon.png" alt="kiwi 访达通图标" width="40"><br>**`kiwi`**<br>*（访达通）* | 极速 macOS 访达直达终端与编辑器启动器，内置访达顶部一级右键菜单、原生 FinderSync 工具栏按钮与 3 步 GPU 引导动画，支持 10 款终端与 18 款编辑器/IDE | [`kiwi-v0.2.3`](https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.3) | macOS（Apple Silicon &amp; Intel） | `brew install --cask feicong/tap/kiwi`<br>`brew install feicong/tap/kiwi`<br>`zb install feicong/tap/kiwi` |
+| <img src="docs/images/apple-icon.png" alt="apple 红果通图标" width="40"><br>**`apple`**<br>*（红果通）* | 跨平台短剧与漫画播放器，支持多源聚合、沉浸式剧场、悬浮小窗 PiP、局域网 DLNA 投屏、Android 自适应横屏旋转与竖屏漫画阅读器 | [`apple-v0.2.1`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.2.1) | macOS · Windows · Linux · Android 手机/电视 | `brew install --cask feicong/tap/apple`<br>`brew install feicong/tap/apple`<br>`zb install feicong/tap/apple` |
+| <img src="docs/images/app-icon.png" alt="banana 图标" width="40"><br>**`banana`** 与 **`banana-ns`**<br>*（词元通）* | 跨平台桌面端 AI Token 配额与用量实时监控工具，支持 Claude、Gemini / Antigravity、OpenAI Codex 与 xAI Grok，提供菜单栏实时占比、悬浮条与配额告警 | [`banana-v0.1.3`](https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.3) | macOS · Windows · Linux | `brew install --cask feicong/tap/banana`<br>`brew install --cask feicong/tap/banana-ns`<br>`zb install feicong/tap/banana` |
+| <img src="docs/images/kiwi-icon.png" alt="kiwi 访达通图标" width="40"><br>**`kiwi`**<br>*（访达通）* | 极速 macOS 访达直达终端与编辑器启动器，内置访达顶部一级右键菜单、原生工具栏按钮与 3 步交互引导动画，支持 10 款终端与 18 款编辑器/IDE | [`kiwi-v0.2.3`](https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.3) | macOS（Apple Silicon &amp; Intel） | `brew install --cask feicong/tap/kiwi`<br>`brew install feicong/tap/kiwi`<br>`zb install feicong/tap/kiwi` |
 | <img src="docs/images/blueberry-icon.png" alt="blueberry 视窗通图标" width="40"><br>**`blueberry`**<br>*（视窗通）* | 跨平台丝滑全屏缩放与色彩滤镜套件，原生支持苹果同款三指双击放大，覆盖 Windows、Android 与 Linux（实验性） | [`blueberry-v0.1.5`](https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.5) | Windows · Android · Linux（实验性） | Windows / Android 直链下载<br>`brew install feicong/tap/blueberry` *（Linux）* |
 
 ---
@@ -46,7 +45,7 @@ brew tap feicong/tap
 点击下方任意应用标题即可展开查看高清界面预览、完整核心特性、安装方式与全平台直链下载表（默认折叠收起）。
 
 <details>
-<summary><strong>apple（红果通）</strong> — 纯 Go 原生 GPU 跨平台短剧与漫画客户端 · <code>apple-v0.2.1</code> · macOS / Windows / Linux / Android 手机与电视</summary>
+<summary><strong>apple（红果通）</strong> — 跨平台短剧与漫画播放器 · <code>apple-v0.2.1</code> · macOS / Windows / Linux / Android 手机与电视</summary>
 
 <br>
 
@@ -57,7 +56,7 @@ brew tap feicong/tap
 <h3 align="center">apple（红果通）</h3>
 
 <p align="center">
-  纯 Go + MyGo 原生 GPU 渲染跨平台短剧与漫画客户端。<br>
+  覆盖 macOS、Windows、Linux 与 Android 手机/平板/电视的跨平台短剧与竖屏漫画播放器。<br>
   当前版本：<a href="https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.2.1"><strong><code>apple-v0.2.1</code></strong></a>
 </p>
 
@@ -68,11 +67,11 @@ brew tap feicong/tap
 #### 核心特性
 
 - **默认「全部」多源聚合：** 并发聚合**红果短剧**、**番茄短剧**、**河马短剧**与自定义 **AppleCMS V10（苹果CMS）**片源，自动去重并展示卡片左上角来源徽章；涵盖**真人剧 / 漫剧 / AI剧 / 漫画** 4 大频道、热门榜单与 26 个动态题材标签。
-- **15 类「漫画」、「只看全本免费」与原生竖屏漫画阅读器：** 内置纯 Go GPU 竖屏条漫阅读器，支持 15 个漫画分类、「只看全本免费」筛选、章节抽屉、键盘翻页与**剧库**收藏。
+- **15 类「漫画」、「只看全本免费」与竖屏漫画阅读器：** 内置丝滑竖屏条漫阅读器，支持 15 个漫画分类、「只看全本免费」筛选、章节抽屉、键盘翻页与**剧库**收藏。
 - **内存 + 磁盘二级 SWR 预缓存与 0ms 搜索补全：** 后台静默刷新多频道片单并本地索引 Top-300 热门标题，实现 **0ms** 行内搜索自动补全、可删除搜索历史，以及粘贴分享链接或 19 位剧集 ID 直达播放。
-- **1:1 硬件剧场、60fps 上下滑动切集与悬浮小窗 PiP：** 原生硬件加速解码（macOS VideoToolbox + Metal、Windows DXVA + D3D11、Linux VA-API + OpenGL），支持 **60fps 丝滑上下滑/滚轮切集**、自动隐藏 HUD、长按 `→` `2x`/`3x` 倍速以及**全桌面置顶悬浮画中画（PiP）小窗**。
-- **纯 Go 局域网 DLNA 投屏与关闭确认：** 自动发现局域网智能电视与 DLNA 设备（`SSDP` / `AVTransport`），本地解密中继并支持播放中实时切换清晰度；内置**关闭确认**弹窗防止误关打断追剧。
-- **Android 自适应屏幕、一键横屏旋转与丝滑 GPU 动效：** 单一 `arm64-v8a` 安装包（`apple-android-arm64-0.2.1.apk`）共享 100% 纯 Go 核心，自动精准适配手机竖屏、手机横屏（单行紧凑顶栏、可滚动侧边导航栏、挖孔/刘海安全区避让与 2–5 列自适应网格）、折叠屏、平板与大屏 **Android TV**（`≥900dp × ≥500dp` + 遥控器方向键焦点记忆）；剧场与漫画阅读器内置一键**横竖屏旋转**与沉浸式自动隐藏系统栏，设置支持持久化屏幕方向，全界面配备 60–120fps 物理弹簧/Oklab GPU 动画与触觉反馈。
+- **1:1 硬件剧场、60fps 上下滑动切集与悬浮小窗 PiP：** 硬件加速解码播放，支持 **60fps 丝滑上下滑/滚轮切集**、自动隐藏 HUD、长按 `→` `2x`/`3x` 倍速以及**全桌面置顶悬浮画中画（PiP）小窗**。
+- **局域网 DLNA 投屏与关闭确认：** 自动发现局域网智能电视与 DLNA 设备（`SSDP` / `AVTransport`），本地解密中继并支持播放中实时切换清晰度；内置**关闭确认**弹窗防止误关打断追剧。
+- **Android 自适应屏幕、一键横屏旋转与丝滑交互动效：** 单一 `arm64-v8a` 安装包（`apple-android-arm64-0.2.1.apk`）自动精准适配手机竖屏、手机横屏（单行紧凑顶栏、可滚动侧边导航栏、挖孔/刘海安全区避让与 2–5 列自适应网格）、折叠屏、平板与大屏 **Android TV**（`≥900dp × ≥500dp` + 遥控器方向键焦点记忆）；剧场与漫画阅读器内置一键**横竖屏旋转**与沉浸式自动隐藏系统栏，设置支持持久化屏幕方向，全界面配备 60–120fps 丝滑动效与触觉反馈。
 
 <p align="center">
   <img src="docs/images/apple-theater-and-manga.png" alt="apple 剧场硬件播放、悬浮小窗、DLNA 投屏与竖屏漫画阅读器预览" width="820">
@@ -127,7 +126,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 </details>
 
 <details>
-<summary><strong>banana 与 banana-ns（词元通）</strong> — 纯 Go 跨平台桌面端 AI Token 配额监控工具 · <code>banana-v0.1.3</code> · macOS / Windows / Linux</summary>
+<summary><strong>banana 与 banana-ns（词元通）</strong> — 跨平台桌面端 AI Token 配额与用量监控工具 · <code>banana-v0.1.3</code> · macOS / Windows / Linux</summary>
 
 <br>
 
@@ -138,7 +137,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 <h3 align="center">banana 与 banana-ns（词元通）</h3>
 
 <p align="center">
-  100% 纯 Go 跨平台桌面端 AI Token 配额实时监控工具，支持 <strong>Claude</strong>、<strong>Gemini / Antigravity</strong>、<strong>OpenAI Codex</strong> 与 <strong>xAI Grok</strong>。<br>
+  跨平台桌面端 AI Token 配额与用量实时监控工具，支持 <strong>Claude</strong>、<strong>Gemini / Antigravity</strong>、<strong>OpenAI Codex</strong> 与 <strong>xAI Grok</strong>。<br>
   当前版本：<a href="https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.3"><strong><code>banana-v0.1.3</code></strong></a>
 </p>
 
@@ -154,7 +153,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 - **共享弹窗菜单（`b · a · n · a · n · a`）：** 完整呈现 5 小时会话、周限额、按模型分级限额与 24 小时池，提供剩余/已用切换、**迷你消耗趋势微图（Sparkline）**与重置倒计时。
 - **通透毛玻璃悬浮条与 6 套主题：** 置顶不抢占焦点，单击边缘即可横竖排翻转，支持 `44pt` 单柱 / `80pt` 智能双柱、原生 HSB/RGB/Hex **调色盘**，以及 **Dark / System / Light / Solarized Light / Dracula / Banana Gold** 六套主题实时热切换。
 - **配速耗尽预测、告警、更新日志与配置向导：** 15 分钟滑动窗口预测耗尽时间（`empty in X`）、可自定义警告/严重告警阈值与免打扰时段（DND）、自动识别 Homebrew 与 ZeroBrew 安装的 AI CLI、升级自动同步 `app_version` 并在新版本首次启动双后端弹出中英文**更新日志（What's New）**对话框、原子单文件自更新与只读脱敏诊断报告。
-- **双纯 Go 后端：** 默认提供 **`banana`**（MyGo 原生 GPU 毛玻璃渲染），同时提供功能完全对等的 **`banana-ns`**（NSGo 原生系统视图后端）。
+- **双界面版本可选：** 默认提供 **`banana`**（标准版，带毛玻璃视觉效果），同时提供功能完全对等的 **`banana-ns`**（macOS 系统原生界面版）。
 
 <p align="center">
   <img src="docs/images/themes-showcase.png" alt="banana 六套内置多主题预览" width="820">
@@ -168,8 +167,8 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 
 ```bash
 # Homebrew Cask — macOS 原生 .app 应用包
-brew install --cask feicong/tap/banana       # 默认版 — MyGo 原生 GPU 渲染后端（/Applications/banana.app）
-brew install --cask feicong/tap/banana-ns    # 可选版 — NSGo 原生视图后端（/Applications/banana-ns.app）
+brew install --cask feicong/tap/banana       # 标准版（/Applications/banana.app）
+brew install --cask feicong/tap/banana-ns    # macOS 系统原生界面版（/Applications/banana-ns.app）
 
 # Homebrew Formula — macOS / Linux 单文件二进制
 brew install feicong/tap/banana
@@ -184,7 +183,7 @@ zb install feicong/tap/banana-ns
 
 全部 20 个平台产物（`banana` + `banana-ns`）与独立 `SHA256SUMS.txt` 托管于 [`banana-v0.1.3`](https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.3)：
 
-| 平台与架构 | 产物格式 | `banana`（MyGo GPU） | `banana-ns`（NSGo 原生视图） |
+| 平台与架构 | 产物格式 | `banana`（标准版） | `banana-ns`（系统原生界面版） |
 | :--- | :--- | :--- | :--- |
 | **macOS Apple Silicon (`arm64`)** | 一键 `.pkg` 安装包 | [banana-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-darwin-arm64.pkg) | [banana-ns-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-ns-darwin-arm64.pkg) |
 | **macOS Intel (`amd64`)** | 一键 `.pkg` 安装包 | [banana-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-darwin-amd64.pkg) | [banana-ns-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-ns-darwin-amd64.pkg) |
@@ -218,7 +217,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 <h3 align="center">kiwi（访达通）</h3>
 
 <p align="center">
-  极速 macOS 访达直达终端与编辑器启动器——100% 纯 Go、独立单文件、原生 GPU 界面。<br>
+  极速 macOS 访达直达终端与编辑器启动器，支持访达一级右键菜单与工具栏一键打开。<br>
   当前版本：<a href="https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.3"><strong><code>kiwi-v0.2.3</code></strong></a>
 </p>
 
@@ -228,12 +227,12 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 
 #### 核心特性
 
-- **访达顶部一级右键菜单（`KiwiFinderSync.appex`）+ 3 步 GPU 引导动画：** 内置原生沙盒 macOS Finder Sync 扩展，直接在访达右键菜单**顶层**展示操作入口（无需展开「快速操作」或「服务」）：右键文件直接以已配置的**编辑器**打开（`用 <编辑器> 打开`，支持多选），右键文件夹或文件夹空白处直接以已配置的**终端**在该目录打开（`在 <终端> 中打开`），覆盖系统盘、主目录与全部外接卷；偏好设置「访达与触发」内置交互式 3 步 GPU **引导教程**（一键注册启用 → 系统设置勾选动画与 1.5s 实时轮询自动推进 → 访达一级右键菜单双栏实时预览）。
+- **访达顶部一级右键菜单（`KiwiFinderSync.appex`）+ 3 步交互引导动画：** 内置原生 macOS 访达扩展，直接在访达右键菜单**顶层**展示操作入口（无需展开「快速操作」或「服务」）：右键文件直接以已配置的**编辑器**打开（`用 <编辑器> 打开`，支持多选），右键文件夹或文件夹空白处直接以已配置的**终端**在该目录打开（`在 <终端> 中打开`），覆盖系统盘、主目录与全部外接卷；偏好设置「访达与触发」内置交互式 3 步**引导教程**（一键注册启用 → 系统设置勾选动画与 1.5s 实时轮询自动推进 → 访达一级右键菜单双栏实时预览）。
 - **10 款现代终端：** 全面支持 Terminal.app、iTerm2、Ghostty、Warp（`new_tab` / `new_window`）、Kitty（`--single-instance --instance-group 1`）、Alacritty、WezTerm、Tabby、Hyper、Rio，支持新标签页/新窗口与可选打开后自动清屏。
 - **18 款编辑器 / IDE 与自定义 `.app`：** 区分**默认终端**与**默认编辑器**，精准处理「文件 vs 目录」语义（终端打开文件夹或文件父目录；编辑器直接打开多选文件）。自动探测 VS Code、VS Code Insiders、VSCodium、Cursor、Zed、Sublime Text、Antigravity、BBEdit、Nova、Xcode、Typora、Obsidian、JetBrains 全家桶（GoLand / IntelliJ IDEA / PyCharm / WebStorm / CLion / Android Studio）、Finder 新标签页，并支持自定义 `.app` 与命令模板。
 - **3 组访达前台全局快捷键与实用工具：** 独立配置**在终端打开（`⌘⇧K`）**、**在编辑器打开（`⌘⇧E`）**与**复制路径（`⌘⇧C`）**，可选仅在访达前台生效；支持**复制路径**（纯 POSIX 或 Shell 转义格式）与**快速新建文件**（`.txt`、`.md`、`.go`、`.sh`、`.json`、`.py` 自动递增命名）。
 - **5 大原生 macOS 触发入口：** **访达顶部一级右键菜单**与**原生 FinderSync 访达工具栏按钮**（`KiwiFinderSync.appex`，精准命中多标签页活跃目录、零 AppleScript），双击 `/Applications/Kiwi.app` 直达偏好设置（支持旧版升级一键重授自动化权限与 `app_version` 配置版本自动追踪）、带当前版本号的鲜绿全彩访达通**菜单栏快捷切换器**、原生 `NSServices` + 一键**访达快速操作安装器**，以及完整 `kiwi` CLI（`alias cdf='cd "$(kiwi --finder-path)"'`）。
-- **3 步 60fps 交互引导动画、新版本首次更新日志与双语多主题：** 首次启动展示 3 步原生 GPU 访达引导动画，新版本首次打开自动弹出中英文**更新日志（What's New）**对话框，并支持 **English / 简体中文** 与 **跟随系统 / 浅色 / 深色** 实时切换。
+- **3 步 60fps 交互引导动画、新版本首次更新日志与双语多主题：** 首次启动展示 3 步访达交互引导动画，新版本首次打开自动弹出中英文**更新日志（What's New）**对话框，并支持 **English / 简体中文** 与 **跟随系统 / 浅色 / 深色** 实时切换。
 
 <p align="center">
   <img src="docs/images/kiwi-onboarding-guide.png" alt="kiwi 三步交互式动画设置引导预览" width="820">
@@ -292,7 +291,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 <h3 align="center">blueberry（视窗通）</h3>
 
 <p align="center">
-  纯 Go 跨平台丝滑全屏缩放与色彩滤镜套件，原生支持苹果同款三指双击放大。<br>
+  跨平台丝滑全屏缩放与色彩滤镜套件，原生支持苹果同款三指双击放大。<br>
   当前版本：<a href="https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.5"><strong><code>blueberry-v0.1.5</code></strong></a>
 </p>
 
@@ -305,7 +304,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 - **Windows（`amd64` / `arm64`）：** 硬件 `Magnification.dll` 全屏缩放与色彩滤镜矩阵、`MagSetInputTransform` + UIAccess、精确触控板/触屏双指缩放与惯性平移、三指双击拖动放大、穿透式悬浮 HUD 与多 DPI 适配。
 - **Linux（`amd64` / `arm64`，实验性）：** 自动探测 Wayland/桌面合成器缩放（Hyprland `cursor:zoom_factor`、GNOME Shell `org.gnome.desktop.a11y.magnifier`、KDE KWin Zoom D-Bus），并内置 X11 `XRandR` `SetCrtcTransform` 与 Gamma 色彩滤镜回退。
 - **Android（`arm64-v8a` APK — 1:1 苹果同款全局三指双击放大）：** 基于 `TouchInteractionController` 的系统级无障碍服务，在桌面与任意第三方 App 内全局生效：120Hz Apple 缓出对数曲线**三指双击**丝滑切换 `1.0x ↔ 目标倍率`（绝不误触三指单击）、**三指双击不松手上下拖移**无级连续调倍、**放大态三指平滑漫游**、放大态精准点按打开应用且无缝保持缩放、全屏/窗镜双模式、悬浮倍率胶囊与原生满屏自适应图标。
-- **原生 GPU 界面与多主题：** 满屏深邃宝石蓝莓现代 3D 水果图标、加粗悬停变色 **`视窗通` / `Blueberry`** 品牌标题、6 套 WCAG 高对比主题与中/英文实时切换。
+- **精致界面与多主题：** 满屏深邃宝石蓝莓现代 3D 水果图标、加粗悬停变色 **`视窗通` / `Blueberry`** 品牌标题、6 套 WCAG 高对比主题与中/英文实时切换。
 
 <p align="center">
   <img src="docs/images/blueberry-themes-and-android.png" alt="blueberry 多主题与 Android 真机三指双击放大预览" width="820">

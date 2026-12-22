@@ -1,8 +1,8 @@
 <h1 align="center">feicong/homebrew-tap</h1>
 
 <p align="center">
-  Official public <strong>Homebrew</strong> &amp; <strong>ZeroBrew (<code>zb</code>)</strong> Tap and direct release catalog for Feicong's pure-Go native desktop &amp; mobile apps.<br>
-  Zero WebView · Single Native Binary · No GitHub Token Required.
+  Official public <strong>Homebrew</strong> &amp; <strong>ZeroBrew (<code>zb</code>)</strong> Tap and direct release catalog for Feicong's desktop &amp; mobile apps.<br>
+  Fast Native Desktop &amp; Mobile Apps · Direct Downloads · No GitHub Token Required.
 </p>
 
 <p align="center">
@@ -15,7 +15,6 @@
   <img src="https://img.shields.io/badge/Windows-amd64%20%7C%20arm64-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows">
   <img src="https://img.shields.io/badge/Linux-amd64%20%7C%20arm64-E95420?style=flat-square&logo=linux&logoColor=white" alt="Linux">
   <img src="https://img.shields.io/badge/Android-Phone%20%26%20TV-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android Phone and TV">
-  <img src="https://img.shields.io/badge/Pure%20Go-Single%20Binary-F59F00?style=flat-square&logo=go&logoColor=white" alt="Pure Go Single Binary">
 </p>
 
 ## Quick Tap Setup
@@ -34,8 +33,8 @@ brew tap feicong/tap
 
 | App | Overview | Latest Tag | Platforms | Quick Install |
 | :---: | :--- | :---: | :--- | :--- |
-| <img src="docs/images/apple-icon.png" alt="apple icon" width="40"><br>**`apple`**<br>*(红果通)* | Pure-Go native GPU short-drama &amp; manga player with multi-source aggregation, 1:1 Theater, Floating PiP, LAN DLNA Cast, Adaptive Android Landscape Rotation &amp; Vertical Manga Reader | [`apple-v0.2.1`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.2.1) | macOS · Windows · Linux · Android Phone &amp; TV | `brew install --cask feicong/tap/apple`<br>`brew install feicong/tap/apple`<br>`zb install feicong/tap/apple` |
-| <img src="docs/images/app-icon.png" alt="banana icon" width="40"><br>**`banana`** &amp; **`banana-ns`**<br>*(词元通)* | Pure-Go desktop AI token quota monitor for Claude, Gemini / Antigravity, OpenAI Codex, and xAI Grok (MyGo GPU &amp; NSGo backends) | [`banana-v0.1.3`](https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.3) | macOS · Windows · Linux | `brew install --cask feicong/tap/banana`<br>`brew install --cask feicong/tap/banana-ns`<br>`zb install feicong/tap/banana` |
+| <img src="docs/images/apple-icon.png" alt="apple icon" width="40"><br>**`apple`**<br>*(红果通)* | Cross-platform short-drama &amp; manga player with multi-source aggregation, immersive Theater playback, Floating PiP, LAN DLNA Cast, Adaptive Android Landscape Rotation &amp; Vertical Manga Reader | [`apple-v0.2.1`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.2.1) | macOS · Windows · Linux · Android Phone &amp; TV | `brew install --cask feicong/tap/apple`<br>`brew install feicong/tap/apple`<br>`zb install feicong/tap/apple` |
+| <img src="docs/images/app-icon.png" alt="banana icon" width="40"><br>**`banana`** &amp; **`banana-ns`**<br>*(词元通)* | Desktop AI token quota &amp; usage monitor for Claude, Gemini / Antigravity, OpenAI Codex, and xAI Grok with menu bar stats, floating status strip &amp; budget alerts | [`banana-v0.1.3`](https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.3) | macOS · Windows · Linux | `brew install --cask feicong/tap/banana`<br>`brew install --cask feicong/tap/banana-ns`<br>`zb install feicong/tap/banana` |
 | <img src="docs/images/kiwi-icon.png" alt="kiwi icon" width="40"><br>**`kiwi`**<br>*(访达通)* | Instant macOS Finder-to-Terminal &amp; Editor launcher with native Finder top-level right-click menu, FinderSync toolbar button, animated 3-step setup guide, 10 terminals &amp; 18 editors/IDEs | [`kiwi-v0.2.3`](https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.3) | macOS (Apple Silicon &amp; Intel) | `brew install --cask feicong/tap/kiwi`<br>`brew install feicong/tap/kiwi`<br>`zb install feicong/tap/kiwi` |
 | <img src="docs/images/blueberry-icon.png" alt="blueberry icon" width="40"><br>**`blueberry`**<br>*(视窗通)* | Smooth fullscreen screen magnification &amp; color-filter suite with Apple-style Three-Finger Double-Tap Zoom across Windows, Android &amp; Linux (experimental) | [`blueberry-v0.1.5`](https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.5) | Windows · Android · Linux (exp.) | Windows / Android direct download<br>`brew install feicong/tap/blueberry` *(Linux)* |
 
@@ -46,7 +45,7 @@ brew tap feicong/tap
 Click any app below to expand full screenshots, feature highlights, installation commands, and direct release download links.
 
 <details>
-<summary><strong>apple (红果通)</strong> — Pure-Go Native GPU Short-Drama &amp; Manga Player · <code>apple-v0.2.1</code> · macOS / Windows / Linux / Android Phone &amp; TV</summary>
+<summary><strong>apple (红果通)</strong> — Cross-Platform Short-Drama &amp; Manga Player · <code>apple-v0.2.1</code> · macOS / Windows / Linux / Android Phone &amp; TV</summary>
 
 <br>
 
@@ -57,7 +56,7 @@ Click any app below to expand full screenshots, feature highlights, installation
 <h3 align="center">apple (红果通)</h3>
 
 <p align="center">
-  A pure-Go cross-platform native GPU short-drama &amp; manga client built with MyGo.<br>
+  Cross-platform short-drama &amp; vertical manga player for macOS, Windows, Linux, Android Phone, Tablet, and TV.<br>
   Release: <a href="https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.2.1"><strong><code>apple-v0.2.1</code></strong></a>
 </p>
 
@@ -68,11 +67,11 @@ Click any app below to expand full screenshots, feature highlights, installation
 #### Highlights
 
 - **Default `All` Multi-Source Aggregation:** Concurrently aggregates **Hongguo (`红果`)**, **Fanqie (`番茄短剧`)**, **Hema (`河马`)**, and custom **AppleCMS V10 (`苹果CMS`)** catalogs with automatic deduplication, per-card source pills, **4 channels** (`Live Action` / `Comic` / `AI Drama` / `Manga`), hot rankings, 26 drama tags, and hover `Play` pills.
-- **15-Genre `Manga`, `Free Full Book` Filter & Native Vertical Reader:** Built-in native GPU vertical-scroll manga reader covering 15 manga genres, `Free Full Book` filter, chapter drawer, keyboard navigation (`←`/`→` chapters, `↑`/`↓` smooth scroll), and library bookmarking.
+- **15-Genre `Manga`, `Free Full Book` Filter & Vertical Reader:** Built-in smooth vertical-scroll manga reader covering 15 manga genres, `Free Full Book` filter, chapter drawer, keyboard navigation (`←`/`→` chapters, `↑`/`↓` smooth scroll), and library bookmarking.
 - **Two-Tier RAM + Disk SWR Pre-Cache & 0ms Autocomplete:** Background stale-while-revalidate caching warms multi-channel feeds locally and indexes the **Top-300** titles for instant **0ms** inline search autocomplete (`↑`/`↓`/`Enter`/`Esc`/click), search history, and direct share-link / 19-digit Drama-ID opening.
-- **1:1 Hardware Theater, 60fps Vertical Swipe & Floating PiP:** Hardware-accelerated playback (macOS VideoToolbox + Metal, Windows DXVA + D3D11, Linux VA-API + OpenGL) with **60fps vertical swipe episode switching**, auto-hide HUD, `2x`/`3x` hold-to-boost, and a **Full-Desktop Floating PiP Mini-Player** (double-click to return to Theater).
-- **Pure-Go LAN DLNA Casting & Close Confirmation:** Auto-discovers LAN smart TVs (`SSDP` / `AVTransport`), relays decrypted streams with live resolution switching, and protects active playback with a clean **Close Confirmation** dialog.
-- **Unified Android Adaptive Screen, Landscape Rotation & Fluid GPU Animations:** Single `arm64-v8a` APK (`apple-android-arm64-0.2.1.apk`) adapting across Phone portrait, Phone landscape (single-row compact header, scrollable side rail, cutout-safe insets, adaptive 2–5 col grids), Foldables, Tablets, and 10-Foot dark cinema **Android TV** (`≥900dp × ≥500dp` with D-Pad focus memory), complete with one-tap **Landscape / Portrait** rotation in Theater & Manga Reader, immersive auto-hiding system bars, Screen Orientation settings, and smooth 60–120fps spring/Oklab GPU transitions with haptics.
+- **1:1 Hardware Theater, 60fps Vertical Swipe & Floating PiP:** Hardware-accelerated playback with **60fps vertical swipe episode switching**, auto-hide HUD, `2x`/`3x` hold-to-boost, and a **Full-Desktop Floating PiP Mini-Player** (double-click to return to Theater).
+- **LAN DLNA Casting & Close Confirmation:** Auto-discovers LAN smart TVs (`SSDP` / `AVTransport`), relays decrypted streams with live resolution switching, and protects active playback with a clean **Close Confirmation** dialog.
+- **Unified Android Adaptive Screen, Landscape Rotation & Fluid Animations:** Single `arm64-v8a` APK (`apple-android-arm64-0.2.1.apk`) adapting across Phone portrait, Phone landscape (single-row compact header, scrollable side rail, cutout-safe insets, adaptive 2–5 col grids), Foldables, Tablets, and 10-Foot dark cinema **Android TV** (`≥900dp × ≥500dp` with D-Pad focus memory), complete with one-tap **Landscape / Portrait** rotation in Theater & Manga Reader, immersive auto-hiding system bars, Screen Orientation settings, and smooth 60–120fps animations with haptics.
 
 <p align="center">
   <img src="docs/images/apple-theater-and-manga.png" alt="apple Theater hardware playback, Floating PiP, DLNA Cast, and Native Vertical Manga Reader" width="820">
@@ -127,7 +126,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 </details>
 
 <details>
-<summary><strong>banana &amp; banana-ns (词元通)</strong> — Pure-Go Desktop AI Token Quota Monitor · <code>banana-v0.1.3</code> · macOS / Windows / Linux</summary>
+<summary><strong>banana &amp; banana-ns (词元通)</strong> — Desktop AI Token Quota &amp; Usage Monitor · <code>banana-v0.1.3</code> · macOS / Windows / Linux</summary>
 
 <br>
 
@@ -138,7 +137,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 <h3 align="center">banana &amp; banana-ns (词元通)</h3>
 
 <p align="center">
-  A pure-Go cross-platform desktop AI token quota monitor for <strong>Claude</strong>, <strong>Gemini / Antigravity</strong>, <strong>OpenAI Codex</strong>, and <strong>xAI Grok</strong>.<br>
+  Cross-platform desktop AI token quota &amp; usage monitor for <strong>Claude</strong>, <strong>Gemini / Antigravity</strong>, <strong>OpenAI Codex</strong>, and <strong>xAI Grok</strong>.<br>
   Release: <a href="https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.3"><strong><code>banana-v0.1.3</code></strong></a>
 </p>
 
@@ -154,7 +153,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 - **Popover Menu (`b · a · n · a · n · a`):** Displays every quota tier (5-hour session, weekly, per-model scoped, 24-hour pools), remaining/used percentage, inline **mini burn-rate sparklines**, reset countdown, and in-menu What's New.
 - **Floating Glass Panel & 6 Built-in Themes:** Non-activating always-on-top glass strip with edge-click vertical/horizontal flip, 44pt single-bar or smart 80pt double-bar mode, interactive HSB/RGB/Hex **Color Picker**, and live switching across **Dark**, **System**, **Light**, **Solarized Light**, **Dracula**, and **Banana Gold**.
 - **Pace Forecast, Alerts, What's New & Setup Wizard:** 15-minute burn-rate forecast (`empty in X`), configurable Warning (`65%`) & Critical (`85%`) thresholds, Quiet Hours (DND), auto-detection of Homebrew & ZeroBrew AI CLIs, automatic `app_version` config tracking with bilingual first-launch-of-version **What's New** dialog across both backends, atomic self-updates, and strictly read-only redacted diagnostics.
-- **Dual Pure-Go Backends:** Choose **`banana`** (MyGo native GPU renderer with OS vibrancy) or **`banana-ns`** (NSGo native OS view backend) with 100% feature parity.
+- **Two Desktop Editions:** Choose **`banana`** (Standard Edition with frosted-glass visual effects) or **`banana-ns`** (Native OS UI Edition using classic system controls) with 100% feature parity.
 
 <p align="center">
   <img src="docs/images/themes-showcase.png" alt="banana 6 built-in themes gallery" width="820">
@@ -168,8 +167,8 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 
 ```bash
 # Homebrew Cask — macOS .app bundles
-brew install --cask feicong/tap/banana       # Default — MyGo native GPU backend (/Applications/banana.app)
-brew install --cask feicong/tap/banana-ns    # Optional — NSGo native-view backend (/Applications/banana-ns.app)
+brew install --cask feicong/tap/banana       # Standard Edition (/Applications/banana.app)
+brew install --cask feicong/tap/banana-ns    # Native OS UI Edition (/Applications/banana-ns.app)
 
 # Homebrew Formula — macOS & Linux single-file binaries
 brew install feicong/tap/banana
@@ -184,7 +183,7 @@ zb install feicong/tap/banana-ns
 
 All 20 platform artifacts (`banana` + `banana-ns`) and `SHA256SUMS.txt` are hosted in [`banana-v0.1.3`](https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.3):
 
-| Platform | Package Type | `banana` (MyGo GPU) | `banana-ns` (NSGo Native-View) |
+| Platform | Package Type | `banana` (Standard Edition) | `banana-ns` (Native OS UI Edition) |
 | :--- | :--- | :--- | :--- |
 | **macOS Apple Silicon (`arm64`)** | One-click `.pkg` installer | [banana-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-darwin-arm64.pkg) | [banana-ns-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-ns-darwin-arm64.pkg) |
 | **macOS Intel (`amd64`)** | One-click `.pkg` installer | [banana-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-darwin-amd64.pkg) | [banana-ns-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-ns-darwin-amd64.pkg) |
@@ -218,7 +217,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 <h3 align="center">kiwi (访达通)</h3>
 
 <p align="center">
-  Instant macOS Finder-to-Terminal &amp; Editor launcher — 100% Pure Go, single binary, native GPU UI.<br>
+  Instant macOS Finder-to-Terminal &amp; Editor launcher with native Finder right-click menu &amp; toolbar integration.<br>
   Release: <a href="https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.3"><strong><code>kiwi-v0.2.3</code></strong></a>
 </p>
 
@@ -228,12 +227,12 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 
 #### Highlights
 
-- **Finder Top-Level Right-Click Menu (`KiwiFinderSync.appex`) + Animated 3-Step Guided Setup:** Embedded sandboxed macOS Finder Sync Extension adds direct **top-level** Finder context menu entries (never buried inside Services or Quick Actions): right-click file(s) to open directly in your configured **Editor** (`Open in <Editor>`), or right-click a folder / empty folder background to open your configured **Terminal** (`Open in <Terminal>`) across Macintosh HD, Home, and external volumes — accompanied by an interactive GPU-animated 3-step **Guided Setup** in *Finder & Triggers* (one-click registration → animated System Settings toggle walkthrough with 1.5s live status auto-polling → live top-level Finder context menu preview).
+- **Finder Top-Level Right-Click Menu (`KiwiFinderSync.appex`) + Animated 3-Step Guided Setup:** Built-in macOS Finder extension adds direct **top-level** Finder context menu entries (never buried inside Services or Quick Actions): right-click file(s) to open directly in your configured **Editor** (`Open in <Editor>`), or right-click a folder / empty folder background to open your configured **Terminal** (`Open in <Terminal>`) across Macintosh HD, Home, and external volumes — accompanied by an interactive animated 3-step **Guided Setup** in *Finder & Triggers* (one-click registration → animated System Settings toggle walkthrough with 1.5s live status auto-polling → live top-level Finder context menu preview).
 - **10 Modern Terminals:** Terminal.app, iTerm2, Ghostty, Warp (`new_tab` / `new_window`), Kitty (`--single-instance --instance-group 1`), Alacritty, WezTerm, Tabby, Hyper, and Rio — with New Tab vs New Window & optional clear-on-open.
 - **18 Editors & IDEs + Custom `.app` Support:** Independent **Default Terminal** and **Default Editor** with smart file-vs-directory semantics (Terminals resolve files to parent folder; Editors open selected files directly with multi-select). Auto-detects VS Code, VS Code Insiders, VSCodium, Cursor, Zed, Sublime Text, Antigravity, BBEdit, Nova, Xcode, Typora, Obsidian, JetBrains (GoLand, IntelliJ IDEA, PyCharm, WebStorm, CLion, Android Studio), Finder New Tab, plus custom `.app` entries and custom command templates.
 - **3 Finder-Frontmost Global Shortcuts & Utilities:** Dedicated shortcuts for **Open in Terminal (`⌘⇧K`)**, **Open in Editor (`⌘⇧E`)**, and **Copy Path (`⌘⇧C`)** with optional Finder-frontmost guard; **Copy Path** (plain POSIX or shell-escaped); and **Quick New File** (`.txt`, `.md`, `.go`, `.sh`, `.json`, `.py` with auto-incrementing names).
 - **5 Native macOS Trigger Paths:** **Finder Top-Level Right-Click Menu** & **Native FinderSync Toolbar Button** (`KiwiFinderSync.appex` — accurate active-tab resolution across multi-tab Finder windows with zero AppleScript), double-clicking `/Applications/Kiwi.app` opens Preferences directly (with upgrade-friendly one-click TCC re-authorization & `app_version` config tracking), vibrant full-color green kiwi fruit **Menu Bar Quick Switcher** with live version header, native `NSServices` + one-click **Quick Action installer**, and the full `kiwi` CLI (`alias cdf='cd "$(kiwi --finder-path)"'`).
-- **3-Step 60fps Animated Setup Guide, First-Launch What's New & Bilingual UI:** Interactive native GPU Finder onboarding animation, automatic first-launch-of-version bilingual **What's New** changelog dialog, plus live **English / 简体中文** and **System / Light / Dark** switching.
+- **3-Step 60fps Animated Setup Guide, First-Launch What's New & Bilingual UI:** Interactive Finder onboarding animation, automatic first-launch-of-version bilingual **What's New** changelog dialog, plus live **English / 简体中文** and **System / Light / Dark** switching.
 
 <p align="center">
   <img src="docs/images/kiwi-onboarding-guide.png" alt="kiwi 3-step Interactive Animated Setup Guide" width="820">
@@ -305,7 +304,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 - **Windows (`amd64` / `arm64`):** Hardware `Magnification.dll` fullscreen zoom & color-filter matrix, `MagSetInputTransform` + UIAccess, Precision Touchpad / Touchscreen pinch & inertia pan, three-finger double-tap & drag zoom, click-through HUD, and multi-DPI support.
 - **Linux (`amd64` / `arm64`, Experimental):** Auto-detects Wayland/DE compositors (Hyprland `cursor:zoom_factor`, GNOME Shell `org.gnome.desktop.a11y.magnifier`, KDE KWin Zoom D-Bus) plus X11 `XRandR` `SetCrtcTransform` & Gamma color filter fallback.
 - **Android (`arm64-v8a` APK — 1:1 iOS Global Three-Finger Zoom):** System-wide `AccessibilityService` with `TouchInteractionController` working globally across home screen & all apps: 120Hz Apple ease-out **3-finger double-tap** toggle (`1.0x ↔ targetZoom`, never single-tap), **3-finger double-tap & hold vertical drag** continuous scaling, **3-finger zoomed pan**, accurate zoomed app-icon tapping with zoom persistence, Fullscreen & Window Lens modes, translucent floating Zoom HUD, and adaptive full-bleed blueberry icon.
-- **Native GPU UI & Bilingual Themes:** Modern full-bleed 3D sapphire blueberry fruit icon, ExtraBold hover color-shift **`视窗通` / `Blueberry`** header, 6 WCAG themes, and live **English / 简体中文** switching.
+- **Refined UI & Bilingual Themes:** Modern full-bleed 3D sapphire blueberry fruit icon, ExtraBold hover color-shift **`视窗通` / `Blueberry`** header, 6 WCAG themes, and live **English / 简体中文** switching.
 
 <p align="center">
   <img src="docs/images/blueberry-themes-and-android.png" alt="blueberry themes and live Android 3-finger zoom showcase" width="820">

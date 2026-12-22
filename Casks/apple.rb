@@ -13,7 +13,7 @@ cask "apple" do
 
   name "Apple"
   name "红果通"
-  desc "Pure-Go cross-platform native GPU short-drama & manga player (红果通)"
+  desc "Cross-platform short-drama & manga player (红果通)"
   homepage "https://github.com/feicong/homebrew-tap"
 
   depends_on macos: :ventura

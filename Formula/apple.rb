@@ -1,5 +1,5 @@
 class Apple < Formula
-  desc "Pure-Go cross-platform native GPU short-drama & manga player (红果通)"
+  desc "Cross-platform short-drama & manga player (红果通)"
   homepage "https://github.com/feicong/homebrew-tap"
   version "0.2.1"
 
