@@ -1,9 +1,9 @@
 cask "kiwi" do
-  version "0.1.0"
+  version "0.2.0"
   arch arm: "arm64", intel: "amd64"
 
-  sha256 arm:   "03868c9e3030cbb060fae6a8b8ef95d5e77537b45bbd6d13da2edd4f1607ea53",
-         intel: "b50625b88ca81cdcaa4f7d03d3f364cb031891fc21c0f95f5729bddc85917c25"
+  sha256 arm:   "29a92b5176e441a18dbae5b96cdde3e85b107c8ed7915906ad26281913be5bb9",
+         intel: "fd7f5e3ac48d29a7a97f5515cdd8ccca947da4160b6d2e7dfbe81d652a48956b"
 
   url "https://github.com/feicong/homebrew-tap/releases/download/kiwi-v#{version}/kiwi-darwin-#{arch}.app.zip"
   name "Kiwi"
@@ -30,5 +30,9 @@ cask "kiwi" do
       System Settings -> Privacy & Security -> Open Anyway
     Or run:
       xattr -dr com.apple.quarantine /Applications/Kiwi.app
+
+    To enable the top-level Finder right-click menu (KiwiFinderSync.appex), open
+    Kiwi Preferences -> Finder & Triggers -> Enable Extension, or enable Kiwi in:
+      System Settings -> Login Items & Extensions -> Finder Extensions
   EOS
 end
