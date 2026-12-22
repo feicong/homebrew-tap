@@ -27,7 +27,7 @@ brew tap feicong/tap
 
 - **Homebrew Cask (macOS `.app`):** Installs native `.app` bundles into `/Applications/`.
 - **Homebrew & [ZeroBrew (`zb`)](https://github.com/lucasgelfond/zerobrew) Formula:** Installs standalone single-file binaries.
-- **Per-App Release Convention (`<app>-v<a.b.c>`):** Every app publishes on its own versioned GitHub Release tag (`apple-v0.2.1`, `banana-v0.1.2`, `kiwi-v0.2.3`, `blueberry-v0.1.5`) with dedicated `SHA256SUMS.txt` manifests hosted publicly on [`feicong/homebrew-tap` Releases](https://github.com/feicong/homebrew-tap/releases) — **no authentication required**.
+- **Per-App Release Convention (`<app>-v<a.b.c>`):** Every app publishes on its own versioned GitHub Release tag (`apple-v0.2.1`, `banana-v0.1.3`, `kiwi-v0.2.3`, `blueberry-v0.1.5`) with dedicated `SHA256SUMS.txt` manifests hosted publicly on [`feicong/homebrew-tap` Releases](https://github.com/feicong/homebrew-tap/releases) — **no authentication required**.
 - **Gatekeeper Note (macOS):** Apps are ad-hoc signed. If macOS Gatekeeper prompts on first launch, open **System Settings → Privacy & Security → Open Anyway**, or run `xattr -dr com.apple.quarantine /Applications/<App>.app`.
 
 ## Apps Directory
@@ -35,7 +35,7 @@ brew tap feicong/tap
 | App | Overview | Latest Tag | Platforms | Quick Install |
 | :---: | :--- | :---: | :--- | :--- |
 | <img src="docs/images/apple-icon.png" alt="apple icon" width="40"><br>**`apple`**<br>*(红果通)* | Pure-Go native GPU short-drama &amp; manga player with multi-source aggregation, 1:1 Theater, Floating PiP, LAN DLNA Cast, Adaptive Android Landscape Rotation &amp; Vertical Manga Reader | [`apple-v0.2.1`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.2.1) | macOS · Windows · Linux · Android Phone &amp; TV | `brew install --cask feicong/tap/apple`<br>`brew install feicong/tap/apple`<br>`zb install feicong/tap/apple` |
-| <img src="docs/images/app-icon.png" alt="banana icon" width="40"><br>**`banana`** &amp; **`banana-ns`**<br>*(词元通)* | Pure-Go desktop AI token quota monitor for Claude, Gemini / Antigravity, OpenAI Codex, and xAI Grok (MyGo GPU &amp; NSGo backends) | [`banana-v0.1.2`](https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.2) | macOS · Windows · Linux | `brew install --cask feicong/tap/banana`<br>`brew install --cask feicong/tap/banana-ns`<br>`zb install feicong/tap/banana` |
+| <img src="docs/images/app-icon.png" alt="banana icon" width="40"><br>**`banana`** &amp; **`banana-ns`**<br>*(词元通)* | Pure-Go desktop AI token quota monitor for Claude, Gemini / Antigravity, OpenAI Codex, and xAI Grok (MyGo GPU &amp; NSGo backends) | [`banana-v0.1.3`](https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.3) | macOS · Windows · Linux | `brew install --cask feicong/tap/banana`<br>`brew install --cask feicong/tap/banana-ns`<br>`zb install feicong/tap/banana` |
 | <img src="docs/images/kiwi-icon.png" alt="kiwi icon" width="40"><br>**`kiwi`**<br>*(访达通)* | Instant macOS Finder-to-Terminal &amp; Editor launcher with native Finder top-level right-click menu, FinderSync toolbar button, animated 3-step setup guide, 10 terminals &amp; 18 editors/IDEs | [`kiwi-v0.2.3`](https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.3) | macOS (Apple Silicon &amp; Intel) | `brew install --cask feicong/tap/kiwi`<br>`brew install feicong/tap/kiwi`<br>`zb install feicong/tap/kiwi` |
 | <img src="docs/images/blueberry-icon.png" alt="blueberry icon" width="40"><br>**`blueberry`**<br>*(视窗通)* | Smooth fullscreen screen magnification &amp; color-filter suite with Apple-style Three-Finger Double-Tap Zoom across Windows, Android &amp; Linux (experimental) | [`blueberry-v0.1.5`](https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.5) | Windows · Android · Linux (exp.) | Windows / Android direct download<br>`brew install feicong/tap/blueberry` *(Linux)* |
 
@@ -127,7 +127,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 </details>
 
 <details>
-<summary><strong>banana &amp; banana-ns (词元通)</strong> — Pure-Go Desktop AI Token Quota Monitor · <code>banana-v0.1.2</code> · macOS / Windows / Linux</summary>
+<summary><strong>banana &amp; banana-ns (词元通)</strong> — Pure-Go Desktop AI Token Quota Monitor · <code>banana-v0.1.3</code> · macOS / Windows / Linux</summary>
 
 <br>
 
@@ -139,7 +139,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 
 <p align="center">
   A pure-Go cross-platform desktop AI token quota monitor for <strong>Claude</strong>, <strong>Gemini / Antigravity</strong>, <strong>OpenAI Codex</strong>, and <strong>xAI Grok</strong>.<br>
-  Release: <a href="https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.2"><strong><code>banana-v0.1.2</code></strong></a>
+  Release: <a href="https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.3"><strong><code>banana-v0.1.3</code></strong></a>
 </p>
 
 <p align="center">
@@ -153,7 +153,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 - **Menu Bar & System Tray:** Crisp 2x Retina macOS menu bar item with golden banana emblem and live bold percentages (`12–20pt` size slider); dynamic quota-ring tray badge on Windows & Linux with instant right-click quick menu.
 - **Popover Menu (`b · a · n · a · n · a`):** Displays every quota tier (5-hour session, weekly, per-model scoped, 24-hour pools), remaining/used percentage, inline **mini burn-rate sparklines**, reset countdown, and in-menu What's New.
 - **Floating Glass Panel & 6 Built-in Themes:** Non-activating always-on-top glass strip with edge-click vertical/horizontal flip, 44pt single-bar or smart 80pt double-bar mode, interactive HSB/RGB/Hex **Color Picker**, and live switching across **Dark**, **System**, **Light**, **Solarized Light**, **Dracula**, and **Banana Gold**.
-- **Pace Forecast, Alerts & Setup Wizard:** 15-minute burn-rate forecast (`empty in X`), configurable Warning (`65%`) & Critical (`85%`) thresholds, Quiet Hours (DND), auto-detection of Homebrew & ZeroBrew AI CLIs, atomic self-updates, and redacted diagnostics.
+- **Pace Forecast, Alerts, What's New & Setup Wizard:** 15-minute burn-rate forecast (`empty in X`), configurable Warning (`65%`) & Critical (`85%`) thresholds, Quiet Hours (DND), auto-detection of Homebrew & ZeroBrew AI CLIs, automatic `app_version` config tracking with bilingual first-launch-of-version **What's New** dialog across both backends, atomic self-updates, and strictly read-only redacted diagnostics.
 - **Dual Pure-Go Backends:** Choose **`banana`** (MyGo native GPU renderer with OS vibrancy) or **`banana-ns`** (NSGo native OS view backend) with 100% feature parity.
 
 <p align="center">
@@ -180,27 +180,27 @@ zb install feicong/tap/banana
 zb install feicong/tap/banana-ns
 ```
 
-#### Direct Downloads (`banana-v0.1.2`)
+#### Direct Downloads (`banana-v0.1.3`)
 
-All 20 platform artifacts (`banana` + `banana-ns`) and `SHA256SUMS.txt` are hosted in [`banana-v0.1.2`](https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.2):
+All 20 platform artifacts (`banana` + `banana-ns`) and `SHA256SUMS.txt` are hosted in [`banana-v0.1.3`](https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.3):
 
 | Platform | Package Type | `banana` (MyGo GPU) | `banana-ns` (NSGo Native-View) |
 | :--- | :--- | :--- | :--- |
-| **macOS Apple Silicon (`arm64`)** | One-click `.pkg` installer | [banana-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.2/banana-darwin-arm64.pkg) | [banana-ns-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.2/banana-ns-darwin-arm64.pkg) |
-| **macOS Intel (`amd64`)** | One-click `.pkg` installer | [banana-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.2/banana-darwin-amd64.pkg) | [banana-ns-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.2/banana-ns-darwin-amd64.pkg) |
-| **macOS Apple Silicon (`arm64`)** | Portable `.app.zip` bundle | [banana-darwin-arm64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.2/banana-darwin-arm64.app.zip) | [banana-darwin-arm64-ns.app.zip](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.2/banana-darwin-arm64-ns.app.zip) |
-| **macOS Intel (`amd64`)** | Portable `.app.zip` bundle | [banana-darwin-amd64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.2/banana-darwin-amd64.app.zip) | [banana-darwin-amd64-ns.app.zip](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.2/banana-darwin-amd64-ns.app.zip) |
-| **macOS Apple Silicon (`arm64`)** | Single-file binary | [banana-darwin-arm64](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.2/banana-darwin-arm64) | [banana-darwin-arm64-ns](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.2/banana-darwin-arm64-ns) |
-| **macOS Intel (`amd64`)** | Single-file binary | [banana-darwin-amd64](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.2/banana-darwin-amd64) | [banana-darwin-amd64-ns](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.2/banana-darwin-amd64-ns) |
-| **Windows x64 (`amd64`)** | Single GUI `.exe` | [banana-windows-amd64.exe](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.2/banana-windows-amd64.exe) | [banana-windows-amd64-ns.exe](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.2/banana-windows-amd64-ns.exe) |
-| **Windows ARM64 (`arm64`)** | Single GUI `.exe` | [banana-windows-arm64.exe](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.2/banana-windows-arm64.exe) | [banana-windows-arm64-ns.exe](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.2/banana-windows-arm64-ns.exe) |
-| **Linux x64 (`amd64`)** | Single-file binary | [banana-linux-amd64](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.2/banana-linux-amd64) | [banana-linux-amd64-ns](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.2/banana-linux-amd64-ns) |
-| **Linux ARM64 (`arm64`)** | Single-file binary | [banana-linux-arm64](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.2/banana-linux-arm64) | [banana-linux-arm64-ns](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.2/banana-linux-arm64-ns) |
-| **Checksums** | SHA-256 manifest | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.2/SHA256SUMS.txt) | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.2/SHA256SUMS.txt) |
+| **macOS Apple Silicon (`arm64`)** | One-click `.pkg` installer | [banana-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-darwin-arm64.pkg) | [banana-ns-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-ns-darwin-arm64.pkg) |
+| **macOS Intel (`amd64`)** | One-click `.pkg` installer | [banana-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-darwin-amd64.pkg) | [banana-ns-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-ns-darwin-amd64.pkg) |
+| **macOS Apple Silicon (`arm64`)** | Portable `.app.zip` bundle | [banana-darwin-arm64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-darwin-arm64.app.zip) | [banana-darwin-arm64-ns.app.zip](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-darwin-arm64-ns.app.zip) |
+| **macOS Intel (`amd64`)** | Portable `.app.zip` bundle | [banana-darwin-amd64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-darwin-amd64.app.zip) | [banana-darwin-amd64-ns.app.zip](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-darwin-amd64-ns.app.zip) |
+| **macOS Apple Silicon (`arm64`)** | Single-file binary | [banana-darwin-arm64](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-darwin-arm64) | [banana-darwin-arm64-ns](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-darwin-arm64-ns) |
+| **macOS Intel (`amd64`)** | Single-file binary | [banana-darwin-amd64](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-darwin-amd64) | [banana-darwin-amd64-ns](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-darwin-amd64-ns) |
+| **Windows x64 (`amd64`)** | Single GUI `.exe` | [banana-windows-amd64.exe](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-windows-amd64.exe) | [banana-windows-amd64-ns.exe](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-windows-amd64-ns.exe) |
+| **Windows ARM64 (`arm64`)** | Single GUI `.exe` | [banana-windows-arm64.exe](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-windows-arm64.exe) | [banana-windows-arm64-ns.exe](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-windows-arm64-ns.exe) |
+| **Linux x64 (`amd64`)** | Single-file binary | [banana-linux-amd64](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-linux-amd64) | [banana-linux-amd64-ns](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-linux-amd64-ns) |
+| **Linux ARM64 (`arm64`)** | Single-file binary | [banana-linux-arm64](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-linux-arm64) | [banana-linux-arm64-ns](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/banana-linux-arm64-ns) |
+| **Checksums** | SHA-256 manifest | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/SHA256SUMS.txt) | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/SHA256SUMS.txt) |
 
 ```bash
 # Verify downloaded banana artifacts against SHA256SUMS.txt
-curl -fsSLO https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.2/SHA256SUMS.txt
+curl -fsSLO https://github.com/feicong/homebrew-tap/releases/download/banana-v0.1.3/SHA256SUMS.txt
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 ```
 
