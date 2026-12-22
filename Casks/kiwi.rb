@@ -1,9 +1,9 @@
 cask "kiwi" do
-  version "0.2.1"
+  version "0.2.2"
   arch arm: "arm64", intel: "amd64"
 
-  sha256 arm:   "38ca3bdd3bf76286430da6217b797d00ff977b5d16857cce8190b007ca2f7ba8",
-         intel: "9e7ddc0318251a08c22aab944a24ec8febd9df9aff439e5c7883d6a5443711bd"
+  sha256 arm:   "1912d881c613264b94c8cd51d9adc349fb62c0a8067ddee343398ee71c9fb950",
+         intel: "6bb5bd844260953c0d94530ab2b17da26471bdd63b187784cbf4a307ec0b99ca"
 
   url "https://github.com/feicong/homebrew-tap/releases/download/kiwi-v#{version}/kiwi-darwin-#{arch}.app.zip"
   name "Kiwi"
