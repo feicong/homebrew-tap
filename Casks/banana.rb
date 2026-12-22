@@ -1,13 +1,13 @@
 cask "banana" do
-  version "0.1.4"
+  version "0.1.5"
 
   on_arm do
-    sha256 "e6677a6b44798060e5b5e7aeb3f299ae49b4350f9d51f93fb304d5db2dea8de3"
+    sha256 "92733557d10062c56e94d98ac9aa4da2effbbff1dcd83e43d7bcc4c636860de8"
     url "https://github.com/feicong/homebrew-tap/releases/download/banana-v#{version}/banana-darwin-arm64.app.zip"
   end
 
   on_intel do
-    sha256 "ecd8983acb64cfddfaeaf0d1893d1b51f7e533da6745db3f090562f4719a995c"
+    sha256 "bb1b1efc6356f13f845aece20206062a5be70fbf6106eb92dbe52ab6a8fd1bb6"
     url "https://github.com/feicong/homebrew-tap/releases/download/banana-v#{version}/banana-darwin-amd64.app.zip"
   end
 
