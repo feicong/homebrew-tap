@@ -26,14 +26,14 @@ brew tap feicong/tap
 
 - **Homebrew Cask (macOS `.app`):** Installs native `.app` bundles into `/Applications/`.
 - **Homebrew & [ZeroBrew (`zb`)](https://github.com/lucasgelfond/zerobrew) Formula:** Installs standalone single-file binaries.
-- **Per-App Release Convention (`<app>-v<a.b.c>`):** Every app publishes on its own versioned GitHub Release tag (`apple-v0.4.1`, `banana-v0.1.5`, `kiwi-v0.2.6`, `blueberry-v0.1.6`) with dedicated `SHA256SUMS.txt` manifests hosted publicly on [`feicong/homebrew-tap` Releases](https://github.com/feicong/homebrew-tap/releases) — **no authentication required**.
+- **Per-App Release Convention (`<app>-v<a.b.c>`):** Every app publishes on its own versioned GitHub Release tag (`apple-v0.4.0`, `banana-v0.1.5`, `kiwi-v0.2.6`, `blueberry-v0.1.6`) with dedicated `SHA256SUMS.txt` manifests hosted publicly on [`feicong/homebrew-tap` Releases](https://github.com/feicong/homebrew-tap/releases) — **no authentication required**.
 - **Gatekeeper Note (macOS):** Apps are ad-hoc signed. If macOS Gatekeeper prompts on first launch, open **System Settings → Privacy & Security → Open Anyway**, or run `xattr -dr com.apple.quarantine /Applications/<App>.app`.
 
 ## Apps Directory
 
 | App | Overview | Latest Tag | Platforms | Quick Install |
 | :---: | :--- | :---: | :--- | :--- |
-| <img src="docs/images/apple-icon.png" alt="apple icon" width="40"><br>**`apple`**<br>*(红果通)* | Cross-platform short-drama &amp; manga player with multi-source aggregation, resolution-aware Auto Fill fullscreen, multi-season switcher, curated Editor's Picks, 1:1 split-screen episode drawer, Lock Binge Mode, Downloads Delete-All &amp; Vertical Manga Reader | [`apple-v0.4.1`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.4.1) | macOS · Windows · Linux · Android Phone &amp; TV | `brew install --cask feicong/tap/apple`<br>`brew install feicong/tap/apple`<br>`zb install feicong/tap/apple` |
+| <img src="docs/images/apple-icon.png" alt="apple icon" width="40"><br>**`apple`**<br>*(红果通)* | Cross-platform short-drama &amp; manga player with multi-source aggregation, resolution-aware Auto Fill fullscreen, multi-season switcher, curated Editor's Picks, 1:1 split-screen episode drawer, Lock Binge Mode, Downloads Delete-All &amp; Vertical Manga Reader | [`apple-v0.4.0`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.4.0) | macOS · Windows · Linux · Android Phone &amp; TV | `brew install --cask feicong/tap/apple`<br>`brew install feicong/tap/apple`<br>`zb install feicong/tap/apple` |
 | <img src="docs/images/app-icon.png" alt="banana icon" width="40"><br>**`banana`** &amp; **`banana-ns`**<br>*(词元通)* | Desktop AI token quota &amp; usage monitor for Claude, Gemini / Antigravity, OpenAI Codex, and xAI Grok with menu bar stats, floating status strip &amp; budget alerts | [`banana-v0.1.5`](https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.5) | macOS · Windows · Linux | `brew install --cask feicong/tap/banana`<br>`brew install --cask feicong/tap/banana-ns`<br>`zb install feicong/tap/banana` |
 | <img src="docs/images/kiwi-icon.png" alt="kiwi icon" width="40"><br>**`kiwi`**<br>*(访达通)* | Instant macOS Finder-to-Terminal &amp; Editor launcher with full-color green kiwi right-click menu, native Finder toolbar button, animated 3-step setup guide, 10 terminals &amp; 18 editors/IDEs | [`kiwi-v0.2.6`](https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.6) | macOS (Apple Silicon &amp; Intel) | `brew install --cask feicong/tap/kiwi`<br>`brew install feicong/tap/kiwi`<br>`zb install feicong/tap/kiwi` |
 | <img src="docs/images/blueberry-icon.png" alt="blueberry icon" width="40"><br>**`blueberry`**<br>*(视窗通)* | Smooth fullscreen screen magnification &amp; color-filter suite with Apple-style Three-Finger Double-Tap Zoom across Windows, Android &amp; Linux (experimental) | [`blueberry-v0.1.6`](https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.6) | Windows · Android · Linux (exp.) | Windows / Android direct download<br>`brew install feicong/tap/blueberry` *(Linux)* |
@@ -45,7 +45,7 @@ brew tap feicong/tap
 Click any app below to expand full screenshots, feature highlights, installation commands, and direct release download links.
 
 <details>
-<summary><strong>apple (红果通)</strong> — Cross-Platform Short-Drama &amp; Manga Player · <code>apple-v0.4.1</code> · macOS / Windows / Linux / Android Phone &amp; TV</summary>
+<summary><strong>apple (红果通)</strong> — Cross-Platform Short-Drama &amp; Manga Player · <code>apple-v0.4.0</code> · macOS / Windows / Linux / Android Phone &amp; TV</summary>
 
 <br>
 
@@ -57,7 +57,7 @@ Click any app below to expand full screenshots, feature highlights, installation
 
 <p align="center">
   Cross-platform short-drama &amp; vertical manga player for macOS, Windows, Linux, Android Phone, Tablet, and TV.<br>
-  Release: <a href="https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.4.1"><strong><code>apple-v0.4.1</code></strong></a>
+  Release: <a href="https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.4.0"><strong><code>apple-v0.4.0</code></strong></a>
 </p>
 
 <p align="center">
@@ -71,11 +71,11 @@ Click any app below to expand full screenshots, feature highlights, installation
 - **Two-Tier RAM + Disk SWR Pre-Cache & 0ms Autocomplete:** Background stale-while-revalidate caching warms multi-channel feeds locally and indexes the **Top-300** titles for instant **0ms** inline search autocomplete (`↑`/`↓`/`Enter`/`Esc`/click), search history, and direct share-link / 19-digit Drama-ID opening.
 - **Resolution-Aware Auto Fill Fullscreen, Multi-Season Switcher & Curated Editor's Picks:**
   - **Smart Resolution-Aware Scaling (`Auto Fill` default):** Automatically analyzes video vs viewport aspect ratio across Desktop and Android to protect heads & subtitles (zero one-sided or top/bottom clipping on vertical dramas on wide screens or landscape videos on portrait phones, while keeping `9:16` portrait full-bleed on phones), plus explicit `Center Crop`, `Aspect Fit`, and `Stretch Fill` modes.
-  - **Adaptive Multi-Season & Anthology Switcher:** Automatically discovers complete sibling seasons and `之`-anthology installments with strict deduplication, rendering a low-height 4-column wrap grid (zero horizontal scrollbar) with expand/collapse for numbered series and clean 1-per-row full-width titles for named anthology series across Desktop, Mobile, and Android TV — with seamless next-season handoff.
-  - **Curated Editor's Picks (`店长推荐`):** Dedicated Discover channel right next to `Manga` showcasing 36 100%-verified `★★★★` / `★★★★★` dramas with drawn star glyphs across every card & season, review notes in Theater/Episode sheets, upgraded Fanqie & Hongguo search coverage, and direct 1-click playback.
-- **1:1 Split-Screen Episode Drawer, Bottom-Docked Mobile Controls, Instant Watch History Persistence & Lock Binge Mode:** Hardware-accelerated Theater with **1:1 finger-tracking vertical drawer episode pager** (drag halfway to preview half current episode + half next/prev episode with smooth commit/snap-back), **bottom-docked Mobile/Android playback controls** (`Prev · Play/Pause · Next` tucked cleanly along the bottom dock so the center video stage stays unobstructed), **instant real-time Watch History persistence** (every episode switch, swipe, auto-next, pause, exit, and backgrounding saves immediately without stale overwrites across Desktop, Mobile, and TV), **press-and-hold `2.0x`/`3.0x` speed boost**, **horizontal drag-to-seek** preview, **single-finger & two-finger double-tap fullscreen**, optional **left/right edge brightness & volume swipe** (default OFF in Settings so vertical swipe anywhere switches episodes), **right-side Screen Lock Binge Mode** (anti-accidental-touch auto-play through series finale with Toast feedback), and a **Floating PiP Mini-Player**.
-- **Downloads Manager (Delete All + Confirmation), LAN DLNA Casting & Cumulative What's New:** One-click **Delete All Downloads** with mandatory confirmation dialog (cancels active tasks & safely clears local files), auto-discovered LAN DLNA TV casting, **Close Confirmation** dialog, and a clean single-textbox bilingual **What's New** dialog preserving full reverse-chronological version history (latest version first, separated by version headers).
-- **Unified Android Adaptive Screen & Fixed Release Signing:** Single `arm64-v8a` APK (`apple-android-arm64-0.4.1.apk`) with fixed release signing for seamless in-place upgrades, adapting across Phone portrait, Phone landscape (single-row compact header, scrollable side rail, cutout-safe insets, adaptive 2–5 col grids), Foldables, Tablets, and 10-Foot dark cinema **Android TV** (`≥900dp × ≥500dp` with D-Pad focus memory), complete with one-tap **Landscape / Portrait** rotation, edge-to-edge zero-bar fullscreen, and smooth 60–120fps animations with haptics.
+  - **Multi-Season Drama List & 1-Click Cross-Season Switching:** Automatically discovers sibling seasons across providers and displays a quick-switch season pill bar and full `Seasons (N)` tab in Desktop Theater, Mobile Episode Sheet, and Android TV Drawer — with seamless next-season handoff.
+  - **Curated Editor's Picks (`店长推荐`):** Dedicated Discover channel right next to `Manga` showcasing 37 curated 4★–5★ dramas with star badges across every card & season, review notes in Theater/Episode sheets, and direct 1-click playback.
+- **1:1 Split-Screen Episode Drawer, Stage Gestures & Lock Binge Mode:** Hardware-accelerated Theater with **1:1 finger-tracking vertical drawer episode pager** (drag halfway to preview half current episode + half next/prev episode with smooth commit/snap-back), **press-and-hold `2.0x`/`3.0x` speed boost**, **horizontal drag-to-seek** preview, **single-finger & two-finger double-tap fullscreen**, optional **left/right edge brightness & volume swipe** (default OFF in Settings so vertical swipe anywhere switches episodes), **right-side Screen Lock Binge Mode** (anti-accidental-touch auto-play through series finale with Toast feedback), and a **Floating PiP Mini-Player**.
+- **Downloads Manager (Delete All + Confirmation), LAN DLNA Casting & Single-Textbox What's New:** One-click **Delete All Downloads** with mandatory confirmation dialog (cancels active tasks & safely clears local files), auto-discovered LAN DLNA TV casting, **Close Confirmation** dialog, and a clean single-textbox bilingual **What's New** dialog on first launch of a new version.
+- **Unified Android Adaptive Screen & Fixed Release Signing:** Single `arm64-v8a` APK (`apple-android-arm64-0.4.0.apk`) with fixed release signing for seamless in-place upgrades, adapting across Phone portrait, Phone landscape (single-row compact header, scrollable side rail, cutout-safe insets, adaptive 2–5 col grids), Foldables, Tablets, and 10-Foot dark cinema **Android TV** (`≥900dp × ≥500dp` with D-Pad focus memory), complete with one-tap **Landscape / Portrait** rotation, edge-to-edge zero-bar fullscreen, and smooth 60–120fps animations with haptics.
 
 <p align="center">
   <img src="docs/images/apple-theater-and-manga.png" alt="apple Theater hardware playback, Floating PiP, DLNA Cast, and Native Vertical Manga Reader" width="820">
@@ -98,32 +98,32 @@ brew install feicong/tap/apple
 zb install feicong/tap/apple
 ```
 
-> **Android Phone / Tablet / TV:** Download [`apple-android-arm64-0.4.1.apk`](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.1/apple-android-arm64-0.4.1.apk) directly from `apple-v0.4.1`.
+> **Android Phone / Tablet / TV:** Download [`apple-android-arm64-0.4.0.apk`](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.0/apple-android-arm64-0.4.0.apk) directly from `apple-v0.4.0`.
 >
 > **macOS Gatekeeper:** If prompted on first launch, open **System Settings → Privacy & Security → Open Anyway**, or run `xattr -dr com.apple.quarantine /Applications/Apple.app`.
 
-#### Direct Downloads (`apple-v0.4.1`)
+#### Direct Downloads (`apple-v0.4.0`)
 
-All 11 platform artifacts (10 desktop + Android APK) and `SHA256SUMS.txt` are hosted in [`apple-v0.4.1`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.4.1):
+All 11 platform artifacts (10 desktop + Android APK) and `SHA256SUMS.txt` are hosted in [`apple-v0.4.0`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.4.0):
 
-| Platform | Package Type | Download (`apple-v0.4.1`) |
+| Platform | Package Type | Download (`apple-v0.4.0`) |
 | :--- | :--- | :--- |
-| **macOS Apple Silicon (`arm64`)** | One-click `.pkg` installer | [apple-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.1/apple-darwin-arm64.pkg) |
-| **macOS Intel (`amd64`)** | One-click `.pkg` installer | [apple-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.1/apple-darwin-amd64.pkg) |
-| **macOS Apple Silicon (`arm64`)** | Portable `.app.zip` bundle | [apple-darwin-arm64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.1/apple-darwin-arm64.app.zip) |
-| **macOS Intel (`amd64`)** | Portable `.app.zip` bundle | [apple-darwin-amd64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.1/apple-darwin-amd64.app.zip) |
-| **macOS Apple Silicon (`arm64`)** | Single-file binary | [apple-darwin-arm64](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.1/apple-darwin-arm64) |
-| **macOS Intel (`amd64`)** | Single-file binary | [apple-darwin-amd64](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.1/apple-darwin-amd64) |
-| **Windows x64 (`amd64`)** | Single GUI `.exe` | [apple-windows-amd64.exe](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.1/apple-windows-amd64.exe) |
-| **Windows ARM64 (`arm64`)** | Single GUI `.exe` | [apple-windows-arm64.exe](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.1/apple-windows-arm64.exe) |
-| **Linux x64 (`amd64`)** | Single-file binary | [apple-linux-amd64](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.1/apple-linux-amd64) |
-| **Linux ARM64 (`arm64`)** | Single-file binary | [apple-linux-arm64](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.1/apple-linux-arm64) |
-| **Android Phone / Tablet / TV (`arm64-v8a`)** | Unified `.apk` installer | [apple-android-arm64-0.4.1.apk](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.1/apple-android-arm64-0.4.1.apk) |
-| **Checksums** | SHA-256 manifest | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.1/SHA256SUMS.txt) |
+| **macOS Apple Silicon (`arm64`)** | One-click `.pkg` installer | [apple-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.0/apple-darwin-arm64.pkg) |
+| **macOS Intel (`amd64`)** | One-click `.pkg` installer | [apple-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.0/apple-darwin-amd64.pkg) |
+| **macOS Apple Silicon (`arm64`)** | Portable `.app.zip` bundle | [apple-darwin-arm64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.0/apple-darwin-arm64.app.zip) |
+| **macOS Intel (`amd64`)** | Portable `.app.zip` bundle | [apple-darwin-amd64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.0/apple-darwin-amd64.app.zip) |
+| **macOS Apple Silicon (`arm64`)** | Single-file binary | [apple-darwin-arm64](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.0/apple-darwin-arm64) |
+| **macOS Intel (`amd64`)** | Single-file binary | [apple-darwin-amd64](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.0/apple-darwin-amd64) |
+| **Windows x64 (`amd64`)** | Single GUI `.exe` | [apple-windows-amd64.exe](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.0/apple-windows-amd64.exe) |
+| **Windows ARM64 (`arm64`)** | Single GUI `.exe` | [apple-windows-arm64.exe](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.0/apple-windows-arm64.exe) |
+| **Linux x64 (`amd64`)** | Single-file binary | [apple-linux-amd64](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.0/apple-linux-amd64) |
+| **Linux ARM64 (`arm64`)** | Single-file binary | [apple-linux-arm64](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.0/apple-linux-arm64) |
+| **Android Phone / Tablet / TV (`arm64-v8a`)** | Unified `.apk` installer | [apple-android-arm64-0.4.0.apk](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.0/apple-android-arm64-0.4.0.apk) |
+| **Checksums** | SHA-256 manifest | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.0/SHA256SUMS.txt) |
 
 ```bash
 # Verify downloaded apple artifacts against SHA256SUMS.txt
-curl -fsSLO https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.1/SHA256SUMS.txt
+curl -fsSLO https://github.com/feicong/homebrew-tap/releases/download/apple-v0.4.0/SHA256SUMS.txt
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 ```
 
