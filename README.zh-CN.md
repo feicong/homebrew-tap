@@ -27,7 +27,7 @@ brew tap feicong/tap
 
 - **Homebrew Cask（macOS `.app` 应用包）：** 自动将原生 `.app` 安装至 `/Applications/`。
 - **Homebrew 与 [ZeroBrew（`zb`）](https://github.com/lucasgelfond/zerobrew) Formula：** 安装独立单文件二进制。
-- **按应用独立发布规范（`<app>-v<a.b.c>`）：** 每个应用均使用独立版本化 GitHub Release 标签（`apple-v0.2.1`、`banana-v0.1.2`、`kiwi-v0.2.0`、`blueberry-v0.1.2`）与专属 `SHA256SUMS.txt` 校验清单，托管于公开 [GitHub Releases](https://github.com/feicong/homebrew-tap/releases)——**无需任何 GitHub Token 即可下载安装**。
+- **按应用独立发布规范（`<app>-v<a.b.c>`）：** 每个应用均使用独立版本化 GitHub Release 标签（`apple-v0.2.1`、`banana-v0.1.2`、`kiwi-v0.2.1`、`blueberry-v0.1.2`）与专属 `SHA256SUMS.txt` 校验清单，托管于公开 [GitHub Releases](https://github.com/feicong/homebrew-tap/releases)——**无需任何 GitHub Token 即可下载安装**。
 - **macOS Gatekeeper 说明：** 应用采用 ad-hoc 签名，首次启动如遇系统提示，请前往 **系统设置 → 隐私与安全性 → 仍要打开**，或执行 `xattr -dr com.apple.quarantine /Applications/<App>.app`。
 
 ## 应用总览
@@ -36,8 +36,8 @@ brew tap feicong/tap
 | :---: | :--- | :---: | :--- | :--- |
 | <img src="docs/images/apple-icon.png" alt="apple 红果通图标" width="40"><br>**`apple`**<br>*（红果通）* | 纯 Go 原生 GPU 跨平台短剧与漫画客户端，支持多源聚合、1:1 剧场、悬浮小窗 PiP、局域网 DLNA 投屏、Android 自适应横屏旋转与竖屏漫画阅读器 | [`apple-v0.2.1`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.2.1) | macOS · Windows · Linux · Android 手机/电视 | `brew install --cask feicong/tap/apple`<br>`brew install feicong/tap/apple`<br>`zb install feicong/tap/apple` |
 | <img src="docs/images/app-icon.png" alt="banana 图标" width="40"><br>**`banana`** 与 **`banana-ns`**<br>*（词元通）* | 纯 Go 跨平台桌面端 AI Token 配额实时监控工具，支持 Claude、Gemini / Antigravity、OpenAI Codex 与 xAI Grok（MyGo GPU / NSGo 双后端） | [`banana-v0.1.2`](https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.2) | macOS · Windows · Linux | `brew install --cask feicong/tap/banana`<br>`brew install --cask feicong/tap/banana-ns`<br>`zb install feicong/tap/banana` |
-| <img src="docs/images/kiwi-icon.png" alt="kiwi 访达通图标" width="40"><br>**`kiwi`**<br>*（访达通）* | 极速 macOS 访达直达终端与编辑器启动器，内置访达顶部一级右键菜单，支持 10 款终端、18 款编辑器/IDE、自定义 `.app` 与全局快捷键 | [`kiwi-v0.2.0`](https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.0) | macOS（Apple Silicon &amp; Intel） | `brew install --cask feicong/tap/kiwi`<br>`brew install feicong/tap/kiwi`<br>`zb install feicong/tap/kiwi` |
-| <img src="docs/images/blueberry-icon.png" alt="blueberry 视窗通图标" width="40"><br>**`blueberry`**<br>*（视窗通）* | 跨平台丝滑全屏缩放与色彩滤镜套件，原生支持苹果同款三指双击放大，覆盖 Windows、Linux 与 Android | [`blueberry-v0.1.2`](https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.2) | Windows · Linux · macOS · Android | `brew install feicong/tap/blueberry`<br>`zb install feicong/tap/blueberry` |
+| <img src="docs/images/kiwi-icon.png" alt="kiwi 访达通图标" width="40"><br>**`kiwi`**<br>*（访达通）* | 极速 macOS 访达直达终端与编辑器启动器，内置访达顶部一级右键菜单与 3 步 GPU 引导动画，支持 10 款终端与 18 款编辑器/IDE | [`kiwi-v0.2.1`](https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.1) | macOS（Apple Silicon &amp; Intel） | `brew install --cask feicong/tap/kiwi`<br>`brew install feicong/tap/kiwi`<br>`zb install feicong/tap/kiwi` |
+| <img src="docs/images/blueberry-icon.png" alt="blueberry 视窗通图标" width="40"><br>**`blueberry`**<br>*（视窗通）* | 跨平台丝滑全屏缩放与色彩滤镜套件，原生支持苹果同款三指双击放大，覆盖 Windows、Android 与 Linux（实验性） | [`blueberry-v0.1.2`](https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.2) | Windows · Android · Linux（实验性） | Windows / Android 直链下载<br>`brew install feicong/tap/blueberry` *（Linux）* |
 
 ---
 
@@ -207,7 +207,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 </details>
 
 <details>
-<summary><strong>kiwi（访达通）</strong> — 极速 macOS 访达直达终端与编辑器启动器 · <code>kiwi-v0.2.0</code> · macOS（Apple Silicon &amp; Intel）</summary>
+<summary><strong>kiwi（访达通）</strong> — 极速 macOS 访达直达终端与编辑器启动器 · <code>kiwi-v0.2.1</code> · macOS（Apple Silicon &amp; Intel）</summary>
 
 <br>
 
@@ -219,7 +219,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 
 <p align="center">
   极速 macOS 访达直达终端与编辑器启动器——100% 纯 Go、独立单文件、原生 GPU 界面。<br>
-  当前版本：<a href="https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.0"><strong><code>kiwi-v0.2.0</code></strong></a>
+  当前版本：<a href="https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.1"><strong><code>kiwi-v0.2.1</code></strong></a>
 </p>
 
 <p align="center">
@@ -228,7 +228,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 
 #### 核心特性
 
-- **访达顶部一级右键菜单（`KiwiFinderSync.appex`）：** 内置原生沙盒 macOS Finder Sync 扩展，直接在访达右键菜单**顶层**展示操作入口（无需展开「快速操作」或「服务」）：右键文件直接以已配置的**编辑器**打开（`用 <编辑器> 打开`，支持多选），右键文件夹或文件夹空白处直接以已配置的**终端**在该目录打开（`在 <终端> 中打开`），覆盖系统盘、主目录与全部外接卷，并支持在偏好设置中一键启用。
+- **访达顶部一级右键菜单（`KiwiFinderSync.appex`）+ 3 步 GPU 引导动画：** 内置原生沙盒 macOS Finder Sync 扩展，直接在访达右键菜单**顶层**展示操作入口（无需展开「快速操作」或「服务」）：右键文件直接以已配置的**编辑器**打开（`用 <编辑器> 打开`，支持多选），右键文件夹或文件夹空白处直接以已配置的**终端**在该目录打开（`在 <终端> 中打开`），覆盖系统盘、主目录与全部外接卷；偏好设置「访达与触发」内置交互式 3 步 GPU **引导教程**（一键注册启用 → 系统设置勾选动画与 1.5s 实时轮询自动推进 → 访达一级右键菜单双栏实时预览）。
 - **10 款现代终端：** 全面支持 Terminal.app、iTerm2、Ghostty、Warp（`new_tab` / `new_window`）、Kitty（`--single-instance --instance-group 1`）、Alacritty、WezTerm、Tabby、Hyper、Rio，支持新标签页/新窗口与可选打开后自动清屏。
 - **18 款编辑器 / IDE 与自定义 `.app`：** 区分**默认终端**与**默认编辑器**，精准处理「文件 vs 目录」语义（终端打开文件夹或文件父目录；编辑器直接打开多选文件）。自动探测 VS Code、VS Code Insiders、VSCodium、Cursor、Zed、Sublime Text、Antigravity、BBEdit、Nova、Xcode、Typora、Obsidian、JetBrains 全家桶（GoLand / IntelliJ IDEA / PyCharm / WebStorm / CLion / Android Studio）、Finder 新标签页，并支持自定义 `.app` 与命令模板。
 - **3 组访达前台全局快捷键与实用工具：** 独立配置**在终端打开（`⌘⇧K`）**、**在编辑器打开（`⌘⇧E`）**与**复制路径（`⌘⇧C`）**，可选仅在访达前台生效；支持**复制路径**（纯 POSIX 或 Shell 转义格式）与**快速新建文件**（`.txt`、`.md`、`.go`、`.sh`、`.json`、`.py` 自动递增命名）。
@@ -258,30 +258,30 @@ zb install feicong/tap/kiwi
 
 > **macOS Gatekeeper 说明：** 首次启动如遇提示，请前往 **系统设置 → 隐私与安全性 → 仍要打开**，或执行 `xattr -dr com.apple.quarantine /Applications/Kiwi.app`。
 
-#### 全平台直接下载（`kiwi-v0.2.0`）
+#### 全平台直接下载（`kiwi-v0.2.1`）
 
-全部 6 个 macOS 产物（`.app.zip` 与 `.pkg` 内嵌并独立签名 `KiwiFinderSync.appex` 扩展）与独立 `SHA256SUMS.txt` 托管于 [`kiwi-v0.2.0`](https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.0)：
+全部 6 个 macOS 产物（`.app.zip` 与 `.pkg` 内嵌并独立签名 `KiwiFinderSync.appex` 扩展）与独立 `SHA256SUMS.txt` 托管于 [`kiwi-v0.2.1`](https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.1)：
 
-| 平台与架构 | 产物格式 | 直链下载（`kiwi-v0.2.0`） |
+| 平台与架构 | 产物格式 | 直链下载（`kiwi-v0.2.1`） |
 | :--- | :--- | :--- |
-| **macOS Apple Silicon (`arm64`)** | 一键 `.pkg` 安装包 | [kiwi-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.0/kiwi-darwin-arm64.pkg) |
-| **macOS Intel (`amd64`)** | 一键 `.pkg` 安装包 | [kiwi-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.0/kiwi-darwin-amd64.pkg) |
-| **macOS Apple Silicon (`arm64`)** | 便携 `.app.zip` 应用包 | [kiwi-darwin-arm64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.0/kiwi-darwin-arm64.app.zip) |
-| **macOS Intel (`amd64`)** | 便携 `.app.zip` 应用包 | [kiwi-darwin-amd64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.0/kiwi-darwin-amd64.app.zip) |
-| **macOS Apple Silicon (`arm64`)** | 单文件二进制 | [kiwi-darwin-arm64](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.0/kiwi-darwin-arm64) |
-| **macOS Intel (`amd64`)** | 单文件二进制 | [kiwi-darwin-amd64](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.0/kiwi-darwin-amd64) |
-| **校验和清单** | SHA-256 校验文件 | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.0/SHA256SUMS.txt) |
+| **macOS Apple Silicon (`arm64`)** | 一键 `.pkg` 安装包 | [kiwi-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.1/kiwi-darwin-arm64.pkg) |
+| **macOS Intel (`amd64`)** | 一键 `.pkg` 安装包 | [kiwi-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.1/kiwi-darwin-amd64.pkg) |
+| **macOS Apple Silicon (`arm64`)** | 便携 `.app.zip` 应用包 | [kiwi-darwin-arm64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.1/kiwi-darwin-arm64.app.zip) |
+| **macOS Intel (`amd64`)** | 便携 `.app.zip` 应用包 | [kiwi-darwin-amd64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.1/kiwi-darwin-amd64.app.zip) |
+| **macOS Apple Silicon (`arm64`)** | 单文件二进制 | [kiwi-darwin-arm64](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.1/kiwi-darwin-arm64) |
+| **macOS Intel (`amd64`)** | 单文件二进制 | [kiwi-darwin-amd64](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.1/kiwi-darwin-amd64) |
+| **校验和清单** | SHA-256 校验文件 | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.1/SHA256SUMS.txt) |
 
 ```bash
-# 下载 kiwi-v0.2.0 校验和清单并校验文件完整性
-curl -fsSLO https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.0/SHA256SUMS.txt
+# 下载 kiwi-v0.2.1 校验和清单并校验文件完整性
+curl -fsSLO https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.1/SHA256SUMS.txt
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 ```
 
 </details>
 
 <details>
-<summary><strong>blueberry（视窗通）</strong> — 跨平台丝滑全屏放大与色彩滤镜（三指双击放大） · <code>blueberry-v0.1.2</code> · Windows / Linux / macOS / Android</summary>
+<summary><strong>blueberry（视窗通）</strong> — 跨平台丝滑全屏放大与色彩滤镜（三指双击放大） · <code>blueberry-v0.1.2</code> · Windows / Android / Linux（实验性）</summary>
 
 <br>
 
@@ -303,7 +303,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 #### 核心特性
 
 - **Windows（`amd64` / `arm64`）：** 硬件 `Magnification.dll` 全屏缩放与色彩滤镜矩阵、`MagSetInputTransform` + UIAccess、精确触控板/触屏双指缩放与惯性平移、三指双击拖动放大、穿透式悬浮 HUD 与多 DPI 适配。
-- **Linux（`amd64` / `arm64`）：** 自动探测 Wayland/桌面合成器缩放（Hyprland `cursor:zoom_factor`、GNOME Shell `org.gnome.desktop.a11y.magnifier`、KDE KWin Zoom D-Bus），并内置 X11 `XRandR` `SetCrtcTransform` 与 Gamma 色彩滤镜回退。
+- **Linux（`amd64` / `arm64`，实验性）：** 自动探测 Wayland/桌面合成器缩放（Hyprland `cursor:zoom_factor`、GNOME Shell `org.gnome.desktop.a11y.magnifier`、KDE KWin Zoom D-Bus），并内置 X11 `XRandR` `SetCrtcTransform` 与 Gamma 色彩滤镜回退。
 - **Android（`arm64-v8a` APK — 1:1 苹果同款全局三指双击放大）：** 基于 `TouchInteractionController` 的系统级无障碍服务，在桌面与任意第三方 App 内全局生效：120Hz Apple 缓出对数曲线**三指双击**丝滑切换 `1.0x ↔ 目标倍率`（绝不误触三指单击）、**三指双击不松手上下拖移**无级连续调倍、**放大态三指平滑漫游**、放大态精准点按打开应用且无缝保持缩放、全屏/窗镜双模式、悬浮倍率胶囊与原生满屏自适应图标。
 - **原生 GPU 界面与多主题：** 满屏深邃宝石蓝莓现代 3D 水果图标、加粗悬停变色 **`视窗通` / `Blueberry`** 品牌标题、6 套 WCAG 高对比主题与中/英文实时切换。
 
@@ -314,28 +314,27 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 #### 安装 `blueberry`（视窗通）
 
 ```bash
-# Homebrew Formula — macOS / Linux 单文件二进制
+# Homebrew Formula — 仅限 Linux（实验性；macOS 已原生自带系统缩放）
 brew install feicong/tap/blueberry
 
-# ZeroBrew（zb）— macOS / Linux 单文件二进制
+# ZeroBrew（zb）— Linux 单文件二进制
 zb install feicong/tap/blueberry
 ```
 
 > **Windows 与 Android：** 直接从 `blueberry-v0.1.2` 下载 `blueberry-windows-*.exe` 或 [`blueberry-android-arm64-0.1.2.apk`](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.2/blueberry-android-arm64-0.1.2.apk) 安装。
+> **关于 macOS：** macOS 系统已原生内置完善的全屏缩放与触控板放大功能，因此 `blueberry` 不再提供 macOS 产物。
 
 #### 全平台直接下载（`blueberry-v0.1.2`）
 
-全部 7 个平台产物与独立 `SHA256SUMS.txt` 托管于 [`blueberry-v0.1.2`](https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.2)：
+全部 5 个平台产物与独立 `SHA256SUMS.txt` 托管于 [`blueberry-v0.1.2`](https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.2)：
 
 | 平台与架构 | 产物格式 | 直链下载（`blueberry-v0.1.2`） |
 | :--- | :--- | :--- |
 | **Windows x64 (`amd64`)** | 单文件 GUI `.exe` | [blueberry-windows-amd64.exe](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.2/blueberry-windows-amd64.exe) |
 | **Windows ARM64 (`arm64`)** | 单文件 GUI `.exe` | [blueberry-windows-arm64.exe](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.2/blueberry-windows-arm64.exe) |
-| **Linux x64 (`amd64`)** | 单文件二进制 | [blueberry-linux-amd64](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.2/blueberry-linux-amd64) |
-| **Linux ARM64 (`arm64`)** | 单文件二进制 | [blueberry-linux-arm64](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.2/blueberry-linux-arm64) |
-| **macOS Apple Silicon (`arm64`)** | 单文件二进制 | [blueberry-darwin-arm64](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.2/blueberry-darwin-arm64) |
-| **macOS Intel (`amd64`)** | 单文件二进制 | [blueberry-darwin-amd64](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.2/blueberry-darwin-amd64) |
 | **Android 手机与平板 (`arm64-v8a`)** | Android `.apk` 安装包 | [blueberry-android-arm64-0.1.2.apk](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.2/blueberry-android-arm64-0.1.2.apk) |
+| **Linux x64 (`amd64`，实验性)** | 单文件二进制 | [blueberry-linux-amd64](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.2/blueberry-linux-amd64) |
+| **Linux ARM64 (`arm64`，实验性)** | 单文件二进制 | [blueberry-linux-arm64](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.2/blueberry-linux-arm64) |
 | **校验和清单** | SHA-256 校验文件 | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.2/SHA256SUMS.txt) |
 
 ```bash
