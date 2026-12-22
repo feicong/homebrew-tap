@@ -26,7 +26,7 @@ brew tap feicong/tap
 
 - **Homebrew Cask (macOS `.app`):** Installs native `.app` bundles into `/Applications/`.
 - **Homebrew & [ZeroBrew (`zb`)](https://github.com/lucasgelfond/zerobrew) Formula:** Installs standalone single-file binaries.
-- **Per-App Release Convention (`<app>-v<a.b.c>`):** Every app publishes on its own versioned GitHub Release tag (`apple-v0.4.0`, `banana-v0.1.5`, `kiwi-v0.2.5`, `blueberry-v0.1.5`) with dedicated `SHA256SUMS.txt` manifests hosted publicly on [`feicong/homebrew-tap` Releases](https://github.com/feicong/homebrew-tap/releases) — **no authentication required**.
+- **Per-App Release Convention (`<app>-v<a.b.c>`):** Every app publishes on its own versioned GitHub Release tag (`apple-v0.4.0`, `banana-v0.1.5`, `kiwi-v0.2.5`, `blueberry-v0.1.6`) with dedicated `SHA256SUMS.txt` manifests hosted publicly on [`feicong/homebrew-tap` Releases](https://github.com/feicong/homebrew-tap/releases) — **no authentication required**.
 - **Gatekeeper Note (macOS):** Apps are ad-hoc signed. If macOS Gatekeeper prompts on first launch, open **System Settings → Privacy & Security → Open Anyway**, or run `xattr -dr com.apple.quarantine /Applications/<App>.app`.
 
 ## Apps Directory
@@ -36,7 +36,7 @@ brew tap feicong/tap
 | <img src="docs/images/apple-icon.png" alt="apple icon" width="40"><br>**`apple`**<br>*(红果通)* | Cross-platform short-drama &amp; manga player with multi-source aggregation, resolution-aware Auto Fill fullscreen, multi-season switcher, curated Editor's Picks, 1:1 split-screen episode drawer, Lock Binge Mode, Downloads Delete-All &amp; Vertical Manga Reader | [`apple-v0.4.0`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.4.0) | macOS · Windows · Linux · Android Phone &amp; TV | `brew install --cask feicong/tap/apple`<br>`brew install feicong/tap/apple`<br>`zb install feicong/tap/apple` |
 | <img src="docs/images/app-icon.png" alt="banana icon" width="40"><br>**`banana`** &amp; **`banana-ns`**<br>*(词元通)* | Desktop AI token quota &amp; usage monitor for Claude, Gemini / Antigravity, OpenAI Codex, and xAI Grok with menu bar stats, floating status strip &amp; budget alerts | [`banana-v0.1.5`](https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.5) | macOS · Windows · Linux | `brew install --cask feicong/tap/banana`<br>`brew install --cask feicong/tap/banana-ns`<br>`zb install feicong/tap/banana` |
 | <img src="docs/images/kiwi-icon.png" alt="kiwi icon" width="40"><br>**`kiwi`**<br>*(访达通)* | Instant macOS Finder-to-Terminal &amp; Editor launcher with full-color green kiwi right-click menu, native Finder toolbar button, animated 3-step setup guide, 10 terminals &amp; 18 editors/IDEs | [`kiwi-v0.2.5`](https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.5) | macOS (Apple Silicon &amp; Intel) | `brew install --cask feicong/tap/kiwi`<br>`brew install feicong/tap/kiwi`<br>`zb install feicong/tap/kiwi` |
-| <img src="docs/images/blueberry-icon.png" alt="blueberry icon" width="40"><br>**`blueberry`**<br>*(视窗通)* | Smooth fullscreen screen magnification &amp; color-filter suite with Apple-style Three-Finger Double-Tap Zoom across Windows, Android &amp; Linux (experimental) | [`blueberry-v0.1.5`](https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.5) | Windows · Android · Linux (exp.) | Windows / Android direct download<br>`brew install feicong/tap/blueberry` *(Linux)* |
+| <img src="docs/images/blueberry-icon.png" alt="blueberry icon" width="40"><br>**`blueberry`**<br>*(视窗通)* | Smooth fullscreen screen magnification &amp; color-filter suite with Apple-style Three-Finger Double-Tap Zoom across Windows, Android &amp; Linux (experimental) | [`blueberry-v0.1.6`](https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.6) | Windows · Android · Linux (exp.) | Windows / Android direct download<br>`brew install feicong/tap/blueberry` *(Linux)* |
 
 ---
 
@@ -284,7 +284,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 </details>
 
 <details>
-<summary><strong>blueberry (视窗通)</strong> — Smooth Fullscreen Zoom &amp; Color Filter with 3-Finger Double-Tap Zoom · <code>blueberry-v0.1.5</code> · Windows / Android / Linux (Experimental)</summary>
+<summary><strong>blueberry (视窗通)</strong> — Smooth Fullscreen Zoom &amp; Color Filter with 3-Finger Double-Tap Zoom · <code>blueberry-v0.1.6</code> · Windows / Android / Linux (Experimental)</summary>
 
 <br>
 
@@ -296,7 +296,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 
 <p align="center">
   Cross-platform smooth fullscreen magnification &amp; color-filter suite with Apple-style Three-Finger Double-Tap Zoom.<br>
-  Release: <a href="https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.5"><strong><code>blueberry-v0.1.5</code></strong></a>
+  Release: <a href="https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.6"><strong><code>blueberry-v0.1.6</code></strong></a>
 </p>
 
 <p align="center">
@@ -308,7 +308,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 - **Windows (`amd64` / `arm64`):** Hardware `Magnification.dll` fullscreen zoom & color-filter matrix, `MagSetInputTransform` + UIAccess, Precision Touchpad / Touchscreen pinch & inertia pan, three-finger double-tap & drag zoom, click-through HUD, and multi-DPI support.
 - **Linux (`amd64` / `arm64`, Experimental):** Auto-detects Wayland/DE compositors (Hyprland `cursor:zoom_factor`, GNOME Shell `org.gnome.desktop.a11y.magnifier`, KDE KWin Zoom D-Bus) plus X11 `XRandR` `SetCrtcTransform` & Gamma color filter fallback.
 - **Android (`arm64-v8a` APK — 1:1 iOS Global Three-Finger Zoom):** System-wide `AccessibilityService` with `TouchInteractionController` working globally across home screen & all apps: 120Hz Apple ease-out **3-finger double-tap** toggle (`1.0x ↔ targetZoom`, never single-tap), **3-finger double-tap & hold vertical drag** continuous scaling, **3-finger zoomed pan**, accurate zoomed app-icon tapping with zoom persistence, Fullscreen & Window Lens modes, translucent floating Zoom HUD, and adaptive full-bleed blueberry icon.
-- **Refined UI & Bilingual Themes:** Modern full-bleed 3D sapphire blueberry fruit icon, ExtraBold hover color-shift **`视窗通` / `Blueberry`** header, 6 WCAG themes, and live **English / 简体中文** switching.
+- **Refined UI, Cumulative What's New & Bilingual Themes:** Modern full-bleed 3D sapphire blueberry fruit icon, ExtraBold hover color-shift **`视窗通` / `Blueberry`** header, clean single-textbox bilingual **What's New** dialog preserving full reverse-chronological version history (latest version first, separated by version headers), 6 WCAG themes, and live **English / 简体中文** switching.
 
 <p align="center">
   <img src="docs/images/blueberry-themes-and-android.png" alt="blueberry themes and live Android 3-finger zoom showcase" width="820">
@@ -324,25 +324,25 @@ brew install feicong/tap/blueberry
 zb install feicong/tap/blueberry
 ```
 
-> **Windows & Android:** Download `blueberry-windows-*.exe` or [`blueberry-android-arm64-0.1.5.apk`](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.5/blueberry-android-arm64-0.1.5.apk) directly from `blueberry-v0.1.5`.
+> **Windows & Android:** Download `blueberry-windows-*.exe` or [`blueberry-android-arm64-0.1.6.apk`](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.6/blueberry-android-arm64-0.1.6.apk) directly from `blueberry-v0.1.6`.
 > **macOS Note:** macOS already ships with native Accessibility Zoom, so no macOS binary is published for `blueberry`.
 
-#### Direct Downloads (`blueberry-v0.1.5`)
+#### Direct Downloads (`blueberry-v0.1.6`)
 
-All 5 platform artifacts and `SHA256SUMS.txt` are hosted in [`blueberry-v0.1.5`](https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.5):
+All 5 platform artifacts and `SHA256SUMS.txt` are hosted in [`blueberry-v0.1.6`](https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.6):
 
-| Platform | Package Type | Download (`blueberry-v0.1.5`) |
+| Platform | Package Type | Download (`blueberry-v0.1.6`) |
 | :--- | :--- | :--- |
-| **Windows x64 (`amd64`)** | Single GUI `.exe` | [blueberry-windows-amd64.exe](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.5/blueberry-windows-amd64.exe) |
-| **Windows ARM64 (`arm64`)** | Single GUI `.exe` | [blueberry-windows-arm64.exe](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.5/blueberry-windows-arm64.exe) |
-| **Android Phone & Tablet (`arm64-v8a`)** | Android `.apk` installer | [blueberry-android-arm64-0.1.5.apk](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.5/blueberry-android-arm64-0.1.5.apk) |
-| **Linux x64 (`amd64`, Experimental)** | Single-file binary | [blueberry-linux-amd64](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.5/blueberry-linux-amd64) |
-| **Linux ARM64 (`arm64`, Experimental)** | Single-file binary | [blueberry-linux-arm64](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.5/blueberry-linux-arm64) |
-| **Checksums** | SHA-256 manifest | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.5/SHA256SUMS.txt) |
+| **Windows x64 (`amd64`)** | Single GUI `.exe` | [blueberry-windows-amd64.exe](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.6/blueberry-windows-amd64.exe) |
+| **Windows ARM64 (`arm64`)** | Single GUI `.exe` | [blueberry-windows-arm64.exe](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.6/blueberry-windows-arm64.exe) |
+| **Android Phone & Tablet (`arm64-v8a`)** | Android `.apk` installer | [blueberry-android-arm64-0.1.6.apk](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.6/blueberry-android-arm64-0.1.6.apk) |
+| **Linux x64 (`amd64`, Experimental)** | Single-file binary | [blueberry-linux-amd64](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.6/blueberry-linux-amd64) |
+| **Linux ARM64 (`arm64`, Experimental)** | Single-file binary | [blueberry-linux-arm64](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.6/blueberry-linux-arm64) |
+| **Checksums** | SHA-256 manifest | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.6/SHA256SUMS.txt) |
 
 ```bash
 # Verify downloaded blueberry artifacts against SHA256SUMS.txt
-curl -fsSLO https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.5/SHA256SUMS.txt
+curl -fsSLO https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.6/SHA256SUMS.txt
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 ```
 
