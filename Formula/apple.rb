@@ -1,29 +1,29 @@
 class Apple < Formula
   desc "Cross-platform short-drama & manga player (红果通)"
   homepage "https://github.com/feicong/homebrew-tap"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     on_arm do
       url "https://github.com/feicong/homebrew-tap/releases/download/apple-v#{version}/apple-darwin-arm64"
-      sha256 "72fce14a2764bb9c7389c85fc7aeb9d199c40cf8708a3d7961ce121fca520d8c"
+      sha256 "452b13c486a32c52f0cb9bcb5112074c554c711403ba46bdf9ab902ea3af59a2"
     end
 
     on_intel do
       url "https://github.com/feicong/homebrew-tap/releases/download/apple-v#{version}/apple-darwin-amd64"
-      sha256 "da04bd5aed61704a7fb2cbb85ccb09f258e29b600b435041650c0b5d5d9c5812"
+      sha256 "a5385870c279f83b196d90c00a21a855619b746b65c5a936c85c564ee9604360"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/feicong/homebrew-tap/releases/download/apple-v#{version}/apple-linux-arm64"
-      sha256 "db124946460137aa9d01d3cf1e307ae36e8a5105dd392938a3918d033a3b45e8"
+      sha256 "c989b51c24fd656c60c71ff357578561af576ea6bb9d2ba50190bf3ce49d275c"
     end
 
     on_intel do
       url "https://github.com/feicong/homebrew-tap/releases/download/apple-v#{version}/apple-linux-amd64"
-      sha256 "1611a285a67c28593ca7d47c64f6361ef32aeafa7a86f2ff78f9e55297e74f9f"
+      sha256 "80ab04512cceb532fa2ccb0069412e63342082d8b42bce7574927a3f050f22b7"
     end
   end
 
