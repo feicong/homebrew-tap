@@ -26,7 +26,7 @@ brew tap feicong/tap
 
 - **Homebrew Cask（macOS `.app` 应用包）：** 自动将原生 `.app` 安装至 `/Applications/`。
 - **Homebrew 与 [ZeroBrew（`zb`）](https://github.com/lucasgelfond/zerobrew) Formula：** 安装独立单文件二进制。
-- **按应用独立发布规范（`<app>-v<a.b.c>`）：** 每个应用均使用独立版本化 GitHub Release 标签（`apple-v0.4.0`、`banana-v0.1.5`、`kiwi-v0.2.6`、`blueberry-v0.1.6`）与专属 `SHA256SUMS.txt` 校验清单，托管于公开 [GitHub Releases](https://github.com/feicong/homebrew-tap/releases)——**无需任何 GitHub Token 即可下载安装**。
+- **按应用独立发布规范（`<app>-v<a.b.c>`）：** 每个应用均使用独立版本化 GitHub Release 标签（`apple-v0.4.0`、`banana-v0.1.5`、`kiwi-v0.2.7`、`blueberry-v0.1.6`）与专属 `SHA256SUMS.txt` 校验清单，托管于公开 [GitHub Releases](https://github.com/feicong/homebrew-tap/releases)——**无需任何 GitHub Token 即可下载安装**。
 - **macOS Gatekeeper 说明：** 应用采用 ad-hoc 签名，首次启动如遇系统提示，请前往 **系统设置 → 隐私与安全性 → 仍要打开**，或执行 `xattr -dr com.apple.quarantine /Applications/<App>.app`。
 
 ## 应用总览
@@ -35,7 +35,7 @@ brew tap feicong/tap
 | :---: | :--- | :---: | :--- | :--- |
 | <img src="docs/images/apple-icon.png" alt="apple 红果通图标" width="40"><br>**`apple`**<br>*（红果通）* | 跨平台短剧与漫画播放器，支持多源聚合、分辨率感知智能全屏、多季联播切换、店长推荐专区、1:1 跟手分屏抽屉切集、防误触锁屏刷剧、下载全部删除与竖屏漫画阅读器 | [`apple-v0.4.0`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.4.0) | macOS · Windows · Linux · Android 手机/电视 | `brew install --cask feicong/tap/apple`<br>`brew install feicong/tap/apple`<br>`zb install feicong/tap/apple` |
 | <img src="docs/images/app-icon.png" alt="banana 图标" width="40"><br>**`banana`** 与 **`banana-ns`**<br>*（词元通）* | 跨平台桌面端 AI Token 配额与用量实时监控工具，支持 Claude、Gemini / Antigravity、OpenAI Codex 与 xAI Grok，提供菜单栏实时占比、悬浮条与配额告警 | [`banana-v0.1.5`](https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.5) | macOS · Windows · Linux | `brew install --cask feicong/tap/banana`<br>`brew install --cask feicong/tap/banana-ns`<br>`zb install feicong/tap/banana` |
-| <img src="docs/images/kiwi-icon.png" alt="kiwi 访达通图标" width="40"><br>**`kiwi`**<br>*（访达通）* | 极速 macOS 访达直达终端与编辑器启动器，内置全彩绿色奇异果访达顶部一级右键菜单、原生工具栏按钮与 3 步交互引导动画，支持 10 款终端与 18 款编辑器/IDE | [`kiwi-v0.2.6`](https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.6) | macOS（Apple Silicon &amp; Intel） | `brew install --cask feicong/tap/kiwi`<br>`brew install feicong/tap/kiwi`<br>`zb install feicong/tap/kiwi` |
+| <img src="docs/images/kiwi-icon.png" alt="kiwi 访达通图标" width="40"><br>**`kiwi`**<br>*（访达通）* | 极速 macOS 访达直达终端与编辑器启动器，内置全彩绿色奇异果访达顶部一级右键菜单、原生工具栏按钮与 3 步交互引导动画，支持 10 款终端与 18 款编辑器/IDE | [`kiwi-v0.2.7`](https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.7) | macOS（Apple Silicon &amp; Intel） | `brew install --cask feicong/tap/kiwi`<br>`brew install feicong/tap/kiwi`<br>`zb install feicong/tap/kiwi` |
 | <img src="docs/images/blueberry-icon.png" alt="blueberry 视窗通图标" width="40"><br>**`blueberry`**<br>*（视窗通）* | 跨平台丝滑全屏缩放与色彩滤镜套件，原生支持苹果同款三指双击放大，覆盖 Windows、Android 与 Linux（实验性） | [`blueberry-v0.1.6`](https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.6) | Windows · Android · Linux（实验性） | Windows / Android 直链下载<br>`brew install feicong/tap/blueberry` *（Linux）* |
 
 ---
@@ -210,7 +210,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 </details>
 
 <details>
-<summary><strong>kiwi（访达通）</strong> — 极速 macOS 访达直达终端与编辑器启动器 · <code>kiwi-v0.2.6</code> · macOS（Apple Silicon &amp; Intel）</summary>
+<summary><strong>kiwi（访达通）</strong> — 极速 macOS 访达直达终端与编辑器启动器 · <code>kiwi-v0.2.7</code> · macOS（Apple Silicon &amp; Intel）</summary>
 
 <br>
 
@@ -222,7 +222,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 
 <p align="center">
   极速 macOS 访达直达终端与编辑器启动器，支持访达一级右键菜单与工具栏一键打开。<br>
-  当前版本：<a href="https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.6"><strong><code>kiwi-v0.2.6</code></strong></a>
+  当前版本：<a href="https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.7"><strong><code>kiwi-v0.2.7</code></strong></a>
 </p>
 
 <p align="center">
@@ -235,7 +235,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 - **10 款现代终端：** 全面支持 Terminal.app、iTerm2、Ghostty、Warp（`new_tab` / `new_window`）、Kitty（`--single-instance --instance-group 1`）、Alacritty、WezTerm、Tabby、Hyper、Rio，支持新标签页/新窗口与可选打开后自动清屏。
 - **18 款编辑器 / IDE 与自定义 `.app`：** 区分**默认终端**与**默认编辑器**，精准处理「文件 vs 目录」语义（终端打开文件夹或文件父目录；编辑器直接打开多选文件）。自动探测 VS Code、VS Code Insiders、VSCodium、Cursor、Zed、Sublime Text、Antigravity、BBEdit、Nova、Xcode、Typora、Obsidian、JetBrains 全家桶（GoLand / IntelliJ IDEA / PyCharm / WebStorm / CLion / Android Studio）、Finder 新标签页，并支持自定义 `.app` 与命令模板。
 - **3 组访达前台全局快捷键与实用工具：** 独立配置**在终端打开（`⌘⇧K`）**、**在编辑器打开（`⌘⇧E`）**与**复制路径（`⌘⇧C`）**，可选仅在访达前台生效；支持**复制路径**（纯 POSIX 或 Shell 转义格式）与**快速新建文件**（`.txt`、`.md`、`.go`、`.sh`、`.json`、`.py` 自动递增命名）。
-- **5 大原生 macOS 触发入口：** **访达顶部一级右键菜单**与**原生 FinderSync 访达工具栏按钮**（`KiwiFinderSync.appex`，精准命中多标签页活跃目录、零 AppleScript），双击 `/Applications/Kiwi.app` 直达偏好设置（支持旧版升级一键重授自动化权限与 `app_version` 配置版本自动追踪）、带当前版本号的鲜绿全彩访达通**菜单栏快捷切换器**、原生 `NSServices` + 一键**访达快速操作安装器**，以及完整 `kiwi` CLI（`alias cdf='cd "$(kiwi --finder-path)"'`）。
+- **5 大原生 macOS 触发入口：** **访达顶部一级右键菜单**与**紧凑原生访达工具栏按钮**（`KiwiFinderSync.appex`，紧致 `18×18pt` Retina 图标贴合系统工具栏尺寸，默认**单击直接打开终端**、按住 **`⌥ Option + 单击`** 呼出快捷菜单，也可在偏好设置切换为单击弹菜单；精准命中多标签页活跃目录、零 AppleScript），双击 `/Applications/Kiwi.app` 直达偏好设置（支持旧版升级一键重授自动化权限与 `app_version` 配置版本自动追踪）、带当前版本号的鲜绿全彩访达通**菜单栏快捷切换器**、原生 `NSServices` + 一键**访达快速操作安装器**，以及完整 `kiwi` CLI（`alias cdf='cd "$(kiwi --finder-path)"'`）。
 - **3 步 60fps 交互引导动画、累计更新日志与双语多主题：** 首次启动展示 3 步访达交互引导动画，新版本首次打开以单一简洁可滚动文本框呈现中英文**完整倒序历史更新日志**（最新版本置顶，按版本号清晰分段），并支持 **English / 简体中文** 与 **跟随系统 / 浅色 / 深色** 实时切换。
 
 <p align="center">
@@ -261,23 +261,23 @@ zb install feicong/tap/kiwi
 
 > **macOS Gatekeeper 说明：** 首次启动如遇提示，请前往 **系统设置 → 隐私与安全性 → 仍要打开**，或执行 `xattr -dr com.apple.quarantine /Applications/Kiwi.app`。
 
-#### 全平台直接下载（`kiwi-v0.2.6`）
+#### 全平台直接下载（`kiwi-v0.2.7`）
 
-全部 6 个 macOS 产物（`.app.zip` 与 `.pkg` 内嵌并独立签名访达右键扩展）与独立 `SHA256SUMS.txt` 托管于 [`kiwi-v0.2.6`](https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.6)：
+全部 6 个 macOS 产物（`.app.zip` 与 `.pkg` 内嵌并独立签名访达右键扩展）与独立 `SHA256SUMS.txt` 托管于 [`kiwi-v0.2.7`](https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.7)：
 
-| 平台与架构 | 产物格式 | 直链下载（`kiwi-v0.2.6`） |
+| 平台与架构 | 产物格式 | 直链下载（`kiwi-v0.2.7`） |
 | :--- | :--- | :--- |
-| **macOS Apple Silicon (`arm64`)** | 一键 `.pkg` 安装包 | [kiwi-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.6/kiwi-darwin-arm64.pkg) |
-| **macOS Intel (`amd64`)** | 一键 `.pkg` 安装包 | [kiwi-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.6/kiwi-darwin-amd64.pkg) |
-| **macOS Apple Silicon (`arm64`)** | 便携 `.app.zip` 应用包 | [kiwi-darwin-arm64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.6/kiwi-darwin-arm64.app.zip) |
-| **macOS Intel (`amd64`)** | 便携 `.app.zip` 应用包 | [kiwi-darwin-amd64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.6/kiwi-darwin-amd64.app.zip) |
-| **macOS Apple Silicon (`arm64`)** | 单文件二进制 | [kiwi-darwin-arm64](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.6/kiwi-darwin-arm64) |
-| **macOS Intel (`amd64`)** | 单文件二进制 | [kiwi-darwin-amd64](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.6/kiwi-darwin-amd64) |
-| **校验和清单** | SHA-256 校验文件 | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.6/SHA256SUMS.txt) |
+| **macOS Apple Silicon (`arm64`)** | 一键 `.pkg` 安装包 | [kiwi-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.7/kiwi-darwin-arm64.pkg) |
+| **macOS Intel (`amd64`)** | 一键 `.pkg` 安装包 | [kiwi-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.7/kiwi-darwin-amd64.pkg) |
+| **macOS Apple Silicon (`arm64`)** | 便携 `.app.zip` 应用包 | [kiwi-darwin-arm64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.7/kiwi-darwin-arm64.app.zip) |
+| **macOS Intel (`amd64`)** | 便携 `.app.zip` 应用包 | [kiwi-darwin-amd64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.7/kiwi-darwin-amd64.app.zip) |
+| **macOS Apple Silicon (`arm64`)** | 单文件二进制 | [kiwi-darwin-arm64](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.7/kiwi-darwin-arm64) |
+| **macOS Intel (`amd64`)** | 单文件二进制 | [kiwi-darwin-amd64](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.7/kiwi-darwin-amd64) |
+| **校验和清单** | SHA-256 校验文件 | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.7/SHA256SUMS.txt) |
 
 ```bash
-# 下载 kiwi-v0.2.6 校验和清单并校验文件完整性
-curl -fsSLO https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.6/SHA256SUMS.txt
+# 下载 kiwi-v0.2.7 校验和清单并校验文件完整性
+curl -fsSLO https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.7/SHA256SUMS.txt
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 ```
 
