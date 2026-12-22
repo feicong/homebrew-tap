@@ -27,7 +27,7 @@ brew tap feicong/tap
 
 - **Homebrew Cask（macOS `.app` 应用包）：** 自动将原生 `.app` 安装至 `/Applications/`。
 - **Homebrew 与 [ZeroBrew（`zb`）](https://github.com/lucasgelfond/zerobrew) Formula：** 安装独立单文件二进制。
-- **按应用独立发布规范（`<app>-v<a.b.c>`）：** 每个应用均使用独立版本化 GitHub Release 标签（`apple-v0.2.1`、`banana-v0.1.2`、`kiwi-v0.2.2`、`blueberry-v0.1.4`）与专属 `SHA256SUMS.txt` 校验清单，托管于公开 [GitHub Releases](https://github.com/feicong/homebrew-tap/releases)——**无需任何 GitHub Token 即可下载安装**。
+- **按应用独立发布规范（`<app>-v<a.b.c>`）：** 每个应用均使用独立版本化 GitHub Release 标签（`apple-v0.2.1`、`banana-v0.1.2`、`kiwi-v0.2.2`、`blueberry-v0.1.5`）与专属 `SHA256SUMS.txt` 校验清单，托管于公开 [GitHub Releases](https://github.com/feicong/homebrew-tap/releases)——**无需任何 GitHub Token 即可下载安装**。
 - **macOS Gatekeeper 说明：** 应用采用 ad-hoc 签名，首次启动如遇系统提示，请前往 **系统设置 → 隐私与安全性 → 仍要打开**，或执行 `xattr -dr com.apple.quarantine /Applications/<App>.app`。
 
 ## 应用总览
@@ -37,7 +37,7 @@ brew tap feicong/tap
 | <img src="docs/images/apple-icon.png" alt="apple 红果通图标" width="40"><br>**`apple`**<br>*（红果通）* | 纯 Go 原生 GPU 跨平台短剧与漫画客户端，支持多源聚合、1:1 剧场、悬浮小窗 PiP、局域网 DLNA 投屏、Android 自适应横屏旋转与竖屏漫画阅读器 | [`apple-v0.2.1`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.2.1) | macOS · Windows · Linux · Android 手机/电视 | `brew install --cask feicong/tap/apple`<br>`brew install feicong/tap/apple`<br>`zb install feicong/tap/apple` |
 | <img src="docs/images/app-icon.png" alt="banana 图标" width="40"><br>**`banana`** 与 **`banana-ns`**<br>*（词元通）* | 纯 Go 跨平台桌面端 AI Token 配额实时监控工具，支持 Claude、Gemini / Antigravity、OpenAI Codex 与 xAI Grok（MyGo GPU / NSGo 双后端） | [`banana-v0.1.2`](https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.2) | macOS · Windows · Linux | `brew install --cask feicong/tap/banana`<br>`brew install --cask feicong/tap/banana-ns`<br>`zb install feicong/tap/banana` |
 | <img src="docs/images/kiwi-icon.png" alt="kiwi 访达通图标" width="40"><br>**`kiwi`**<br>*（访达通）* | 极速 macOS 访达直达终端与编辑器启动器，内置访达顶部一级右键菜单、原生 FinderSync 工具栏按钮与 3 步 GPU 引导动画，支持 10 款终端与 18 款编辑器/IDE | [`kiwi-v0.2.2`](https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.2) | macOS（Apple Silicon &amp; Intel） | `brew install --cask feicong/tap/kiwi`<br>`brew install feicong/tap/kiwi`<br>`zb install feicong/tap/kiwi` |
-| <img src="docs/images/blueberry-icon.png" alt="blueberry 视窗通图标" width="40"><br>**`blueberry`**<br>*（视窗通）* | 跨平台丝滑全屏缩放与色彩滤镜套件，原生支持苹果同款三指双击放大，覆盖 Windows、Android 与 Linux（实验性） | [`blueberry-v0.1.4`](https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.4) | Windows · Android · Linux（实验性） | Windows / Android 直链下载<br>`brew install feicong/tap/blueberry` *（Linux）* |
+| <img src="docs/images/blueberry-icon.png" alt="blueberry 视窗通图标" width="40"><br>**`blueberry`**<br>*（视窗通）* | 跨平台丝滑全屏缩放与色彩滤镜套件，原生支持苹果同款三指双击放大，覆盖 Windows、Android 与 Linux（实验性） | [`blueberry-v0.1.5`](https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.5) | Windows · Android · Linux（实验性） | Windows / Android 直链下载<br>`brew install feicong/tap/blueberry` *（Linux）* |
 
 ---
 
@@ -281,7 +281,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 </details>
 
 <details>
-<summary><strong>blueberry（视窗通）</strong> — 跨平台丝滑全屏放大与色彩滤镜（三指双击放大） · <code>blueberry-v0.1.4</code> · Windows / Android / Linux（实验性）</summary>
+<summary><strong>blueberry（视窗通）</strong> — 跨平台丝滑全屏放大与色彩滤镜（三指双击放大） · <code>blueberry-v0.1.5</code> · Windows / Android / Linux（实验性）</summary>
 
 <br>
 
@@ -293,7 +293,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 
 <p align="center">
   纯 Go 跨平台丝滑全屏缩放与色彩滤镜套件，原生支持苹果同款三指双击放大。<br>
-  当前版本：<a href="https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.4"><strong><code>blueberry-v0.1.4</code></strong></a>
+  当前版本：<a href="https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.5"><strong><code>blueberry-v0.1.5</code></strong></a>
 </p>
 
 <p align="center">
@@ -321,25 +321,25 @@ brew install feicong/tap/blueberry
 zb install feicong/tap/blueberry
 ```
 
-> **Windows 与 Android：** 直接从 `blueberry-v0.1.4` 下载 `blueberry-windows-*.exe` 或 [`blueberry-android-arm64-0.1.4.apk`](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.4/blueberry-android-arm64-0.1.4.apk) 安装。
+> **Windows 与 Android：** 直接从 `blueberry-v0.1.5` 下载 `blueberry-windows-*.exe` 或 [`blueberry-android-arm64-0.1.5.apk`](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.5/blueberry-android-arm64-0.1.5.apk) 安装。
 > **关于 macOS：** macOS 系统已原生内置完善的全屏缩放与触控板放大功能，因此 `blueberry` 不再提供 macOS 产物。
 
-#### 全平台直接下载（`blueberry-v0.1.4`）
+#### 全平台直接下载（`blueberry-v0.1.5`）
 
-全部 5 个平台产物与独立 `SHA256SUMS.txt` 托管于 [`blueberry-v0.1.4`](https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.4)：
+全部 5 个平台产物与独立 `SHA256SUMS.txt` 托管于 [`blueberry-v0.1.5`](https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.5)：
 
-| 平台与架构 | 产物格式 | 直链下载（`blueberry-v0.1.4`） |
+| 平台与架构 | 产物格式 | 直链下载（`blueberry-v0.1.5`） |
 | :--- | :--- | :--- |
-| **Windows x64 (`amd64`)** | 单文件 GUI `.exe` | [blueberry-windows-amd64.exe](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.4/blueberry-windows-amd64.exe) |
-| **Windows ARM64 (`arm64`)** | 单文件 GUI `.exe` | [blueberry-windows-arm64.exe](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.4/blueberry-windows-arm64.exe) |
-| **Android 手机与平板 (`arm64-v8a`)** | Android `.apk` 安装包 | [blueberry-android-arm64-0.1.4.apk](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.4/blueberry-android-arm64-0.1.4.apk) |
-| **Linux x64 (`amd64`，实验性)** | 单文件二进制 | [blueberry-linux-amd64](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.4/blueberry-linux-amd64) |
-| **Linux ARM64 (`arm64`，实验性)** | 单文件二进制 | [blueberry-linux-arm64](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.4/blueberry-linux-arm64) |
-| **校验和清单** | SHA-256 校验文件 | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.4/SHA256SUMS.txt) |
+| **Windows x64 (`amd64`)** | 单文件 GUI `.exe` | [blueberry-windows-amd64.exe](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.5/blueberry-windows-amd64.exe) |
+| **Windows ARM64 (`arm64`)** | 单文件 GUI `.exe` | [blueberry-windows-arm64.exe](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.5/blueberry-windows-arm64.exe) |
+| **Android 手机与平板 (`arm64-v8a`)** | Android `.apk` 安装包 | [blueberry-android-arm64-0.1.5.apk](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.5/blueberry-android-arm64-0.1.5.apk) |
+| **Linux x64 (`amd64`，实验性)** | 单文件二进制 | [blueberry-linux-amd64](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.5/blueberry-linux-amd64) |
+| **Linux ARM64 (`arm64`，实验性)** | 单文件二进制 | [blueberry-linux-arm64](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.5/blueberry-linux-arm64) |
+| **校验和清单** | SHA-256 校验文件 | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.5/SHA256SUMS.txt) |
 
 ```bash
-# 下载 blueberry-v0.1.4 校验和清单并校验文件完整性
-curl -fsSLO https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.4/SHA256SUMS.txt
+# 下载 blueberry-v0.1.5 校验和清单并校验文件完整性
+curl -fsSLO https://github.com/feicong/homebrew-tap/releases/download/blueberry-v0.1.5/SHA256SUMS.txt
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 ```
 
