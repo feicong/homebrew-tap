@@ -1,19 +1,19 @@
 class Blueberry < Formula
   desc "Cross-platform smooth fullscreen zoom & color filter with 3-finger double-tap zoom (视窗通)"
   homepage "https://github.com/feicong/homebrew-tap"
-  version "0.1.6"
+  version "0.1.7"
 
   depends_on :linux
 
   on_linux do
     on_arm do
       url "https://github.com/feicong/homebrew-tap/releases/download/blueberry-v#{version}/blueberry-linux-arm64"
-      sha256 "c8b7e17d51907ca3cfb10ede91f1bd296f378be53d3b38f27c63c9177ab28628"
+      sha256 "7e80a24287927574c3acbdd8374576220bc4366fddd27dd5cb6287e8be424c8b"
     end
 
     on_intel do
       url "https://github.com/feicong/homebrew-tap/releases/download/blueberry-v#{version}/blueberry-linux-amd64"
-      sha256 "51f0e9d1ac9bedb2d2ddb15fd9e9605cc4ad0f42d0a153c44f4198fde7756c63"
+      sha256 "4307f1b760cbbd03fb260f1253d8337b5e5e357975449d3bb8d3b1d371a5d7ab"
     end
   end
 
