@@ -1,19 +1,19 @@
 class Banana < Formula
   desc "Cross-platform desktop AI token quota monitor for Claude, Gemini, OpenAI, and Grok (词元通)"
   homepage "https://github.com/feicong/homebrew-tap"
-  version "0.1.9"
+  version "0.1.11"
 
   on_macos do
     on_arm do
       url "https://github.com/feicong/homebrew-tap/releases/download/banana-v#{version}/banana-darwin-arm64"
 
-      sha256 "270c9fde3a25b90c816f6b0aea7e7b956c3e0c8100fa18cb7b9b5edd6b5ca6cd"
+      sha256 "41a4fed9a5bc596352d486583a83783b2d56e12d13cb10da21b16ae949286e12"
     end
 
     on_intel do
       url "https://github.com/feicong/homebrew-tap/releases/download/banana-v#{version}/banana-darwin-amd64"
 
-      sha256 "ce1db3cb96e47b89bcb3ee49e825ec32467506f0b6bcadc4318aa28d3c071abf"
+      sha256 "b87180dd270e057fb07679a366bea207beb464ab4f27f39532123f71a38d432a"
     end
   end
 
@@ -21,13 +21,13 @@ class Banana < Formula
     on_arm do
       url "https://github.com/feicong/homebrew-tap/releases/download/banana-v#{version}/banana-linux-arm64"
 
-      sha256 "d0c790fe5d625aadfa9124bc15d3a2b2b01827b3daabd87cfa641a75248de54b"
+      sha256 "413f56c815dddde76ce272db2b67bf04073232543459f81d5c8b413495e87d8b"
     end
 
     on_intel do
       url "https://github.com/feicong/homebrew-tap/releases/download/banana-v#{version}/banana-linux-amd64"
 
-      sha256 "2f797441ceb794f032cfbe8c045acd5e4a9d8fe53444a34eae667de4d15cfa6c"
+      sha256 "8e12b0a66a94ae026e026e9844f1c81994b9556f081d82e3234ec17d0553b6d6"
     end
   end
 
