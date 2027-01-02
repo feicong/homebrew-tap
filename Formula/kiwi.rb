@@ -1,23 +1,36 @@
 class Kiwi < Formula
   desc "Open current Finder folder or files in your favorite Terminal or Editor (访达通)"
   homepage "https://github.com/feicong/homebrew-tap"
-  version "0.2.12"
+  version "0.2.14"
 
   on_macos do
     on_arm do
       url "https://github.com/feicong/homebrew-tap/releases/download/kiwi-v#{version}/kiwi-darwin-arm64"
-      sha256 "aa785608c6b06216bd32acacba94b417c5844e029034fcc3e2b245c353c4e0ea"
+      sha256 "d6054992bd82a225c39452ec474268e4beaca02580d8dc1ccdcd15d887e2c66f"
     end
 
     on_intel do
       url "https://github.com/feicong/homebrew-tap/releases/download/kiwi-v#{version}/kiwi-darwin-amd64"
-      sha256 "39342cf73ad504d3f9c52f341b0eaf9924616b247ba222ec19627a1fce3b7fdf"
+      sha256 "dff903b5f4e9903a3391cf5e72ba34952f788b2648d7b2c8e3aa8db397047c79"
+    end
+  end
+
+  on_linux do
+    on_arm do
+      url "https://github.com/feicong/homebrew-tap/releases/download/kiwi-v#{version}/kiwi-linux-arm64"
+      sha256 "1cdec4759b371386c32528798f749d4e6dd38dae02b92bd9936464a57d6b1be8"
+    end
+
+    on_intel do
+      url "https://github.com/feicong/homebrew-tap/releases/download/kiwi-v#{version}/kiwi-linux-amd64"
+      sha256 "e6546784192938d40f60c290e5d58ac0d1003fc85f0ea1cd65fc35eda2ee5f7e"
     end
   end
 
   def install
+    os = OS.mac? ? "darwin" : "linux"
     arch = Hardware::CPU.arm? ? "arm64" : "amd64"
-    bin.install "kiwi-darwin-#{arch}" => "kiwi"
+    bin.install "kiwi-#{os}-#{arch}" => "kiwi"
   end
 
   test do

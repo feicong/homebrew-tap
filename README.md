@@ -26,7 +26,7 @@ brew tap feicong/tap
 
 - **Homebrew Cask (macOS `.app`):** Installs native `.app` bundles into `/Applications/`.
 - **Homebrew & [ZeroBrew (`zb`)](https://github.com/lucasgelfond/zerobrew) Formula:** Installs standalone single-file binaries.
-- **Per-App Release Convention (`<app>-v<a.b.c>`):** Every app publishes on its own versioned GitHub Release tag (`apple-v0.5.1`, `banana-v0.1.11`, `kiwi-v0.2.12`, `blueberry-v0.1.9`) with dedicated `SHA256SUMS.txt` manifests hosted publicly on [`feicong/homebrew-tap` Releases](https://github.com/feicong/homebrew-tap/releases) — **no authentication required**.
+- **Per-App Release Convention (`<app>-v<a.b.c>`):** Every app publishes on its own versioned GitHub Release tag (`apple-v0.5.1`, `banana-v0.1.11`, `kiwi-v0.2.14`, `blueberry-v0.1.9`) with dedicated `SHA256SUMS.txt` manifests hosted publicly on [`feicong/homebrew-tap` Releases](https://github.com/feicong/homebrew-tap/releases) — **no authentication required**.
 - **Gatekeeper Note (macOS):** Apps are ad-hoc signed. If macOS Gatekeeper prompts on first launch, open **System Settings → Privacy & Security → Open Anyway**, or run `xattr -dr com.apple.quarantine /Applications/<App>.app`.
 
 ## Apps Directory
@@ -35,7 +35,7 @@ brew tap feicong/tap
 | :---: | :--- | :---: | :--- | :--- |
 | <img src="docs/images/apple-icon.png" alt="apple icon" width="40"><br>**`apple`**<br>*(红果通)* | Cross-platform short-drama &amp; manga player with multi-source aggregation, resolution-aware Auto Fill fullscreen, multi-season switcher, curated Editor's Picks, 1:1 split-screen episode drawer, Lock Binge Mode, Downloads Delete-All &amp; Vertical Manga Reader | [`apple-v0.5.1`](https://github.com/feicong/homebrew-tap/releases/tag/apple-v0.5.1) | macOS · Windows · Linux · Android Phone &amp; TV | `brew install --cask feicong/tap/apple`<br>`brew install feicong/tap/apple`<br>`zb install feicong/tap/apple` |
 | <img src="docs/images/app-icon.png" alt="banana icon" width="40"><br>**`banana`** &amp; **`banana-ns`**<br>*(词元通)* | Desktop AI token quota &amp; usage monitor for Claude, Gemini / Antigravity, OpenAI Codex, and xAI Grok with menu bar stats, floating status strip &amp; budget alerts | [`banana-v0.1.11`](https://github.com/feicong/homebrew-tap/releases/tag/banana-v0.1.11) | macOS · Windows · Linux | `brew install --cask feicong/tap/banana`<br>`brew install --cask feicong/tap/banana-ns`<br>`zb install feicong/tap/banana` |
-| <img src="docs/images/kiwi-icon.png" alt="kiwi icon" width="40"><br>**`kiwi`**<br>*(访达通)* | Instant macOS Finder-to-Terminal &amp; Editor launcher with full-color green kiwi right-click menu, native Finder toolbar button, animated 3-step setup guide, 10 terminals &amp; 18 editors/IDEs | [`kiwi-v0.2.12`](https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.12) | macOS (Apple Silicon &amp; Intel) | `brew install --cask feicong/tap/kiwi`<br>`brew install feicong/tap/kiwi`<br>`zb install feicong/tap/kiwi` |
+| <img src="docs/images/kiwi-icon.png" alt="kiwi icon" width="40"><br>**`kiwi`** &amp; **`kiwi-ns`**<br>*(访达通)* | Instant Finder-to-Terminal &amp; Editor launcher with full-color green kiwi right-click menu, native Finder toolbar button, animated 3-step setup guide, 10 terminals &amp; 18 editors/IDEs | [`kiwi-v0.2.14`](https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.14) | macOS · Windows · Linux | `brew install --cask feicong/tap/kiwi`<br>`brew install --cask feicong/tap/kiwi-ns`<br>`zb install feicong/tap/kiwi` |
 | <img src="docs/images/blueberry-icon.png" alt="blueberry icon" width="40"><br>**`blueberry`**<br>*(视窗通)* | Smooth fullscreen screen magnification &amp; color-filter suite with Apple-style Three-Finger Double-Tap Zoom across Windows, Android &amp; Linux (experimental) | [`blueberry-v0.1.9`](https://github.com/feicong/homebrew-tap/releases/tag/blueberry-v0.1.9) | Windows · Android · Linux (exp.) | Windows / Android direct download<br>`brew install feicong/tap/blueberry` *(Linux)* |
 
 ---
@@ -210,7 +210,7 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 </details>
 
 <details>
-<summary><strong>kiwi (访达通)</strong> — Instant macOS Finder-to-Terminal &amp; Editor Launcher · <code>kiwi-v0.2.12</code> · macOS (Apple Silicon &amp; Intel)</summary>
+<summary><strong>kiwi &amp; kiwi-ns (访达通)</strong> — Instant Finder-to-Terminal &amp; Editor Launcher · <code>kiwi-v0.2.14</code> · macOS / Windows / Linux</summary>
 
 <br>
 
@@ -218,11 +218,11 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
   <img src="docs/images/kiwi-icon.png" alt="kiwi (访达通) app icon" width="112" height="112">
 </p>
 
-<h3 align="center">kiwi (访达通)</h3>
+<h3 align="center">kiwi &amp; kiwi-ns (访达通)</h3>
 
 <p align="center">
-  Instant macOS Finder-to-Terminal &amp; Editor launcher with native Finder right-click menu &amp; toolbar integration.<br>
-  Release: <a href="https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.12"><strong><code>kiwi-v0.2.12</code></strong></a>
+  Instant Finder-to-Terminal &amp; Editor launcher with native Finder right-click menu &amp; toolbar integration.<br>
+  Release: <a href="https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.14"><strong><code>kiwi-v0.2.14</code></strong></a>
 </p>
 
 <p align="center">
@@ -246,38 +246,45 @@ shasum -a 256 -c SHA256SUMS.txt --ignore-missing
   <img src="docs/images/kiwi-themes-showcase.png" alt="kiwi Light/Dark and English/Chinese UI showcase" width="820">
 </p>
 
-#### Install `kiwi`
+#### Install `kiwi` &amp; `kiwi-ns`
 
 ```bash
-# Homebrew Cask — macOS native /Applications/Kiwi.app
-brew install --cask feicong/tap/kiwi
+# Homebrew Cask — macOS .app bundles
+brew install --cask feicong/tap/kiwi       # Standard Edition (/Applications/Kiwi.app)
+brew install --cask feicong/tap/kiwi-ns    # Native OS UI Edition (/Applications/Kiwi-ns.app)
 
-# Homebrew Formula — macOS kiwi CLI binary
+# Homebrew Formula — macOS & Linux single-file binaries
 brew install feicong/tap/kiwi
+brew install feicong/tap/kiwi-ns
 
-# ZeroBrew (zb) — macOS kiwi CLI binary
+# ZeroBrew (zb) — macOS & Linux single-file binaries
 zb install feicong/tap/kiwi
+zb install feicong/tap/kiwi-ns
 ```
 
 > **macOS Gatekeeper:** If prompted on first launch, open **System Settings → Privacy & Security → Open Anyway**, or run `xattr -dr com.apple.quarantine /Applications/Kiwi.app`.
 
-#### Direct Downloads (`kiwi-v0.2.12`)
+#### Direct Downloads (`kiwi-v0.2.14`)
 
-All 6 macOS artifacts (with embedded & signed Finder extension inside `.app.zip` and `.pkg`) and `SHA256SUMS.txt` are hosted in [`kiwi-v0.2.12`](https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.12):
+All 20 platform artifacts (`kiwi` + `kiwi-ns`, with embedded & signed Finder extension inside macOS `.app.zip` and `.pkg`) and `SHA256SUMS.txt` are hosted in [`kiwi-v0.2.14`](https://github.com/feicong/homebrew-tap/releases/tag/kiwi-v0.2.14):
 
-| Platform | Package Type | Download (`kiwi-v0.2.12`) |
-| :--- | :--- | :--- |
-| **macOS Apple Silicon (`arm64`)** | One-click `.pkg` installer | [kiwi-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.12/kiwi-darwin-arm64.pkg) |
-| **macOS Intel (`amd64`)** | One-click `.pkg` installer | [kiwi-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.12/kiwi-darwin-amd64.pkg) |
-| **macOS Apple Silicon (`arm64`)** | Portable `.app.zip` bundle | [kiwi-darwin-arm64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.12/kiwi-darwin-arm64.app.zip) |
-| **macOS Intel (`amd64`)** | Portable `.app.zip` bundle | [kiwi-darwin-amd64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.12/kiwi-darwin-amd64.app.zip) |
-| **macOS Apple Silicon (`arm64`)** | Single-file binary | [kiwi-darwin-arm64](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.12/kiwi-darwin-arm64) |
-| **macOS Intel (`amd64`)** | Single-file binary | [kiwi-darwin-amd64](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.12/kiwi-darwin-amd64) |
-| **Checksums** | SHA-256 manifest | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.12/SHA256SUMS.txt) |
+| Platform | Package Type | `kiwi` (Standard Edition) | `kiwi-ns` (Native OS UI Edition) |
+| :--- | :--- | :--- | :--- |
+| **macOS Apple Silicon (`arm64`)** | One-click `.pkg` installer | [kiwi-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.14/kiwi-darwin-arm64.pkg) | [kiwi-ns-darwin-arm64.pkg](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.14/kiwi-ns-darwin-arm64.pkg) |
+| **macOS Intel (`amd64`)** | One-click `.pkg` installer | [kiwi-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.14/kiwi-darwin-amd64.pkg) | [kiwi-ns-darwin-amd64.pkg](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.14/kiwi-ns-darwin-amd64.pkg) |
+| **macOS Apple Silicon (`arm64`)** | Portable `.app.zip` bundle | [kiwi-darwin-arm64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.14/kiwi-darwin-arm64.app.zip) | [kiwi-darwin-arm64-ns.app.zip](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.14/kiwi-darwin-arm64-ns.app.zip) |
+| **macOS Intel (`amd64`)** | Portable `.app.zip` bundle | [kiwi-darwin-amd64.app.zip](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.14/kiwi-darwin-amd64.app.zip) | [kiwi-darwin-amd64-ns.app.zip](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.14/kiwi-darwin-amd64-ns.app.zip) |
+| **macOS Apple Silicon (`arm64`)** | Single-file binary | [kiwi-darwin-arm64](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.14/kiwi-darwin-arm64) | [kiwi-darwin-arm64-ns](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.14/kiwi-darwin-arm64-ns) |
+| **macOS Intel (`amd64`)** | Single-file binary | [kiwi-darwin-amd64](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.14/kiwi-darwin-amd64) | [kiwi-darwin-amd64-ns](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.14/kiwi-darwin-amd64-ns) |
+| **Windows x64 (`amd64`)** | Single GUI `.exe` | [kiwi-windows-amd64.exe](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.14/kiwi-windows-amd64.exe) | [kiwi-windows-amd64-ns.exe](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.14/kiwi-windows-amd64-ns.exe) |
+| **Windows ARM64 (`arm64`)** | Single GUI `.exe` | [kiwi-windows-arm64.exe](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.14/kiwi-windows-arm64.exe) | [kiwi-windows-arm64-ns.exe](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.14/kiwi-windows-arm64-ns.exe) |
+| **Linux x64 (`amd64`)** | Single-file binary | [kiwi-linux-amd64](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.14/kiwi-linux-amd64) | [kiwi-linux-amd64-ns](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.14/kiwi-linux-amd64-ns) |
+| **Linux ARM64 (`arm64`)** | Single-file binary | [kiwi-linux-arm64](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.14/kiwi-linux-arm64) | [kiwi-linux-arm64-ns](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.14/kiwi-linux-arm64-ns) |
+| **Checksums** | SHA-256 manifest | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.14/SHA256SUMS.txt) | [SHA256SUMS.txt](https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.14/SHA256SUMS.txt) |
 
 ```bash
 # Verify downloaded kiwi artifacts against SHA256SUMS.txt
-curl -fsSLO https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.12/SHA256SUMS.txt
+curl -fsSLO https://github.com/feicong/homebrew-tap/releases/download/kiwi-v0.2.14/SHA256SUMS.txt
 shasum -a 256 -c SHA256SUMS.txt --ignore-missing
 ```
 
